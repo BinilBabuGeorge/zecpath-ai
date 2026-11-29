@@ -73,9 +73,10 @@ def improvements(ev: Dict[str, Any]) -> List[Dict[str, Any]]:
               "Treat the lines that follow a section heading, up to the next heading, as part of that section; join wrapped lines before skill extraction.",
               5, 3, 2.0, harm=True, links=["C1"], acceptance="format_invariance: no candidate differs by more than 0.5 point between DOCX and PDF",
               depends=[]),
-        _item("ACC-02", "accuracy", "Nonsense answers earn a middling screening score",
+        _item("ACC-02", "accuracy", "Nonsense answers: the screening call is fixed (Day 68); the HR round (ACC-03) is not",
               f"Seven answers of 'asdf qwer zxcv' score {ne['screening_gibberish']}; 'I do not know' scores {ne['screening_dont_know']}; seven off-topic sentences score "
-              f"{ne['screening_off_topic']}. The engine counts a turn as an answer to the question asked even when it contains nothing relevant.",
+              f"{ne['screening_off_topic']}. Day 68 fixed the first two (before it, both scored 56.4: keyboard mashing and 'I do not know' now count as silence). "
+              "Off-topic sentences are still counted as answers to the question asked.",
               "Gate each answer on content: require the expected kind of value or at least one topic term; otherwise mark the turn 'needs review' and leave it out of the score.",
               5, 3, 3.0, harm=True, acceptance="negative_controls: every screening control scores below 40, or the call is marked incomplete"),
         _item("ACC-03", "accuracy", "Off-topic HR answers score 75",
@@ -83,8 +84,8 @@ def improvements(ev: Dict[str, Any]) -> List[Dict[str, Any]]:
               f"gibberish scores {ne['hr_gibberish']} and 'Yes.' scores {ne['hr_one_word']}.",
               "Remove the relevance floor; add an off-topic check against the question; do not award confidence to an answer with no content.",
               4, 3, 3.0, harm=True, acceptance="negative_controls: every HR control scores below 40"),
-        _item("ACC-04", "accuracy", "A resume without section headings is read as having no experience",
-              f63["F3"]["statement"],
+        _item("ACC-04", "accuracy", "A resume without section headings: years and skills are now read, education and the score gap remain",
+              f63["F3"]["statement"] + " Day 68 fixed the years and the skills. The education line ('Studied B.E. ... (2022)') is still not read, so these resumes still score lower than the same content with headings.",
               "When the text is long but no section is found, infer sections from dates and job-title patterns; if that fails, send the resume to review instead of scoring it.",
               5, 3, 3.0, harm=True, links=["C1"], acceptance="robustness: a headingless resume keeps its years and scores within 10 points of the same resume with headings"),
         _item("ACC-05", "accuracy", "The raw ATS scale makes the round-disagreement rule fire for most candidates",

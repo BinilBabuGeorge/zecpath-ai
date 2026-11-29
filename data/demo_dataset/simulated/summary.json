@@ -7,8 +7,8 @@
   },
   "ats_zones": {
     "shortlist": 17,
-    "review": 10,
-    "reject": 3
+    "review": 12,
+    "reject": 1
   },
   "expected_outcome_met": 24,
   "expected_outcome_missed": [
@@ -114,5 +114,5 @@
     "medium": 1,
     "high": 0
   },
-  "total_ms": 2050.0
+  "total_ms": 2572.0
 }

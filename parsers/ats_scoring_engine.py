@@ -227,6 +227,10 @@ def score_candidate(
 
     required_skill_names = [s.name for s in jd_required_skills]
     candidate_skills = extract_skills(resume_sections["skills"])
+    if not candidate_skills:
+        # Day 68 (ACC-04): a resume with no section headings has no "skills" section, so the skill match was 0 for a candidate who
+        # listed seven matching skills in a sentence. When the section is empty, read the whole resume instead.
+        candidate_skills = extract_skills(resume_text)
 
     skill_score, skill_avail, skill_details = _score_skill_match(candidate_skills, jd_required_skills)
     exp_score, exp_avail, exp_details = _score_experience(resume_text, target_title, required_skill_names)

@@ -385,7 +385,7 @@
         "selected"
       ],
       "expected_rationale": "a formatting problem on the resume should not hide a competent developer",
-      "technical_tier": "basics"
+      "technical_tier": "intermediate"
     },
     {
       "id": "DC-14",

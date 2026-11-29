@@ -470,23 +470,23 @@
   {
     "id": "DC-13",
     "job": "Java Backend Developer",
-    "overall_score": 1.0,
-    "zone": "reject",
+    "overall_score": 42.5,
+    "zone": "review",
     "role_category": "tech",
     "components": [
       {
         "name": "skill_match",
-        "score": 0.0,
+        "score": 58.3,
         "available": true,
-        "effective_weight": 0.636,
-        "contribution": 0.0
+        "effective_weight": 0.412,
+        "contribution": 24.0
       },
       {
         "name": "experience",
-        "score": 0.0,
-        "available": false,
-        "effective_weight": 0.0,
-        "contribution": 0.0
+        "score": 50.7,
+        "available": true,
+        "effective_weight": 0.353,
+        "contribution": 17.9
       },
       {
         "name": "education",
@@ -499,15 +499,14 @@
         "name": "semantic",
         "score": 2.7,
         "available": true,
-        "effective_weight": 0.364,
-        "contribution": 1.0
+        "effective_weight": 0.235,
+        "contribution": 0.6
       }
     ],
     "notes": [
-      "experience: No work experience entries found on resume -- weight redistributed to other components",
       "education: No education entries found on resume -- weight redistributed to other components"
     ],
-    "years_parsed": 0.0
+    "years_parsed": 3.7
   },
   {
     "id": "DC-14",
@@ -941,23 +940,23 @@
   {
     "id": "DC-25",
     "job": "UI/UX Designer",
-    "overall_score": 1.1,
-    "zone": "reject",
+    "overall_score": 34.1,
+    "zone": "review",
     "role_category": "creative",
     "components": [
       {
         "name": "skill_match",
-        "score": 0.0,
+        "score": 50.0,
         "available": true,
-        "effective_weight": 0.455,
-        "contribution": 0.0
+        "effective_weight": 0.312,
+        "contribution": 15.6
       },
       {
         "name": "experience",
-        "score": 0.0,
-        "available": false,
-        "effective_weight": 0.0,
-        "contribution": 0.0
+        "score": 56.5,
+        "available": true,
+        "effective_weight": 0.312,
+        "contribution": 17.7
       },
       {
         "name": "education",
@@ -970,15 +969,14 @@
         "name": "semantic",
         "score": 2.1,
         "available": true,
-        "effective_weight": 0.545,
-        "contribution": 1.1
+        "effective_weight": 0.375,
+        "contribution": 0.8
       }
     ],
     "notes": [
-      "experience: No work experience entries found on resume -- weight redistributed to other components",
       "education: No education entries found on resume -- weight redistributed to other components"
     ],
-    "years_parsed": 0.0
+    "years_parsed": 3.2
   },
   {
     "id": "DC-26",

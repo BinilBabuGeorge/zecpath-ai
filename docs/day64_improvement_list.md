@@ -23,8 +23,8 @@ Impact, confidence and effort are the author's estimates. The formula makes the 
 | ACC-01 | accuracy | Wrapped lines of the Skills section are dropped | P0 | 7.5 | 5 | 3 | 2.0 |
 | ACC-05 | accuracy | The raw ATS scale makes the round-disagreement rule fire for most candidates | P0 | 6.0 | 4 | 3 | 2.0 |
 | ENG-02 | engineering | Engine code reads today's date | P0 | 6.0 | 4 | 3 | 2.0 |
-| ACC-02 | accuracy | Nonsense answers earn a middling screening score | P0 | 5.0 | 5 | 3 | 3.0 |
-| ACC-04 | accuracy | A resume without section headings is read as having no experience | P0 | 5.0 | 5 | 3 | 3.0 |
+| ACC-02 | accuracy | Nonsense answers: the screening call is fixed (Day 68); the HR round (ACC-03) is not | P0 | 5.0 | 5 | 3 | 3.0 |
+| ACC-04 | accuracy | A resume without section headings: years and skills are now read, education and the score gap remain | P0 | 5.0 | 5 | 3 | 3.0 |
 | ACC-03 | accuracy | Off-topic HR answers score 75 | P0 | 4.0 | 4 | 3 | 3.0 |
 | ENG-01 | engineering | There is no automated test run on every push | P1 | 24.0 | 4 | 3 | 0.5 |
 | ENG-04 | engineering | Line endings differ between machines | P1 | 24.0 | 2 | 3 | 0.25 |
@@ -56,9 +56,9 @@ A target is a measurement the review script already makes. When it is met, the i
 | Target | Improvement | Goal | Now | Needs | Unit | Met |
 |---|---|---|---|---|---|---|
 | T1 | ACC-01 | DOCX and PDF of the same resume differ by at most 0.5 point | 4 | <= 0 | candidates differing | open |
-| T2 | ACC-02 | No screening negative control scores 40 or more | 3 | <= 0 | controls at 40 or more | open |
+| T2 | ACC-02 | No screening negative control scores 40 or more | 1 | <= 0 | controls at 40 or more | open |
 | T3 | ACC-03 | No HR negative control scores 40 or more | 1 | <= 0 | controls at 40 or more | open |
-| T4 | ACC-05 | Round disagreement is flagged for fewer than half the candidates | 24 | < 15.0 | candidates flagged | open |
+| T4 | ACC-05 | Round disagreement is flagged for fewer than half the candidates | 25 | < 15.0 | candidates flagged | open |
 | T5 | ACC-06/07 | No harmless edit loses 3 or more points | 5 | <= 0 | edits losing points | open |
 | T6 | UX-01 | Reordered technical answers keep their score | 35.0 | <= 0 | points of difference | open |
 | T7 | UX-02 | No report has a cut-off summary line | 0 | <= 0 | reports affected | yes |
@@ -87,7 +87,7 @@ A target is a measurement the review script already makes. When it is met, the i
 
 **P0** | area accuracy | impact 4 | confidence 3 | effort 2.0 days | score 6.0 | harm
 
-**Problem.** 7 of 30 outcomes change when the ATS round is put on the common scale (ats_scale='zone_aligned'); 7 candidates move from hold_review to selected. By default the ATS scores here run from 24.4 to 72.6 while most interview scores are 80 or more, so the round-disagreement rule trips. The rule is flagged for 24 of 30 candidates on the raw scale and 10 on the common scale.
+**Problem.** 7 of 30 outcomes change when the ATS round is put on the common scale (ats_scale='zone_aligned'); 7 candidates move from hold_review to selected. By default the ATS scores here run from 24.4 to 72.6 while most interview scores are 80 or more, so the round-disagreement rule trips. The rule is flagged for 25 of 30 candidates on the raw scale and 10 on the common scale.
 
 **Fix.** Make the common scale the default (ats_scale='zone_aligned'), then re-check the disagreement threshold on the demo set; record a new golden file for the change.
 
@@ -107,22 +107,22 @@ A target is a measurement the review script already makes. When it is met, the i
 **Done when.** engine modules read the clock only in one function
 
 
-### ACC-02: Nonsense answers earn a middling screening score
+### ACC-02: Nonsense answers: the screening call is fixed (Day 68); the HR round (ACC-03) is not
 
 **P0** | area accuracy | impact 5 | confidence 3 | effort 3.0 days | score 5.0 | harm
 
-**Problem.** Seven answers of 'asdf qwer zxcv' score 56.4; 'I do not know' scores 56.4; seven off-topic sentences score 60.7. The engine counts a turn as an answer to the question asked even when it contains nothing relevant.
+**Problem.** Seven answers of 'asdf qwer zxcv' score 13.6; 'I do not know' scores 13.6; seven off-topic sentences score 60.7. Day 68 fixed the first two (before it, both scored 56.4: keyboard mashing and 'I do not know' now count as silence). Off-topic sentences are still counted as answers to the question asked.
 
 **Fix.** Gate each answer on content: require the expected kind of value or at least one topic term; otherwise mark the turn 'needs review' and leave it out of the score.
 
 **Done when.** negative_controls: every screening control scores below 40, or the call is marked incomplete
 
 
-### ACC-04: A resume without section headings is read as having no experience
+### ACC-04: A resume without section headings: years and skills are now read, education and the score gap remain
 
 **P0** | area accuracy | impact 5 | confidence 3 | effort 3.0 days | score 5.0 | harm
 
-**Problem.** DC-13 (3.5 years on the resume) parses to 0.0 years and an ATS score of 1.0 (reject); DC-25 (3.0 years on the resume) parses to 0.0 years and an ATS score of 1.1 (reject). DC-13 is then asked the 'basics' technical questions.
+**Problem.** DC-13 (3.5 years on the resume) parses to 3.7 years and an ATS score of 42.5 (review); DC-25 (3.0 years on the resume) parses to 3.2 years and an ATS score of 34.1 (review). Before Day 68 both parsed to 0.0 years and an ATS score of about 1 (reject), and DC-13 was asked the 'basics' technical questions; now DC-13 is asked the 'intermediate' questions. Day 68 fixed the years and the skills. The education line ('Studied B.E. ... (2022)') is still not read, so these resumes still score lower than the same content with headings.
 
 **Fix.** When the text is long but no section is found, infer sections from dates and job-title patterns; if that fails, send the resume to review instead of scoring it.
 
@@ -179,7 +179,7 @@ A target is a measurement the review script already makes. When it is met, the i
 
 **P1** | area performance | impact 2 | confidence 3 | effort 0.5 days | score 12.0
 
-**Problem.** The first ATS call in a fresh process takes 867 ms; the first candidate's machine-test and report stage takes 693.0 ms against a median of about 20 ms.
+**Problem.** The first ATS call in a fresh process takes 2429 ms; the first candidate's machine-test and report stage takes 2356.7 ms against a median of about 20 ms.
 
 **Fix.** Add the machine-test, aggregation and report modules to utils.warmup.warm_up().
 
@@ -201,7 +201,7 @@ A target is a measurement the review script already makes. When it is met, the i
 
 **P1** | area engineering | impact 2 | confidence 3 | effort 1.0 days | score 6.0
 
-**Problem.** 3301 lines over 100 characters in 78 of 82 modules, and 12 print() calls in engine modules, although docs/CODE_STANDARDS.md says otherwise.
+**Problem.** 3314 lines over 100 characters in 78 of 82 modules, and 12 print() calls in engine modules, although docs/CODE_STANDARDS.md says otherwise.
 
 **Fix.** Either enforce the standard (flake8 and black in CI, fix the print calls) or change it to a limit the code already meets.
 
@@ -238,7 +238,7 @@ A target is a measurement the review script already makes. When it is met, the i
 
 **P1** | area accuracy | impact 3 | confidence 3 | effort 2.0 days | score 4.5
 
-**Problem.** Harmless edits that lose 3 or more points: heading: Skills -> Technical Skills on DC-01 (-33.9); heading: Skills -> Core Competencies on DC-01 (-33.9); formatting: bullets '-' -> '*' on DC-22 (-6.3).
+**Problem.** Harmless edits that lose 3 or more points: heading: Skills -> Core Competencies on DC-22 (-7.0); heading: Skills -> Technical Skills on DC-22 (-6.9); formatting: bullets '-' -> '*' on DC-22 (-6.3).
 
 **Fix.** Accept common heading synonyms (Technical Skills, Core Competencies) inline and on their own line; accept '*' and '•' bullets.
 
@@ -249,7 +249,7 @@ A target is a measurement the review script already makes. When it is met, the i
 
 **P1** | area ux | impact 3 | confidence 3 | effort 2.0 days | score 4.5
 
-**Problem.** All 30 reports run from 1019.0 to 1394.0 words (mean 1190.7); 0 have a cut-off or unbalanced line in the summary; 1042 escaped underscores show raw rule codes such as machine\_test.
+**Problem.** All 30 reports run from 1019.0 to 1316.0 words (mean 1187.0); 0 have a cut-off or unbalanced line in the summary; 1035 escaped underscores show raw rule codes such as machine\_test.
 
 **Fix.** Put a one-page summary first; cut text at sentence ends; show plain-language rule names; render underscores properly.
 
@@ -271,7 +271,7 @@ A target is a measurement the review script already makes. When it is met, the i
 
 **P1** | area performance | impact 2 | confidence 2 | effort 1.0 days | score 4.0
 
-**Problem.** Resume reading takes 16.1 ms for a PDF and 5.8 ms for a DOCX (measured here); scoring one ATS pair takes about 2.6 ms.
+**Problem.** Resume reading takes 33.7 ms for a PDF and 13.3 ms for a DOCX (measured here); scoring one ATS pair takes about 6.8 ms.
 
 **Fix.** Cache extracted text by file hash (the parse cache from Day 60 already exists) and read pages in one pass.
 
@@ -282,7 +282,7 @@ A target is a measurement the review script already makes. When it is met, the i
 
 **P1** | area accuracy | impact 3 | confidence 3 | effort 3.0 days | score 3.0
 
-**Problem.** Across the 29 candidates whose call completed, screening scores range only from 85.1 to 95.0; a candidate who answered vaguely and was re-asked scores close to one who answered well. Its rank agreement with the final Hiring Fit is 0.32, against 0.88 for the technical round.
+**Problem.** Across the 29 candidates whose call completed, screening scores range only from 85.1 to 95.0; a candidate who answered vaguely and was re-asked scores close to one who answered well. Its rank agreement with the final Hiring Fit is 0.34, against 0.88 for the technical round.
 
 **Fix.** Give a re-asked answer less credit than a first answer; score completeness and specificity, not only presence.
 

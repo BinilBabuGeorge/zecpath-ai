@@ -29,6 +29,14 @@ ENTRY_PATTERN = re.compile(
     re.IGNORECASE,
 )
 _PRESENT_RE = re.compile(rf"^(?:{_PRESENT})$", re.IGNORECASE)
+# Day 68 (ACC-04): a CV written in sentences, with no headings and no "Title, Company (dates)" lines:
+#   "Java Developer at Sapphire Systems from Oct 2024 to now. Built Spring Boot services."
+# Before this, such a CV was read as 0 years and a 3.5-year developer was rejected by the ATS.
+SENTENCE_PATTERN = re.compile(
+    r"^-?\s*(?P<title>[^.,;]{2,80}?)\s+at\s+(?P<company>[^.,;]{2,80}?)\s+from\s+(?P<start>" + _DATE + r")\s*(?:[-\u2013\u2014]|\bto\b|\buntil\b)\s*"
+    rf"(?P<end>{_PRESENT}|{_DATE})(?![\w])\.?\s*(?P<rest>.*)$",
+    re.IGNORECASE,
+)
 
 # Day 57: a person is not credited with a career longer than this (a typo like "1900" must not become 126 years).
 MAX_PLAUSIBLE_CAREER_YEARS = 60
@@ -130,7 +138,7 @@ def parse_experience(text: str) -> List[ExperienceEntry]:
         if heading_key in EXPERIENCE_HEADINGS:
             continue
 
-        match = ENTRY_PATTERN.match(line)
+        match = ENTRY_PATTERN.match(line) or SENTENCE_PATTERN.match(line)
         if match:
             end_raw = match.group("end")
             is_current = bool(_PRESENT_RE.match(end_raw.strip()))
@@ -157,6 +165,9 @@ def parse_experience(text: str) -> List[ExperienceEntry]:
                 start_year=start_year, start_month=start_month,
                 end_year=end_year, end_month=end_month, is_current=is_current,
             )
+            rest = (match.groupdict().get("rest") or "").strip()      # Day 68: the sentence after the dates describes the job
+            if rest:
+                current_entry.description = rest
             entries.append(current_entry)
             continue
 

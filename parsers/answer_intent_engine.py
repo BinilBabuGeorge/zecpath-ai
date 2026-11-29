@@ -246,6 +246,31 @@ def classify_intent(text: str) -> IntentClassification:
 # 2. Entity extraction -- reuses real modules; adds only what's missing
 # ---------------------------------------------------------------------------
 
+# Day 68 (ACC-02): some replies are not answers at all. Before this, seven answers of "asdf qwer zxcv" scored 56.4 and seven of
+# "I do not know" scored the same, because every turn was counted as an answer to the question asked.
+_DONT_KNOW = re.compile(r"^\W*(?:i\s+(?:do\s*not|don't|dont)\s+know|no\s+idea|not\s+sure|i\s+am\s+not\s+sure|i'?m\s+not\s+sure|can'?t\s+say|pass|skip|nothing)\W*$",
+                        re.IGNORECASE)
+_KEYBOARD_ROWS = ("qwertyuiop", "asdfghjkl", "zxcvbnm")
+_KEYBOARD_RUNS = {row[i:i + 4] for row in _KEYBOARD_ROWS for i in range(len(row) - 3)}
+_KEYBOARD_RUNS |= {run[::-1] for run in _KEYBOARD_RUNS}
+
+
+def is_non_answer(text: str) -> bool:
+    """True for a reply that cannot be an answer: nothing, 'I do not know', or keyboard mashing such as 'asdf qwer zxcv'.
+
+    Deliberately narrow: a short real answer such as 'Java, Spring Boot' or 'Pune' is NOT a non-answer. Keyboard mashing is
+    recognised only when every word is a run of four or more neighbouring keys.
+    """
+    cleaned = (text or "").strip()
+    if not cleaned:
+        return True
+    if _DONT_KNOW.match(cleaned):
+        return True
+    words = re.findall(r"[a-z]+", cleaned.lower())
+    return bool(words) and all(len(w) >= 4 and any(w[i:i + 4] in _KEYBOARD_RUNS for i in range(len(w) - 3)) for w in words)
+
+
+
 _EXP_WORDS = {"zero": 0, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10,
               "eleven": 11, "twelve": 12}
 _EXP_UNIT = re.compile(r"(?P<n>\d+(?:\.\d+)?|\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\b)"

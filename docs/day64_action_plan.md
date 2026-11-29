@@ -40,9 +40,9 @@ Wave 0 makes changes safe, Wave 1 removes every way a candidate can get a wrong 
 | Id | Item | Priority | Effort (days) | Depends on | Decision needed |
 |---|---|---|---|---|---|
 | ACC-01 | Wrapped lines of the Skills section are dropped | P0 | 2.0 | - | - |
-| ACC-02 | Nonsense answers earn a middling screening score | P0 | 3.0 | - | - |
+| ACC-02 | Nonsense answers: the screening call is fixed (Day 68); the HR round (ACC-03) is not | P0 | 3.0 | - | - |
 | ACC-03 | Off-topic HR answers score 75 | P0 | 3.0 | - | - |
-| ACC-04 | A resume without section headings is read as having no experience | P0 | 3.0 | - | - |
+| ACC-04 | A resume without section headings: years and skills are now read, education and the score gap remain | P0 | 3.0 | - | - |
 | ACC-05 | The raw ATS scale makes the round-disagreement rule fire for most candidates | P0 | 2.0 | - | Owner: change a default that alters results |
 | UX-01 | Answers are matched to questions by position | P1 | 2.0 | - | - |
 | ENG-02 | Engine code reads today's date | P0 | 2.0 | - | - |
@@ -111,9 +111,9 @@ Wave 0 makes changes safe, Wave 1 removes every way a candidate can get a wrong 
 | 5 | Wave 0 | UX-03 | Some error messages do not say what to do | P1 |
 | 6 | Wave 0 | PERF-02 | The first request pays an import cost | P1 |
 | 7 | Wave 1 | ACC-01 | Wrapped lines of the Skills section are dropped | P0 |
-| 8 | Wave 1 | ACC-02 | Nonsense answers earn a middling screening score | P0 |
+| 8 | Wave 1 | ACC-02 | Nonsense answers: the screening call is fixed (Day 68); the HR round (ACC-03) is not | P0 |
 | 9 | Wave 1 | ACC-03 | Off-topic HR answers score 75 | P0 |
-| 10 | Wave 1 | ACC-04 | A resume without section headings is read as having no experience | P0 |
+| 10 | Wave 1 | ACC-04 | A resume without section headings: years and skills are now read, education and the score gap remain | P0 |
 | 11 | Wave 1 | ACC-05 | The raw ATS scale makes the round-disagreement rule fire for most candidates | P0 |
 | 12 | Wave 1 | UX-01 | Answers are matched to questions by position | P1 |
 | 13 | Wave 1 | ENG-02 | Engine code reads today's date | P0 |

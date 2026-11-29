@@ -144,7 +144,7 @@ def test_the_edge_files_are_refused_with_a_named_error():
     assert len(results) == 4 and all(r["result"] == "error" and "ResumeUploadError" in r["error"] for r in results)
 
 
-def test_years_on_each_resume_match_what_the_parser_reads_except_the_two_headingless_ones():
+def test_years_on_each_resume_match_what_the_parser_reads_including_the_two_headingless_ones():   # Day 68 (ACC-04): they used to read 0.0
     from parsers import experience_parser
     from parsers.pipeline_simulation import frozen_today
 
@@ -152,10 +152,7 @@ def test_years_on_each_resume_match_what_the_parser_reads_except_the_two_heading
         for c in _ds()["candidates"]:
             text = (BASE / "resumes_text" / (Path(c["resume_file"]).stem + ".txt")).read_text(encoding="utf-8")
             years = experience_parser.compute_total_experience(experience_parser.parse_experience(text)).total_years
-            if c["id"] in NO_HEADINGS_IDS:
-                assert years == 0.0, c["id"]
-            else:
-                assert abs(years - c["years_on_resume"]) <= 0.7, (c["id"], years, c["years_on_resume"])
+            assert abs(years - c["years_on_resume"]) <= 0.7, (c["id"], years, c["years_on_resume"])
 
 
 # ------------------------------------------------------------------------------------------------------------ machine test results are real

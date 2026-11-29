@@ -90,9 +90,9 @@ The PRD (Parts 1 to 6) describes 100 phases. This repository is the AI layer onl
 | Python files in the AI layer | 82 |
 | Engines in `parsers/` | 70 |
 | Services (stable API boundary) | 7 |
-| Test files / test functions | 71 / 1,677 |
+| Test files / test functions | 72 / 1,687 |
 | API version | 1.0 |
-| Documents in `docs/` | 71 |
+| Documents in `docs/` | 72 |
 
 The last full regression recorded in the repository (Day 61) reports 2,017 passed and 6 skipped; a parametrised test counts once per case, which is why that is more than the number of test functions.
 
@@ -182,7 +182,7 @@ Every module starts with a docstring that states what it does, its input contrac
 | `ats_engine/service.py` | 101 | ATSService: scores one resume against one job description; returns score, zone and components. | 2 |
 | `interview_ai/service.py` | 97 | InterviewIntelligenceService: scores HR and technical interview answers. | 15, 16, 37-40 |
 | `scoring/service.py` | 110 | DecisionScoringService: combines round scores into a hiring-fit score and a recommendation. | 20, 45, 70, 71 |
-| `screening_ai/service.py` | 69 | ScreeningService: scores a screening-call conversation that has already happened. | 5 |
+| `screening_ai/service.py` | 70 | ScreeningService: scores a screening-call conversation that has already happened. | 5 |
 
 ### Foundation (shared code every service uses)
 
@@ -201,7 +201,7 @@ Every module starts with a docstring that states what it does, its input contrac
 | `parsers/education_dictionary.py` | 39 | Degree and certification vocabularies. | 2 |
 | `parsers/education_parser.py` | 135 | Parses degrees and certifications from the education section. | 2 |
 | `parsers/education_relevance.py` | 93 | Scores how well the education fits the target level. | 2 |
-| `parsers/experience_parser.py` | 220 | Parses the experience section into dated entries and total years. | 2 |
+| `parsers/experience_parser.py` | 231 | Parses the experience section into dated entries and total years. | 2 |
 | `parsers/experience_relevance.py` | 109 | Scores how relevant the work history is to the target job title. | 2 |
 | `parsers/fairness_engine.py` | 336 | Normalises resume text, masks personal fields, damps keyword stuffing, reports bias indicators. | 2 |
 | `parsers/jd_parser.py` | 208 | Turns a raw job description into required skills, experience and responsibilities. | 1, 2 |
@@ -217,7 +217,7 @@ Every module starts with a docstring that states what it does, its input contrac
 
 | Module | Lines | What it does | PRD phase |
 |---|---|---|---|
-| `parsers/ats_scoring_engine.py` | 276 | The ATS formula: four weighted components, weight redistribution when a section is missing. | 2 |
+| `parsers/ats_scoring_engine.py` | 280 | The ATS formula: four weighted components, weight redistribution when a section is missing. | 2 |
 | `parsers/eligibility_engine.py` | 301 | Hard gates first (mandatory skills, experience floor), then the zone: who may receive a screening call. | 3 |
 | `parsers/ranking_engine.py` | 241 | Ranks candidates and assigns the shortlist / review / reject zone with per-category cutoffs. | 2, 3 |
 | `parsers/resume_readiness.py` | 151 | Prototype: tells a candidate whether the system can read their resume. | - |
@@ -227,7 +227,7 @@ Every module starts with a docstring that states what it does, its input contrac
 
 | Module | Lines | What it does | PRD phase |
 |---|---|---|---|
-| `parsers/answer_intent_engine.py` | 511 | Understands an answer: which category it addresses, quality, extracted value (rule-based). | 5 |
+| `parsers/answer_intent_engine.py` | 536 | Understands an answer: which category it addresses, quality, extracted value (rule-based). | 5 |
 | `parsers/confidence_sentiment_engine.py` | 367 | Text signals: hesitation, sentiment and confidence cues. | 5, 16 |
 | `parsers/conversation_flow_engine.py` | 321 | State machine for the call: ask, re-ask, clarify, end; fixed message templates. | 5 |
 | `parsers/edge_case_handler.py` | 255 | Poor audio, language mismatch and crash safety for the call flow. | 5 |
@@ -299,7 +299,7 @@ Every module starts with a docstring that states what it does, its input contrac
 | `parsers/observability.py` | 469 | Structured logger with allowlist and privacy guard, metrics registry, service observer. | 9, 10 |
 | `parsers/observability_plan.py` | 660 | Metric catalogue, SLOs, alert rules and engine, dashboard definitions. | 9, 10 |
 | `parsers/pipeline_simulation.py` | 535 | Runs a candidate through the real engines from file to report. | - |
-| `parsers/review_plan.py` | 282 | Day 64 improvement list, prioritisation formula, acceptance targets, scorecard and action plan. | - |
+| `parsers/review_plan.py` | 283 | Day 64 improvement list, prioritisation formula, acceptance targets, scorecard and action plan. | - |
 | `parsers/roadmap_planner.py` | 219 | Keeps the Day 58 roadmap data consistent and ordered. | - |
 | `parsers/scaling_model.py` | 167 | Queueing and capacity model used by the scalability strategy. | - |
 | `parsers/stability_checks.py` | 436 | Edge-case sweep and output sanity checks over every public engine. | - |
@@ -772,7 +772,7 @@ There is no gateway, queue, load balancer, autoscaler or cluster in this project
 
 ### 9.1 Tests
 
-1,677 test functions in 71 files under `tests/`, one file per module, plain `pytest`. The Day 61 full regression: 2,017 passed, 6 skipped. Run `pytest --cov=. --cov-report=term-missing` for coverage.
+1,687 test functions in 72 files under `tests/`, one file per module, plain `pytest`. The Day 61 full regression: 2,017 passed, 6 skipped. Run `pytest --cov=. --cov-report=term-missing` for coverage.
 
 **Python 3.11 and 3.12 differ in one place.** Python 3.12 made `sum()` on floats more exact, which moves a few HR scores by 0.1 at rounding boundaries. The Day 60 golden test therefore has two golden files and reads the one that matches the Python it runs on (`tests/golden/make_day60_golden.py` explains why). Never regenerate a golden file from optimised code: that compares the code with itself.
 
@@ -931,3 +931,4 @@ Every day's work has its own document in `docs/`.
 | `docs/day64_internal_review_report.md` | Day 64: Internal Review and System Walkthrough |
 | `docs/day64_review_session_kit.md` | Day 64: Reviewer Session Kit |
 | `docs/day65_feature_enhancement_report.md` | Day 65 – Final Enhancements & Feature Polish |
+| `docs/day68_bug_fix_report.md` | Day 68 – Final Optimization & Bug Fixing |

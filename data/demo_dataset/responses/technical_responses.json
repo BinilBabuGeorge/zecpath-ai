@@ -145,14 +145,14 @@
   },
   "DC-13": {
     "domain": "java",
-    "tier": "basics",
+    "tier": "intermediate",
     "level": "ok",
     "answers": [
       "I work as a Java Developer and I have 3.5 years of experience with Java, Spring Boot and MySQL.",
       "I worked on an inventory system in Spring Boot on MySQL. I mostly wrote features and fixed bugs, and I used Java, Spring Boot and MySQL.",
-      "An interface has only method declarations and a class can implement many, and an abstract class can have some implemented methods.",
-      "Static members belong to the class and not to an object, so we can call them without creating an object.",
-      "I would read the stack trace to find the line, then add a null check and logs there."
+      "The garbage collector removes objects that are not referenced any more from the heap. There is a young and an old generation.",
+      "== compares the reference and equals compares the content of the objects.",
+      "I would check the logs and the database queries, add indexes and caching, and check the CPU and memory."
     ]
   },
   "DC-14": {

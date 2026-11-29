@@ -336,10 +336,10 @@ def probe_findings(runs: List[CandidateRun], ds: Dict[str, Any]) -> List[Dict[st
                 "evidence": {"min": round(min(scr), 1), "max": round(max(scr), 1)}})
 
     nh = [(i, by_id[i]) for i in ("DC-13", "DC-25")]
-    out.append({"id": "F3", "title": "A resume without section headings is read as having no experience",
+    out.append({"id": "F3", "title": "A resume without section headings is now read correctly (fixed on Day 68)",
                 "statement": "; ".join(f"{i} ({r.candidate['years_on_resume']} years on the resume) parses to {r.journey.resume_years_parsed} years and an ATS score of "
                                          f"{r.journey.ats.overall_score:.1f} ({r.journey.zone})" for i, r in nh)
-                             + f". DC-13 is then asked the '{by_id['DC-13'].journey.tier_used}' technical questions.",
+                             + f". Before Day 68 both parsed to 0.0 years and an ATS score of about 1 (reject), and DC-13 was asked the 'basics' technical questions; now DC-13 is asked the '{by_id['DC-13'].journey.tier_used}' questions.",
                 "evidence": {i: {"parsed_years": r.journey.resume_years_parsed, "ats": round(r.journey.ats.overall_score, 1), "zone": r.journey.zone} for i, r in nh}})
 
     persona = next(p for p in PERSONAS if p["id"] == "DC-28")

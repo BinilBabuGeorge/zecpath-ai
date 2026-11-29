@@ -6,7 +6,7 @@ Zecpath: AI Job Portal | Internal review report | Built 2026-11-23
 
 Evaluate the system internally and identify improvement areas.
 
-**Headline.** The system is safe by construction and cheap to run, but it has accuracy gaps that can give a candidate a wrong result without any warning. The review found **28 improvements**: **6 at P0** (a candidate can get a wrong or unfair result), 14 at P1, 4 at P2 and 4 at P3. The most serious are that the same resume scores up to 17.4 points lower as a PDF than as a DOCX, that nonsense answers score 56.4 to 75.6 in the screening and HR rounds, and that a resume with no section headings is read as having no experience. None needs a redesign; the first 6 fit in about 15.0 working days.
+**Headline.** The system is safe by construction and cheap to run, but it has accuracy gaps that can give a candidate a wrong result without any warning. The review found **28 improvements**: **6 at P0** (a candidate can get a wrong or unfair result), 14 at P1, 4 at P2 and 4 at P3. The most serious are that the same resume scores up to 17.4 points lower as a PDF than as a DOCX, that nonsense answers score 13.6 to 75.6 in the screening and HR rounds, and that a resume with no section headings is read as having no experience. None needs a redesign; the first 6 fit in about 15.0 working days.
 
 **How to read this.** Every number is measured by a probe that runs on the real engines and the Day 63 demo dataset (`parsers/internal_review.py`); a test fails if this report and the probes disagree. Ratings, impact and effort are the author's judgement and are labelled so. **Reviewer feedback has not yet been collected: 0 entries are recorded.** Section 9 explains how to add it.
 
@@ -67,12 +67,12 @@ How to read each trace: the stages are the real engines run on the candidate's f
 
 | Stage | Input | Output | Note |
 |---|---|---|---|
-| ATS | DOCX resume, job 'Java Backend Developer' | 1.0 -> reject | years parsed 0.0 |
+| ATS | DOCX resume, job 'Java Backend Developer' | 42.5 -> review | years parsed 3.7 |
 | Screening | 7 turns, 7 categories answered | 93.4 | - |
-| HR interview | 6 answers | 89.0 | - |
-| Technical interview | tier basics, 5 answers | 33.7 | - |
+| HR interview | 6 answers | 89.1 | - |
+| Technical interview | tier intermediate, 5 answers | 31.7 | - |
 | Machine test | 2 coding attempts | 69.6 (moderate) | integrity clear |
-| Decision | all round scores | hold_review, Hiring Fit 60.4, confidence 73.1 | Hiring Fit 60.41% is in the review band (50-70). |
+| Decision | all round scores | hold_review, Hiring Fit 61.8, confidence 62.5 | Hiring Fit 61.8% is in the review band (50-70). |
 
 **DC-30: The call drops after three questions.** Expected hold_review; the system said **hold_review**.
 
@@ -123,23 +123,23 @@ Spearman rank correlation between each round and the final Hiring Fit (1.0 = sam
 | Round | Rank agreement |
 |---|---|
 | ats | 0.63 |
-| screening | 0.32 |
-| hr | 0.63 |
+| screening | 0.34 |
+| hr | 0.6 |
 | technical | 0.88 |
-| machine_test | 0.9 |
+| machine_test | 0.91 |
 
-The technical round and machine test carry 60 % of the weight for technical roles, so their high agreement is partly built in. The weakest is the screening round (0.32): it adds little to the order.
+The technical round and machine test carry 60 % of the weight for technical roles, so their high agreement is partly built in. The weakest is the screening round (0.34): it adds little to the order.
 
 ### 4.3 How far apart does each round put candidates?
 
 | Round | n | Min | Max | Mean | Std |
 |---|---|---|---|---|---|
-| ats | 28 | 24.4 | 72.6 | 51.4 | 10.4 |
+| ats | 30 | 24.4 | 72.6 | 50.5 | 10.6 |
 | screening | 29 | 85.1 | 95.0 | 92.1 | 2.5 |
 | hr | 30 | 78.1 | 93.1 | 88.1 | 4.3 |
-| technical | 16 | 11.9 | 77.0 | 48.7 | 23.2 |
+| technical | 16 | 11.9 | 77.0 | 48.6 | 23.3 |
 | machine_test | 16 | 3.0 | 97.0 | 70.0 | 29.6 |
-| hiring_fit | 30 | 38.9 | 86.4 | 72.9 | 13.3 |
+| hiring_fit | 30 | 38.9 | 86.4 | 72.9 | 13.2 |
 
 Screening scores of completed calls span only 85.1 to 95.0.
 
@@ -148,8 +148,8 @@ Screening scores of completed calls span only 85.1 to 95.0.
 | ATS zone | Final outcomes |
 |---|---|
 | shortlist | hold_review 12, rejected 2, selected 3 |
-| review | hold_review 10 |
-| reject | hold_review 3 |
+| review | hold_review 12 |
+| reject | hold_review 1 |
 
 ### 4.5 Negative controls: does nonsense ever score well?
 
@@ -157,8 +157,8 @@ Screening scores of completed calls span only 85.1 to 95.0.
 |---|---|---|
 | ATS: unrelated resume (a designer against the MERN job) | 20.3 | low is right |
 | ATS: one-line resume | 0.1 | low is right |
-| Screening: gibberish x7 | 56.4 | should be low |
-| Screening: 'I do not know' x7 | 56.4 | should be low |
+| Screening: gibberish x7 | 13.6 | should be low |
+| Screening: 'I do not know' x7 | 13.6 | should be low |
 | Screening: off-topic x7 | 60.7 | should be low |
 | HR: gibberish x6 | 33.9 | should be low |
 | HR: 'Yes.' x6 | 33.8 | should be low |
@@ -168,7 +168,7 @@ Screening scores of completed calls span only 85.1 to 95.0.
 | Technical: off-topic x5 | 12.9 | should be low |
 | Machine test: broken code | 3.0 | should be low |
 
-**Scores of 50 or more for nonsense: hr_off_topic, screening_dont_know, screening_gibberish, screening_off_topic.** A screening or HR score is only meaningful if an answer with no content cannot earn a middling one (ACC-02, ACC-03).
+**Scores of 50 or more for nonsense: hr_off_topic, screening_off_topic.** A screening or HR score is only meaningful if an answer with no content cannot earn a middling one (ACC-02, ACC-03).
 
 ### 4.6 Is the score the same for the same resume in a different file type?
 
@@ -176,12 +176,12 @@ The same 30 resume texts, written once as DOCX and once as PDF and read back by 
 
 ### 4.7 Do harmless edits change the score?
 
-89 edits across 5 resumes (skill spellings, headings, formatting, dates, section order). Largest loss -33.9 points, largest gain 10.5. Edits that lose 3 or more points:
+89 edits across 5 resumes (skill spellings, headings, formatting, dates, section order). Largest loss -7.0 points, largest gain 10.5. Edits that lose 3 or more points:
 
 | Edit | Resume | Change | Years read |
 |---|---|---|---|
-| heading: Skills -> Technical Skills | DC-01 | -33.9 | 4.7 -> 4.7 |
-| heading: Skills -> Core Competencies | DC-01 | -33.9 | 4.7 -> 4.7 |
+| heading: Skills -> Core Competencies | DC-22 | -7.0 | 4.1 -> 4.1 |
+| heading: Skills -> Technical Skills | DC-22 | -6.9 | 4.1 -> 4.1 |
 | skill spelling: SFDC / cold-calling | DC-17 | -6.8 | 3.2 -> 3.2 |
 | formatting: bullets '-' -> '*' | DC-22 | -6.3 | 4.1 -> 4.1 |
 | skill spelling: Postgres / SpringBoot / RESTful | DC-01 | -4.6 | 4.7 -> 4.7 |
@@ -194,7 +194,7 @@ Name swap: **0.0** points at most across 8 swaps. Demographic header (DC-28): 59
 
 ### 4.9 The decision rules
 
-The round-disagreement rule is flagged for **24 of 30** candidates on the raw ATS scale and 10 on the common scale; 7 outcomes change between the two (ACC-05). A flag that fires for most candidates stops carrying information.
+The round-disagreement rule is flagged for **25 of 30** candidates on the raw ATS scale and 10 on the common scale; 7 outcomes change between the two (ACC-05). A flag that fires for most candidates stops carrying information.
 
 ## 5. UX issues
 
@@ -206,7 +206,7 @@ This repository has no user interface; its surfaces are the API, its error messa
 
 ### 5.2 Recruiter reports
 
-30 reports, 1019.0 to 1394.0 words (mean 1190.7); **30 are over 1,000 words**. 0 have a cut-off or unbalanced line in the summary, and 1042 escaped underscores (raw rule codes such as machine\_test) appear (UX-02).
+30 reports, 1019.0 to 1316.0 words (mean 1187.0); **30 are over 1,000 words**. 0 have a cut-off or unbalanced line in the summary, and 1035 escaped underscores (raw rule codes such as machine\_test) appear (UX-02).
 
 ### 5.3 API behaviour that surprises a caller
 
@@ -222,21 +222,21 @@ Measured on one shared machine; compare stages with each other, not with another
 
 | Stage | n | Mean ms | Median ms | p95 ms | Max ms |
 |---|---|---|---|---|---|
-| upload | 30 | 9.5 | 8.1 | 16.8 | 18.2 |
-| ats | 30 | 2.1 | 1.9 | 3.0 | 6.8 |
-| screening | 30 | 1.9 | 1.7 | 4.7 | 6.6 |
-| hr_interview | 30 | 3.1 | 2.9 | 4.7 | 5.3 |
-| technical_interview | 16 | 0.2 | 0.2 | 0.4 | 0.4 |
-| aggregation | 30 | 0.1 | 0.1 | 0.1 | 0.1 |
+| upload | 30 | 20.5 | 17.7 | 33.3 | 70.1 |
+| ats | 30 | 4.0 | 3.6 | 7.7 | 8.1 |
+| screening | 30 | 3.6 | 3.6 | 6.2 | 6.8 |
+| hr_interview | 30 | 6.6 | 6.4 | 11.1 | 14.2 |
+| technical_interview | 16 | 0.3 | 0.3 | 0.6 | 0.6 |
+| aggregation | 30 | 0.1 | 0.1 | 0.2 | 0.5 |
 | decision | 30 | 0.0 | 0.0 | 0.1 | 0.1 |
-| report | 30 | 0.4 | 0.3 | 0.6 | 4.0 |
-| machine test, final aggregation and report | 30 | 38.0 | 13.9 | 75.8 | 693.0 |
-| whole candidate | 30 | 55.4 | 29.7 | 93.7 | 713.8 |
+| report | 30 | 0.8 | 0.4 | 4.5 | 5.4 |
+| machine test, final aggregation and report | 30 | 106.2 | 27.1 | 47.3 | 2356.7 |
+| whole candidate | 30 | 142.0 | 61.3 | 114.9 | 2399.2 |
 
-- Resume reading: DOCX 5.8 ms, PDF 16.1 ms on average.
-- ATS scoring: 90 resume-and-job pairs in 0.24 s on one process (377.4 a second).
-- Cold start: the first ATS call in a fresh process takes 867 ms.
-- **No performance bottleneck.** The stage with the largest mean (machine test, final aggregation and report) is dominated by one first-call import cost; its median is 13.9 ms. The Day 60 results (about 22 ms of compute per application, scaling by replicas) still describe the system (PERF-01, PERF-02).
+- Resume reading: DOCX 13.3 ms, PDF 33.7 ms on average.
+- ATS scoring: 90 resume-and-job pairs in 0.61 s on one process (147.0 a second).
+- Cold start: the first ATS call in a fresh process takes 2429 ms.
+- **No performance bottleneck.** The stage with the largest mean (machine test, final aggregation and report) is dominated by one first-call import cost; its median is 27.1 ms. The Day 60 results (about 22 ms of compute per application, scaling by replicas) still describe the system (PERF-01, PERF-02).
 
 ## 7. Engineering and process
 
@@ -244,7 +244,7 @@ Measured on one shared machine; compare stages with each other, not with another
 |---|---|
 | Automated test run on every push | Yes |
 | Engine reads of the wall clock | 9: ats_engine/resume_parsing_service.py:99 date.today(), ats_engine/resume_parsing_service.py:134 date.today(), parsers/audit_trail.py:116 datetime.now(), parsers/behavioral_signal_engine.py:129 time.monotonic(), ... |
-| Lines over 100 characters (the written standard) | 3301 in 78 of 82 modules |
+| Lines over 100 characters (the written standard) | 3314 in 78 of 82 modules |
 | print() calls in engine modules | 12 |
 | Modules without a test file of their own name | 27 of 82 (some are covered by another file) |
 | Dependencies pinned | 11 of 11 |
@@ -259,7 +259,7 @@ Three Day 60 golden tests failed on 2026-11-22, and a fourth on 2026-11-26, alth
 - Personal details do not move the ATS score: swapping names between candidates changes it by at most 0.0 points (8 swaps), and the demographic header changes it by 0.0.
 - The technical interview and the machine test reject nonsense: gibberish, 'I do not know' and off-topic answers score 7.7, 8.9 and 12.9; broken code scores 3.0.
 - 21 of 25 malformed requests get a named error rather than a crash, and 4 more are answered 'not started' with no score.
-- Scoring is cheap: one ATS pair takes about 2.6 ms on a single process (377.4 pairs a second).
+- Scoring is cheap: one ATS pair takes about 6.8 ms on a single process (147.0 pairs a second).
 - A dropped call, a noisy line and a missing round are held for evidence, not rejected (DC-30: hold_review).
 - An integrity tag stops an automatic selection; a missing round makes the result provisional.
 
@@ -274,9 +274,9 @@ The full list is `docs/day64_improvement_list.md`; the order of work is `docs/da
 | Id | Improvement | Priority | Score | Effort (days) |
 |---|---|---|---|---|
 | ACC-01 | Wrapped lines of the Skills section are dropped | P0 | 7.5 | 2.0 |
-| ACC-02 | Nonsense answers earn a middling screening score | P0 | 5.0 | 3.0 |
+| ACC-02 | Nonsense answers: the screening call is fixed (Day 68); the HR round (ACC-03) is not | P0 | 5.0 | 3.0 |
 | ACC-03 | Off-topic HR answers score 75 | P0 | 4.0 | 3.0 |
-| ACC-04 | A resume without section headings is read as having no experience | P0 | 5.0 | 3.0 |
+| ACC-04 | A resume without section headings: years and skills are now read, education and the score gap remain | P0 | 5.0 | 3.0 |
 | ACC-05 | The raw ATS scale makes the round-disagreement rule fire for most candidates | P0 | 6.0 | 2.0 |
 | ENG-02 | Engine code reads today's date | P0 | 6.0 | 2.0 |
 | ACC-06 | Skills the ATS does not know earn nothing | P1 | 4.0 | 3.0 |
