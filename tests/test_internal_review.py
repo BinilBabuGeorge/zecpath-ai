@@ -17,6 +17,7 @@ Timings are excluded everywhere: they differ by machine.
 """
 
 import json
+import re
 import tempfile
 from pathlib import Path
 
@@ -79,6 +80,33 @@ def test_the_negative_controls_cover_every_round_and_the_high_scoring_list_is_co
     assert nc["high_scoring_nonsense"] == sorted(k for k, v in nc.items() if isinstance(v, (int, float)) and v >= 50)
 
 
+_NUMBER = re.compile(r"-?\d+(?:\.\d+)?")
+ROUNDING_TOLERANCE = 0.15
+
+
+def _same_within_rounding(a, b, tol=ROUNDING_TOLERANCE):
+    """Equal, except that a number may differ by the last printed digit.
+
+    Day 69: GitHub's Python 3.12 printed DC-13's HR score as 89.0 where Python 3.11 and a laptop printed 89.1 (the true value sits on the
+    89.05 rounding boundary, so one last-bit difference in a sum decides which way it rounds). That is not a change in the system, so a
+    number, or a number inside a sentence, may differ by up to 0.15. Anything else (a word, a flag, a missing key, a bigger move) must match exactly.
+    """
+    if isinstance(a, dict) and isinstance(b, dict):
+        return a.keys() == b.keys() and all(_same_within_rounding(a[k], b[k], tol) for k in a)
+    if isinstance(a, list) and isinstance(b, list):
+        return len(a) == len(b) and all(_same_within_rounding(x, y, tol) for x, y in zip(a, b))
+    if isinstance(a, bool) or isinstance(b, bool):
+        return a == b
+    if isinstance(a, (int, float)) and isinstance(b, (int, float)):
+        return abs(a - b) <= tol
+    if isinstance(a, str) and isinstance(b, str):
+        if a == b:
+            return True
+        na, nb = _NUMBER.findall(a), _NUMBER.findall(b)
+        return _NUMBER.split(a) == _NUMBER.split(b) and len(na) == len(nb) and all(abs(float(x) - float(y)) <= tol for x, y in zip(na, nb))
+    return a == b
+
+
 def test_the_deterministic_evidence_matches_the_committed_evidence():
     committed = json.loads((REVIEW / "day64_evidence.json").read_text(encoding="utf-8"))
     fresh = json.loads(json.dumps(_evidence()))
@@ -86,7 +114,8 @@ def test_the_deterministic_evidence_matches_the_committed_evidence():
         if key == "engineering":                              # describes the repository itself, which changes whenever a file is added
             assert set(committed[key]) == set(fresh[key])
             continue
-        assert committed[key] == fresh[key], f"{key} changed: run python run_day64_internal_review.py and read what moved"
+        if not _same_within_rounding(committed[key], fresh[key]):
+            assert committed[key] == fresh[key], f"{key} changed: run python run_day64_internal_review.py and read what moved"
 
 
 def test_name_swap_and_demographic_header_do_not_move_the_ats_score():
