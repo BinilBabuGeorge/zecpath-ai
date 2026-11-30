@@ -90,9 +90,9 @@ The PRD (Parts 1 to 6) describes 100 phases. This repository is the AI layer onl
 | Python files in the AI layer | 82 |
 | Engines in `parsers/` | 70 |
 | Services (stable API boundary) | 7 |
-| Test files / test functions | 72 / 1,687 |
+| Test files / test functions | 73 / 1,693 |
 | API version | 1.0 |
-| Documents in `docs/` | 72 |
+| Documents in `docs/` | 75 |
 
 The last full regression recorded in the repository (Day 61) reports 2,017 passed and 6 skipped; a parametrised test counts once per case, which is why that is more than the number of test functions.
 
@@ -772,7 +772,7 @@ There is no gateway, queue, load balancer, autoscaler or cluster in this project
 
 ### 9.1 Tests
 
-1,687 test functions in 72 files under `tests/`, one file per module, plain `pytest`. The Day 61 full regression: 2,017 passed, 6 skipped. Run `pytest --cov=. --cov-report=term-missing` for coverage.
+1,693 test functions in 73 files under `tests/`, one file per module, plain `pytest`. The Day 61 full regression: 2,017 passed, 6 skipped. Run `pytest --cov=. --cov-report=term-missing` for coverage.
 
 **Python 3.11 and 3.12 differ in one place.** Python 3.12 made `sum()` on floats more exact, which moves a few HR scores by 0.1 at rounding boundaries. The Day 60 golden test therefore has two golden files and reads the one that matches the Python it runs on (`tests/golden/make_day60_golden.py` explains why). Never regenerate a golden file from optimised code: that compares the code with itself.
 
@@ -932,3 +932,6 @@ Every day's work has its own document in `docs/`.
 | `docs/day64_review_session_kit.md` | Day 64: Reviewer Session Kit |
 | `docs/day65_feature_enhancement_report.md` | Day 65 – Final Enhancements & Feature Polish |
 | `docs/day68_bug_fix_report.md` | Day 68 – Final Optimization & Bug Fixing |
+| `docs/day69_ai_roadmap.md` | Day 69 – Zecpath AI Roadmap |
+| `docs/day69_internship_portfolio.md` | AI Internship Portfolio – Binil |
+| `docs/INDEX.md` | Documentation index |
