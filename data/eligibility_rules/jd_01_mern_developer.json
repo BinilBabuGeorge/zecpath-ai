@@ -1,0 +1,17 @@
+{
+  "job_id": "jd_01_mern_developer",
+  "min_ats_score": null,
+  "mandatory_skills": ["React.js", "Node.js"],
+  "min_experience_years": 1.0,
+  "max_experience_years": null,
+  "allowed_locations": null,
+  "require_availability": false,
+  "_comments": {
+    "min_ats_score": "null = defer to ranking_engine's category-aware zone thresholds (Day 20) instead of a flat cutoff -- recommended default.",
+    "mandatory_skills": "React.js and Node.js are the two skills this role cannot function without; MongoDB is deliberately NOT listed here even though it's in the JD, since a candidate using an equivalent database (see resume_12_partial_mern_match) may still be worth a screening call.",
+    "min_experience_years": "1 year floor -- excludes true freshers from an auto-call, but see data/eligibility_rules/jd_01_junior_track.json for a variant that doesn't.",
+    "max_experience_years": "Deliberately unset -- do not penalize overqualified/senior candidates (Day 20 finding).",
+    "allowed_locations": "Unset -- this role is remote-friendly.",
+    "require_availability": "False -- notice period is asked on the AI screening call itself, not gated here."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "overall_score": 29.7,
+  "role_category": "tech",
+  "explanation": "Role category: 'tech'. Strongest contributor: education (86.5/100, contributing 18.5 points). Note: 1 component(s) had missing data -- see missing_data_notes.",
+  "missing_data_notes": [
+    "experience: No work experience entries found on resume -- weight redistributed to other components"
+  ],
+  "components": [
+    {
+      "name": "skill_match",
+      "score": 20.0,
+      "base_weight": 0.35,
+      "effective_weight": 0.5,
+      "contribution": 10.0,
+      "available": true,
+      "details": {
+        "matched_skills": [
+          "Git",
+          "React.js"
+        ],
+        "missing_skills": [
+          "CI/CD",
+          "Docker",
+          "Express.js",
+          "Kubernetes",
+          "MongoDB",
+          "Node.js",
+          "REST APIs",
+          "TypeScript"
+        ],
+        "required_count": 10,
+        "matched_count": 2
+      }
+    },
+    {
+      "name": "experience",
+      "score": 0.0,
+      "base_weight": 0.3,
+      "effective_weight": 0.0,
+      "contribution": 0.0,
+      "available": false,
+      "details": {
+        "reason": "No work experience entries found on resume"
+      }
+    },
+    {
+      "name": "education",
+      "score": 86.5,
+      "base_weight": 0.15,
+      "effective_weight": 0.214,
+      "contribution": 18.5,
+      "available": true,
+      "details": {
+        "best_matching_degree": "B.Tech",
+        "degree_level_score": 100.0,
+        "field_match_score": 70.0,
+        "certification_bonus": 0.0
+      }
+    },
+    {
+      "name": "semantic",
+      "score": 4.1,
+      "base_weight": 0.2,
+      "effective_weight": 0.286,
+      "contribution": 1.2,
+      "available": true,
+      "details": {
+        "component_scores": {
+          "skills": 0.0536,
+          "experience": 0.0,
+          "overall": 0.0863
+        }
+      }
+    }
+  ]
+}

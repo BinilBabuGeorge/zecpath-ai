@@ -1,0 +1,13 @@
+{
+  "file_path": "data\\raw_resumes\\docx\\resume_04_data_analyst.docx",
+  "file_type": "docx",
+  "line_count": 17,
+  "detected_sections": [
+    "Summary",
+    "Skills",
+    "Experience",
+    "Education",
+    "Certifications"
+  ],
+  "warnings": []
+}

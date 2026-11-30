@@ -1,0 +1,58 @@
+[
+  {
+    "line": "Name: Karthik Iyer",
+    "section": "Other"
+  },
+  {
+    "line": "Designation: Data Analyst",
+    "section": "Other"
+  },
+  {
+    "line": "Location: Chennai, India",
+    "section": "Other"
+  },
+  {
+    "line": "Email: karthik.iyer@example.com",
+    "section": "Other"
+  },
+  {
+    "line": "Phone: +91-90000-00004",
+    "section": "Other"
+  },
+  {
+    "line": "Summary:",
+    "section": "Other"
+  },
+  {
+    "line": "2.5 years analyzing business data to drive product decisions.",
+    "section": "Other"
+  },
+  {
+    "line": "Skills: SQL, Python, Power BI, Excel, Statistics, Data Visualization, Pandas",
+    "section": "Skills"
+  },
+  {
+    "line": "- Data Analyst, Finlytics Corp (Feb 2023 - Present)",
+    "section": "Work Experience"
+  },
+  {
+    "line": "Built dashboards tracking KPIs for 5 business units.",
+    "section": "Work Experience"
+  },
+  {
+    "line": "- Business Analyst Intern, Quantify Analytics (Jan 2022 - Dec 2022)",
+    "section": "Work Experience"
+  },
+  {
+    "line": "Automated monthly reporting, saving 10 hours/week.",
+    "section": "Work Experience"
+  },
+  {
+    "line": "- B.Sc in Statistics, Loyola College Chennai, 2022",
+    "section": "Education"
+  },
+  {
+    "line": "- Google Data Analytics Certificate (2022)",
+    "section": "Certifications"
+  }
+]

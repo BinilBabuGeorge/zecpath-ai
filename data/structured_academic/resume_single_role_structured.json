@@ -1,0 +1,21 @@
+{
+  "education": [
+    {
+      "raw_degree": "M.Des",
+      "degree": "M.Des",
+      "level": "Master's",
+      "field_of_study": "Interaction Design",
+      "institution": "IDC School of Design",
+      "year": 2023
+    }
+  ],
+  "certifications": [],
+  "relevance": {
+    "overall_score": 86.5,
+    "degree_level_score": 100.0,
+    "field_match_score": 70.0,
+    "certification_bonus": 0.0,
+    "best_matching_degree": "M.Des",
+    "matching_certifications": []
+  }
+}

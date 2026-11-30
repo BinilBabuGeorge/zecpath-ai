@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "title": "UX Researcher",
+      "company": "Formcraft Design",
+      "start": "2024-01",
+      "end": "Present",
+      "duration_months": 32,
+      "description": "Conducts user interviews and usability testing for the mobile app redesign."
+    }
+  ],
+  "total_experience": {
+    "years": 2.7,
+    "months": 32,
+    "gap_count": 0,
+    "overlap_count": 0
+  },
+  "relevance": {
+    "target_title": "UX Researcher",
+    "overall_score": 65.0,
+    "role_breakdown": [
+      {
+        "title": "UX Researcher",
+        "company": "Formcraft Design",
+        "title_similarity": 1.0,
+        "skill_overlap": 0.0,
+        "recency_weight": 1.0,
+        "role_score": 65.0
+      }
+    ]
+  }
+}

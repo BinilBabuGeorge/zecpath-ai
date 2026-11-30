@@ -1,0 +1,67 @@
+[
+  {
+    "line": "Name: Neha Kapadia",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Designation: Cloud Solutions Engineer",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Location: Pune, India",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Email: neha.kapadia@example.com",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Phone: +91-90000-00014",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Cloud engineer with 3 years designing infrastructure on AWS and GCP.",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "AWS, GCP, Terraform, Kubernetes, Python, CI/CD",
+    "predicted": "Skills",
+    "method": "fallback"
+  },
+  {
+    "line": "Cloud Solutions Engineer, NimbusStack (Apr 2022 - Present)",
+    "predicted": "Work Experience",
+    "method": "fallback"
+  },
+  {
+    "line": "Migrated 40+ services to a multi-region Kubernetes setup, cutting downtime by 60%.",
+    "predicted": "Work Experience",
+    "method": "fallback"
+  },
+  {
+    "line": "Site Reliability Intern, GridWorks (May 2021 - Mar 2022)",
+    "predicted": "Work Experience",
+    "method": "fallback"
+  },
+  {
+    "line": "Automated infrastructure provisioning using Terraform modules.",
+    "predicted": "Work Experience",
+    "method": "fallback"
+  },
+  {
+    "line": "B.Tech in Computer Science, COEP Pune, 2021",
+    "predicted": "Education",
+    "method": "fallback"
+  },
+  {
+    "line": "AWS Solutions Architect - Associate, Amazon Web Services (2023)",
+    "predicted": "Other",
+    "method": "fallback"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "education": [
+    {
+      "raw_degree": "MBA",
+      "degree": "MBA",
+      "level": "Master's",
+      "field_of_study": null,
+      "institution": "Indian Institute of Management Bangalore",
+      "year": 2019
+    }
+  ],
+  "certifications": [],
+  "relevance": {
+    "overall_score": 86.5,
+    "degree_level_score": 100.0,
+    "field_match_score": 70.0,
+    "certification_bonus": 0.0,
+    "best_matching_degree": "MBA",
+    "matching_certifications": []
+  }
+}

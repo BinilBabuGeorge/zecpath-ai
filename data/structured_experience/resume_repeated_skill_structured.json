@@ -1,0 +1,48 @@
+{
+  "entries": [
+    {
+      "title": "Backend Developer",
+      "company": "StackForge",
+      "start": "2022-02",
+      "end": "Present",
+      "duration_months": 55,
+      "description": "Wrote Python services handling 1M+ requests/day. Optimized Python code paths, reducing average latency by 30%."
+    },
+    {
+      "title": "Python Developer Intern",
+      "company": "CodeWorks",
+      "start": "2021-06",
+      "end": "2022-01",
+      "duration_months": 8,
+      "description": "Built internal tools in Python for the data team."
+    }
+  ],
+  "total_experience": {
+    "years": 5.2,
+    "months": 63,
+    "gap_count": 0,
+    "overlap_count": 0
+  },
+  "relevance": {
+    "target_title": "Unknown Role",
+    "overall_score": 10.4,
+    "role_breakdown": [
+      {
+        "title": "Backend Developer",
+        "company": "StackForge",
+        "title_similarity": 0.14,
+        "skill_overlap": 0.0,
+        "recency_weight": 1.0,
+        "role_score": 9.0
+      },
+      {
+        "title": "Python Developer Intern",
+        "company": "CodeWorks",
+        "title_similarity": 0.23,
+        "skill_overlap": 0.0,
+        "recency_weight": 0.31,
+        "role_score": 14.9
+      }
+    ]
+  }
+}

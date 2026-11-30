@@ -1,0 +1,165 @@
+{
+  "contract_version": "1.0",
+  "as_of_date": "2026-11-01",
+  "counts": {
+    "schemas": 24,
+    "operations": 9,
+    "error_codes": 19
+  },
+  "real_calls": {
+    "resume_parsing": {
+      "files": 20,
+      "valid": 20
+    },
+    "ats": {
+      "responses": 16,
+      "valid": 16
+    },
+    "ats_batch": {
+      "valid": true,
+      "equals_single_request": true,
+      "total": 16
+    },
+    "screening_valid": true,
+    "hr_valid": true,
+    "technical_valid": true,
+    "decision_valid": true
+  },
+  "error_agreement": {
+    "cases": 8,
+    "same_code": 8
+  },
+  "timing": {
+    "parse_resume_docx": {
+      "p50_ms": 16.43,
+      "p95_ms": 27.37,
+      "runs": 30
+    },
+    "parse_resume_pdf": {
+      "p50_ms": 32.15,
+      "p95_ms": 41.91,
+      "runs": 30
+    },
+    "score_ats": {
+      "p50_ms": 6.47,
+      "p95_ms": 7.42,
+      "runs": 30
+    },
+    "score_screening": {
+      "p50_ms": 3.74,
+      "p95_ms": 4.0,
+      "runs": 30
+    },
+    "score_interview_hr": {
+      "p50_ms": 3.35,
+      "p95_ms": 3.43,
+      "runs": 30
+    },
+    "score_interview_technical": {
+      "p50_ms": 0.1,
+      "p95_ms": 0.13,
+      "runs": 30
+    },
+    "recommend_decision": {
+      "p50_ms": 0.09,
+      "p95_ms": 0.12,
+      "runs": 30
+    },
+    "ats_batch_16": {
+      "p50_ms": 105.07,
+      "p95_ms": 109.23,
+      "runs": 10
+    }
+  },
+  "slowest_sync_p95_ms": 41.91,
+  "batch_basis": {
+    "resumes": 16,
+    "per_pair_ms": 110.9,
+    "shared_ms": 82.6,
+    "max_score_difference": 0.3,
+    "zone_changes": 1
+  },
+  "retry_simulation": {
+    "two_503_then_ok": {
+      "attempts": 3,
+      "delays_s": [
+        0.5,
+        1.0
+      ],
+      "result": "success",
+      "stopped_because": null
+    },
+    "four_timeouts": {
+      "attempts": 4,
+      "delays_s": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "result": "error",
+      "stopped_because": "retries_exhausted"
+    },
+    "bad_input": {
+      "attempts": 1,
+      "delays_s": [],
+      "result": "error",
+      "stopped_because": "not_retryable"
+    },
+    "rate_limited_once": {
+      "attempts": 2,
+      "delays_s": [
+        3.0
+      ],
+      "result": "success",
+      "stopped_because": null
+    }
+  },
+  "access_check": {
+    "touches": 20,
+    "allowed": 17,
+    "gaps": [
+      [
+        "parse_resume",
+        "resume",
+        "write"
+      ],
+      [
+        "score_ats",
+        "job_store",
+        "read"
+      ],
+      [
+        "score_ats_batch",
+        "job_store",
+        "read"
+      ]
+    ],
+    "gaps_all_documented": true
+  },
+  "request_sizes": {
+    "parse_resume": {
+      "schema_worst_case_bytes": 2576,
+      "proposed_cap_bytes": 16384
+    },
+    "score_ats": {
+      "schema_worst_case_bytes": 1651200,
+      "proposed_cap_bytes": 1048576
+    },
+    "score_ats_batch": {
+      "schema_worst_case_bytes": 160851200,
+      "proposed_cap_bytes": 10485760
+    },
+    "score_screening": {
+      "schema_worst_case_bytes": 16007456,
+      "proposed_cap_bytes": 2097152
+    },
+    "score_interview": {
+      "schema_worst_case_bytes": 16000080,
+      "proposed_cap_bytes": 2097152
+    },
+    "recommend_decision": {
+      "schema_worst_case_bytes": 416,
+      "proposed_cap_bytes": 16384
+    }
+  }
+}

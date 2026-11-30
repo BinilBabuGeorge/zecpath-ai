@@ -1,0 +1,65 @@
+{
+  "_readme": "Manual review judgments for 12 resume/JD pairs, covering tech roles, non-tech roles, fresher resumes, and senior profiles per the Day 17 brief. Written by reading the resume and JD text directly and reasoning about fit -- NOT by running score_candidate()/rank_candidates() and copying their output (same discipline as generate_ground_truth.py from the section-classifier days). That is what makes the precision/recall comparison in run_day17_testing.py meaningful instead of circular. expected_zone follows ranking_engine's three zones: SHORTLIST, REVIEW, REJECT.",
+  "pairs": [
+    {
+      "resume_id": "resume_01_mern_developer", "jd_id": "jd_01_mern_developer",
+      "category": "tech", "experience_level": "mid", "expected_zone": "SHORTLIST",
+      "reasoning": "8/10 required skills present incl. MongoDB via certification, 3y experience sits inside the 2-4y band, CS degree matches. Clear, direct match."
+    },
+    {
+      "resume_id": "resume_11_python_backend_dev", "jd_id": "jd_01_mern_developer",
+      "category": "tech", "experience_level": "mid", "expected_zone": "REJECT",
+      "reasoning": "Entirely different stack (Python/Django/PostgreSQL vs Node/React/MongoDB) -- zero of the core required skills present."
+    },
+    {
+      "resume_id": "resume_12_partial_mern_match", "jd_id": "jd_01_mern_developer",
+      "category": "tech", "experience_level": "mid", "expected_zone": "REVIEW",
+      "reasoning": "Has React/Node/Express/Git but uses PostgreSQL instead of MongoDB -- a genuine partial mismatch worth a human look, not an auto-reject given strong overlap elsewhere."
+    },
+    {
+      "resume_id": "resume_13_fresher_no_experience", "jd_id": "jd_01_mern_developer",
+      "category": "tech", "experience_level": "fresher", "expected_zone": "REVIEW",
+      "reasoning": "Core skills (React, JS) are genuinely present, but zero professional experience against a role wanting 2-4y. This is a seniority gap, not a skills mismatch -- worth reviewing for a junior-track opening, not an outright reject or shortlist."
+    },
+    {
+      "resume_id": "resume_16_senior_backend_lead", "jd_id": "jd_03_frontend_engineer_mern",
+      "category": "tech", "experience_level": "senior", "expected_zone": "SHORTLIST",
+      "reasoning": "6.5y, all required MERN skills plus TypeScript/Docker as bonus items, well within the 3-5y band. Strong senior match."
+    },
+    {
+      "resume_id": "resume_01_mern_developer", "jd_id": "jd_03_frontend_engineer_mern",
+      "category": "tech", "experience_level": "mid", "expected_zone": "REVIEW",
+      "reasoning": "Skills overlap closely and 3y just meets the 3-5y minimum, but jd_03 is explicitly frontend-focused while this candidate's most substantial recent work is backend API/migration work. Worth a human confirming frontend depth before shortlisting outright."
+    },
+    {
+      "resume_id": "resume_16_senior_backend_lead", "jd_id": "jd_01_mern_developer",
+      "category": "tech", "experience_level": "senior", "expected_zone": "SHORTLIST",
+      "reasoning": "Role-adaptability check: candidate is overqualified in years (6.5y vs a 2-4y band) but has every required skill. More experience should not disqualify a candidate -- this tests whether the engine unfairly penalizes seniority against a junior-scoped JD."
+    },
+    {
+      "resume_id": "resume_03_sales_executive", "jd_id": "jd_02_sales_executive",
+      "category": "non-tech", "experience_level": "mid", "expected_zone": "SHORTLIST",
+      "reasoning": "Same function, same tools (Salesforce CRM, cold calling, lead gen), experience band matches exactly. Direct, strong match."
+    },
+    {
+      "resume_id": "resume_05_hr_executive", "jd_id": "jd_02_sales_executive",
+      "category": "non-tech", "experience_level": "mid", "expected_zone": "REJECT",
+      "reasoning": "Different business function entirely -- recruitment/onboarding/payroll skills don't transfer to a sales quota-carrying role."
+    },
+    {
+      "resume_id": "resume_09_accountant", "jd_id": "jd_02_sales_executive",
+      "category": "non-tech", "experience_level": "mid", "expected_zone": "REJECT",
+      "reasoning": "Accounting/statutory-compliance skillset (Tally, GST, reconciliation) has zero overlap with sales requirements."
+    },
+    {
+      "resume_id": "resume_10_customer_support", "jd_id": "jd_04_business_development_executive",
+      "category": "non-tech", "experience_level": "mid", "expected_zone": "REVIEW",
+      "reasoning": "Adjacent function -- CRM tool familiarity and client communication transfer partially, but lacks core cold-calling/lead-generation/negotiation experience. Worth a look, not an auto-shortlist or auto-reject."
+    },
+    {
+      "resume_id": "resume_08_digital_marketer", "jd_id": "jd_04_business_development_executive",
+      "category": "non-tech", "experience_level": "mid", "expected_zone": "REJECT",
+      "reasoning": "Marketing/campaign skillset (SEO, paid ads, analytics) doesn't map to direct B2B sales negotiation and cold-outreach requirements."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "education": [
+    {
+      "raw_degree": "B.Com",
+      "degree": "B.Com",
+      "level": "Bachelor's",
+      "field_of_study": null,
+      "institution": "Osmania University",
+      "year": 2019
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Tally Certified Professional",
+      "issuer": null,
+      "year": 2020,
+      "category": "Finance/Accounting"
+    }
+  ],
+  "relevance": {
+    "overall_score": 83.5,
+    "degree_level_score": 100.0,
+    "field_match_score": 30.0,
+    "certification_bonus": 15.0,
+    "best_matching_degree": "B.Com",
+    "matching_certifications": [
+      "Tally Certified Professional"
+    ]
+  }
+}

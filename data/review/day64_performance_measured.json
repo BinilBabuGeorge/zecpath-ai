@@ -1,0 +1,98 @@
+{
+  "stage_ms": {
+    "upload": {
+      "n": 30,
+      "mean": 20.5,
+      "p50": 17.7,
+      "p95": 33.3,
+      "max": 70.1
+    },
+    "ats": {
+      "n": 30,
+      "mean": 4.0,
+      "p50": 3.6,
+      "p95": 7.7,
+      "max": 8.1
+    },
+    "screening": {
+      "n": 30,
+      "mean": 3.6,
+      "p50": 3.6,
+      "p95": 6.2,
+      "max": 6.8
+    },
+    "hr_interview": {
+      "n": 30,
+      "mean": 6.6,
+      "p50": 6.4,
+      "p95": 11.1,
+      "max": 14.2
+    },
+    "technical_interview": {
+      "n": 16,
+      "mean": 0.3,
+      "p50": 0.3,
+      "p95": 0.6,
+      "max": 0.6
+    },
+    "aggregation": {
+      "n": 30,
+      "mean": 0.1,
+      "p50": 0.1,
+      "p95": 0.2,
+      "max": 0.5
+    },
+    "decision": {
+      "n": 30,
+      "mean": 0.0,
+      "p50": 0.0,
+      "p95": 0.1,
+      "max": 0.1
+    },
+    "report": {
+      "n": 30,
+      "mean": 0.8,
+      "p50": 0.4,
+      "p95": 4.5,
+      "max": 5.4
+    },
+    "machine test, final aggregation and report": {
+      "n": 30,
+      "mean": 106.2,
+      "p50": 27.1,
+      "p95": 47.3,
+      "max": 2356.7
+    },
+    "whole candidate": {
+      "n": 30,
+      "mean": 142.0,
+      "p50": 61.3,
+      "p95": 114.9,
+      "max": 2399.2
+    }
+  },
+  "slowest_stage_by_mean": "machine test, final aggregation and report",
+  "resume_extraction_ms": {
+    "docx": {
+      "n": 20,
+      "mean": 13.3,
+      "p50": 11.9,
+      "p95": 21.2,
+      "max": 21.2
+    },
+    "pdf": {
+      "n": 10,
+      "mean": 33.7,
+      "p50": 29.3,
+      "p95": 70.1,
+      "max": 70.1
+    }
+  },
+  "ats_single_process": {
+    "pairs": 90,
+    "seconds": 0.61,
+    "per_second": 147.0
+  },
+  "cold_start_first_ats_ms": 2429,
+  "note": "Measured on one shared machine; compare stages with each other, not with another computer."
+}

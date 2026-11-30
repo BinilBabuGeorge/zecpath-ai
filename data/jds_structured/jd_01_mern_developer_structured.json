@@ -1,0 +1,55 @@
+{
+  "jobId": "JOB-0001",
+  "jobTitle": "MERN Stack Developer",
+  "jobTitleOriginal": "MERN Stack Developer",
+  "department": "Engineering",
+  "location": "Bengaluru (Hybrid)",
+  "employmentType": "full-time",
+  "experienceRequired": {
+    "minYears": 2.0,
+    "maxYears": 4.0
+  },
+  "requiredSkills": [
+    {
+      "name": "Strong proficiency in React.js and Node.js",
+      "category": "domain"
+    },
+    {
+      "name": "Experience with MongoDB and Express.js",
+      "category": "domain"
+    },
+    {
+      "name": "Familiarity with REST API design",
+      "category": "domain"
+    },
+    {
+      "name": "Working knowledge of Git and CI/CD pipelines",
+      "category": "domain"
+    }
+  ],
+  "niceToHaveSkills": [
+    {
+      "name": "TypeScript experience",
+      "category": "domain"
+    },
+    {
+      "name": "Docker/Kubernetes exposure",
+      "category": "domain"
+    }
+  ],
+  "educationRequired": {
+    "degree": "B.Tech/B.E. in Computer Science or related field",
+    "mandatory": true
+  },
+  "responsibilities": [
+    "Design and implement REST APIs",
+    "Build reusable React components",
+    "Collaborate with product and design teams",
+    "Participate in code reviews"
+  ],
+  "salaryRange": {
+    "min": 800000,
+    "max": 1400000,
+    "currency": "INR"
+  }
+}

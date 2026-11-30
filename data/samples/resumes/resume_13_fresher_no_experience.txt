@@ -1,0 +1,13 @@
+Name: Rohit Sinha
+Designation: Junior Frontend Developer
+Location: Noida, India
+Email: rohit.sinha@example.com
+Phone: +91-90000-00060
+
+Summary:
+Recent computer science graduate passionate about frontend development.
+
+Skills: React.js, JavaScript, HTML, CSS, Git
+
+Education:
+- B.Tech in Computer Science, ABES Engineering College, 2024

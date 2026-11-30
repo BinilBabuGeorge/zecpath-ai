@@ -1,0 +1,19 @@
+Name: Neha Kapadia
+Designation: Cloud Solutions Engineer
+Location: Pune, India
+Email: neha.kapadia@example.com
+Phone: +91-90000-00014
+
+Cloud engineer with 3 years designing infrastructure on AWS and GCP.
+
+AWS, GCP, Terraform, Kubernetes, Python, CI/CD
+
+Cloud Solutions Engineer, NimbusStack (Apr 2022 - Present)
+Migrated 40+ services to a multi-region Kubernetes setup, cutting downtime by 60%.
+
+Site Reliability Intern, GridWorks (May 2021 - Mar 2022)
+Automated infrastructure provisioning using Terraform modules.
+
+B.Tech in Computer Science, COEP Pune, 2021
+
+AWS Solutions Architect - Associate, Amazon Web Services (2023)

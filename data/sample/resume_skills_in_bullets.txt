@@ -1,0 +1,24 @@
+Name: Meera Krishnan
+Designation: Full Stack Developer
+Location: Bengaluru, India
+Email: meera.krishnan@example.com
+Phone: +91-90000-00020
+
+Summary:
+Full-stack developer (MERN) with 3 years shipping production features.
+
+Skills:
+JavaScript, HTML, CSS, Git
+
+Experience:
+- Full Stack Developer, Loopstack Technologies (Jan 2023 - Present)
+  Built REST APIs with Node.js and Express, deployed via Docker on AWS.
+  Migrated the frontend from plain JS to TypeScript, using React for the new UI layer.
+- Software Engineer Intern, PixelForge (Jun 2022 - Dec 2022)
+  Wrote PostgreSQL queries and optimized MongoDB indexes for a reporting dashboard.
+
+Education:
+- B.Tech in Computer Science, RV College of Engineering, 2022
+
+Certifications:
+- AWS Certified Developer Associate (2023)

@@ -1,0 +1,581 @@
+{
+ "_note": "SCRIPTED candidates for the Day 56 simulation. Candidate answers and 'acceptable' outcomes were written by the author BEFORE the pipeline was run. They are design intent, not independent human judgement and not real candidate data. Technical answers are keyed by the tier the candidate is actually asked (a person answers the question in front of them). On a re-ask the candidate gives the short 'reask' answer if one is scripted, otherwise repeats the original.",
+ "scenarios": [
+  {
+   "id": "S1",
+   "label": "Aligned strong (mid-level MERN)",
+   "probe": "baseline: strong, honest candidate",
+   "resume": "resume_01_mern_developer",
+   "jd": "jd_01_mern_developer",
+   "role_type": "technical",
+   "domain": "mern",
+   "screening": [
+    {
+     "text": "Hi, I'm Ananya Rao, a MERN stack developer based in Bengaluru.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I have a B.Tech in Computer Science from VIT Vellore.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I have around three years of experience in full stack development.",
+     "confidence": 0.92
+    },
+    {
+     "text": "My main skills are React, Node.js, Express, MongoDB, REST APIs and TypeScript.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I'm currently in Bengaluru.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I'm expecting around twelve lakhs per annum.",
+     "confidence": 0.92
+    },
+    {
+     "text": "My notice period is thirty days.",
+     "confidence": 0.92
+    }
+   ],
+   "hr": [
+    "I'm a full stack developer with about three years of experience on the MERN stack. At Brightwave I built and maintained REST APIs for around fifty thousand daily users and led our move to TypeScript. I enjoy owning features from design to deployment.",
+    "I started as a junior developer building React dashboards, then moved into backend work and became responsible for API design. That progression taught me to think about reliability and about the people who use what I build.",
+    "My strength is breaking big problems into small testable steps and communicating clearly with product and design. A weakness has been taking on too much myself, so I now delegate earlier and use code reviews to share ownership.",
+    "I work best in teams that review each other's code openly. Once a disagreement over an API contract stalled us, so I proposed a short design doc, we compared options together, and we shipped on time with a better design.",
+    "In two to three years I want to be a senior engineer who mentors others and contributes to architecture decisions, while staying hands-on with code.",
+    "I can join within thirty days after my notice period, I'm comfortable with a hybrid setup in Bengaluru, and I'm committed to staying long enough to deliver real impact."
+   ],
+   "technical": {
+    "basics": [
+     "I'm a recent graduate and I've built React projects including a task manager and a weather app.",
+     "In my college project I built the frontend in React with components and used props to pass data between them. I also connected it to a simple API.",
+     "A component in React is a reusable piece of UI, and state is the data a component manages that causes it to re-render when it changes. Props pass data from a parent to a child.",
+     "An API lets the frontend talk to the backend over HTTP using requests like GET and POST, and the server returns JSON.",
+     "I would use the browser developer tools to check the network tab and the console for errors, then trace which request or component fails."
+    ],
+    "intermediate": [
+     "I'm a full-stack developer with about three years on the MERN stack. I recently led our migration of APIs from JavaScript to TypeScript and built REST endpoints serving around fifty thousand daily users.",
+     "I built an internal admin platform end to end: I owned the Express and MongoDB backend, designed the REST API, and chose React with Redux for the dashboard. Key decisions were JWT authentication, pagination on heavy endpoints, and containerizing with Docker.",
+     "Node.js is single-threaded and non-blocking. The event loop runs in phases, like the timers phase and the poll phase, and takes callbacks from the task queue. Heavy I/O is delegated by libuv to a background thread pool, so the main thread stays free, and promise microtasks run between phases.",
+     "Indexes let MongoDB avoid a full collection scan, giving faster lookups. They use a B-tree structure. The trade-off is slower writes and extra storage overhead, and compound indexes over multiple fields serve queries that filter and sort together.",
+     "I'd start with logs and monitoring metrics to see where requests stall, then reproduce it with a load test. Typical causes are an exhausted connection pool or resource limits, or slow downstream dependencies like database latency, so I'd check those and tune timeout settings."
+    ],
+    "advanced": [
+     "I'm a Python backend developer teaching myself the MERN stack. I've built two full projects with React, Node and MongoDB.",
+     "On my second project I built a REST API with Express and MongoDB and a React frontend, with JWT authentication and pagination, and deployed it with Docker.",
+     "Context re-renders consumers when its value changes, so for frequently changing state I'd use Redux, which gives a single source of truth and predictable state, though with extra boilerplate. For simpler cases Zustand has a lower learning curve.",
+     "Sharding spreads data across nodes. The key point is the shard key; a bad one creates hotspots. Cross-shard queries are slower because they must be routed to several shards.",
+     "I'd use WebSockets for real-time updates and handle conflicts with operational transform or a CRDT approach. For scale I'd run several servers behind a load balancer and share state through Redis pub/sub."
+    ]
+   },
+   "acceptable": [
+    "selected"
+   ],
+   "rationale": "strong, consistent evidence at every stage; the resume and the screening claim agree",
+   "reask": {
+    "introduction": "I'm Ananya, a MERN stack developer."
+   }
+  },
+  {
+   "id": "S2",
+   "label": "Senior strong (tech lead)",
+   "probe": "advanced-tier path",
+   "resume": "resume_16_senior_backend_lead",
+   "jd": "jd_01_mern_developer",
+   "role_type": "technical",
+   "domain": "mern",
+   "screening": [
+    {
+     "text": "I'm Arjun Nair, a tech lead working on the MERN stack in Bengaluru.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I have a B.Tech in Computer Science from IIT Guwahati.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I have about eight years of experience, leading teams for the last few.",
+     "confidence": 0.92
+    },
+    {
+     "text": "React, Node.js, MongoDB, Kubernetes, CI/CD and system design.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I'm in Bengaluru.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I'm expecting around thirty lakhs per annum.",
+     "confidence": 0.92
+    },
+    {
+     "text": "My notice period is sixty days.",
+     "confidence": 0.92
+    }
+   ],
+   "hr": [
+    "I'm a tech lead with six and a half years on the MERN stack. I lead a team of five engineers, own architecture and code review standards, and have scaled systems past five hundred thousand daily users. I like turning ambiguous product goals into reliable systems.",
+    "I began as a software engineer building React components and Express backends, then moved to senior roles migrating a monolith to containers, and now lead a team. Each step added more responsibility for design and for other people's growth.",
+    "My strength is making complex trade-offs explicit and bringing a team to a decision. My weakness is that I used to review too much myself, so I now set clear standards and coach reviewers instead.",
+    "I believe in blameless retrospectives and written design decisions. When two engineers disagreed on a data model, I had each present trade-offs, we agreed on measurable criteria, and the team owned the outcome.",
+    "I want to grow into an engineering manager or principal role where I can shape technical direction and develop engineers, while keeping my hands in the code.",
+    "I can join in sixty days, I'm open to the Bengaluru hybrid model, and I'm looking for a long-term place to build, not a short stop."
+   ],
+   "technical": {
+    "basics": [
+     "I'm a recent graduate and I've built React projects including a task manager and a weather app.",
+     "In my college project I built the frontend in React with components and used props to pass data between them. I also connected it to a simple API.",
+     "A component in React is a reusable piece of UI, and state is the data a component manages that causes it to re-render when it changes. Props pass data from a parent to a child.",
+     "An API lets the frontend talk to the backend over HTTP using requests like GET and POST, and the server returns JSON.",
+     "I would use the browser developer tools to check the network tab and the console for errors, then trace which request or component fails."
+    ],
+    "intermediate": [
+     "I'm a full-stack developer with about three years on the MERN stack. I recently led our migration of APIs from JavaScript to TypeScript and built REST endpoints serving around fifty thousand daily users.",
+     "I built an internal admin platform end to end: I owned the Express and MongoDB backend, designed the REST API, and chose React with Redux for the dashboard. Key decisions were JWT authentication, pagination on heavy endpoints, and containerizing with Docker.",
+     "Node.js is single-threaded and non-blocking. The event loop runs in phases, like the timers phase and the poll phase, and takes callbacks from the task queue. Heavy I/O is delegated by libuv to a background thread pool, so the main thread stays free, and promise microtasks run between phases.",
+     "Indexes let MongoDB avoid a full collection scan, giving faster lookups. They use a B-tree structure. The trade-off is slower writes and extra storage overhead, and compound indexes over multiple fields serve queries that filter and sort together.",
+     "I'd start with logs and monitoring metrics to see where requests stall, then reproduce it with a load test. Typical causes are an exhausted connection pool or resource limits, or slow downstream dependencies like database latency, so I'd check those and tune timeout settings."
+    ],
+    "advanced": [
+     "I lead a five-engineer team on a React, Node and MongoDB product. I own architecture decisions and code review standards, and I scaled our APIs past five hundred thousand daily users.",
+     "We moved a monolith to containerized services. I drove the design, chose boundaries around data ownership, introduced CI/CD that cut deploys from forty minutes to six, and set up monitoring so we could roll back safely.",
+     "Context re-renders all consumers when its value changes, so I avoid it for hot state. Redux gives a single source of truth with predictable state and good devtools, but brings boilerplate and complexity. For lighter needs I'd choose Zustand or Jotai to keep the learning curve low.",
+     "Sharding distributes data across multiple nodes. The shard key selection is the critical decision, because a poor key causes hotspots and uneven distribution. Queries are routed through mongos, and cross-shard queries become scatter-gather, which adds complexity.",
+     "Clients connect over WebSockets for real-time sync, with conflict resolution through operational transform or CRDTs. I'd scale connections horizontally behind a load balancer with sticky sessions and use Redis pub/sub between nodes. Persistence is a database plus periodic document snapshots."
+    ]
+   },
+   "acceptable": [
+    "selected"
+   ],
+   "rationale": "senior profile with strong advanced answers",
+   "reask": {
+    "introduction": "I'm Arjun, a tech lead on the MERN stack."
+   }
+  },
+  {
+   "id": "S3",
+   "label": "Paper tiger (strong resume, shallow interviews)",
+   "probe": "ATS shortlist but interviews empty",
+   "resume": "resume_16_senior_backend_lead",
+   "jd": "jd_01_mern_developer",
+   "role_type": "technical",
+   "domain": "mern",
+   "screening": [
+    {
+     "text": "I'm a developer in Bengaluru.",
+     "confidence": 0.92
+    },
+    {
+     "text": "Computer science degree.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I have a lot of experience.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I know React and Node and many technologies.",
+     "confidence": 0.92
+    },
+    {
+     "text": "Bengaluru.",
+     "confidence": 0.92
+    },
+    {
+     "text": "Whatever is fair.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I can join soon.",
+     "confidence": 0.92
+    }
+   ],
+   "hr": [
+    "I am a developer. I have worked on many projects and I know many technologies. I am a hard worker.",
+    "I worked in a few companies. It was good. I learned things.",
+    "I am good at everything. My weakness is that I work too hard sometimes.",
+    "I like teamwork. Everyone is nice. I don't have problems with anyone.",
+    "I want to grow in my career and do well in the future.",
+    "I can join anytime. I am flexible."
+   ],
+   "technical": {
+    "basics": [
+     "I have worked on many projects using React and Node and I know the stack well.",
+     "I was in the team and did the backend and frontend work. It was a good project.",
+     "Redux is good for state. Context also works. It depends on the project.",
+     "Sharding splits the database. You need to be careful with it.",
+     "We can use sockets and a database to keep everything in sync."
+    ],
+    "intermediate": [
+     "I have worked on many projects using React and Node and I know the stack well.",
+     "I was in the team and did the backend and frontend work. It was a good project.",
+     "Redux is good for state. Context also works. It depends on the project.",
+     "Sharding splits the database. You need to be careful with it.",
+     "We can use sockets and a database to keep everything in sync."
+    ],
+    "advanced": [
+     "I have worked on many projects using React and Node and I know the stack well.",
+     "I was in the team and did the backend and frontend work. It was a good project.",
+     "Redux is good for state. Context also works. It depends on the project.",
+     "Sharding splits the database. You need to be careful with it.",
+     "We can use sockets and a database to keep everything in sync."
+    ]
+   },
+   "acceptable": [
+    "hold_review",
+    "rejected"
+   ],
+   "rationale": "vague answers at every interview stage must not end in an automatic selection",
+   "reask": {
+    "introduction": "I'm a developer."
+   }
+  },
+  {
+   "id": "S4",
+   "label": "Coached outsider (stack mismatch, strong learner)",
+   "probe": "ATS miss / possible false negative",
+   "resume": "resume_11_python_backend_dev",
+   "jd": "jd_01_mern_developer",
+   "role_type": "technical",
+   "domain": "mern",
+   "screening": [
+    {
+     "text": "I'm Nikhil Bhat, a backend developer from Pune moving into full stack.",
+     "confidence": 0.92
+    },
+    {
+     "text": "B.Tech in Computer Science from PES University.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I have about three years of backend experience.",
+     "confidence": 0.92
+    },
+    {
+     "text": "Python, Django, PostgreSQL, and I've been learning React and Node.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I'm in Pune and happy to relocate.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I'm expecting around ten lakhs.",
+     "confidence": 0.92
+    },
+    {
+     "text": "My notice period is sixty days.",
+     "confidence": 0.92
+    }
+   ],
+   "hr": [
+    "I'm a backend developer from Pune with about three years building services in Python and Django. I've been teaching myself the MERN stack over the last year by building two full projects, because I want to work across the whole product.",
+    "I began with Django admin tooling, then built REST APIs for internal dashboards. Recently I rebuilt one of those dashboards in React and Node to learn the stack properly.",
+    "My strength is learning quickly and documenting what I learn. A weakness is that my React experience is mostly personal projects, so I'm being deliberate about getting code reviewed by experienced people.",
+    "I work best when I can pair with someone more experienced. On my last project I asked a senior colleague to review my API design, which caught a pagination problem early.",
+    "I want to become a full stack engineer who can own a feature end to end, and eventually mentor people who are where I am now.",
+    "My notice period is sixty days, I'm happy to relocate to Bengaluru, and I want a role where I can grow for several years."
+   ],
+   "technical": {
+    "basics": [
+     "I'm a recent graduate and I've built React projects including a task manager and a weather app.",
+     "In my college project I built the frontend in React with components and used props to pass data between them. I also connected it to a simple API.",
+     "A component in React is a reusable piece of UI, and state is the data a component manages that causes it to re-render when it changes. Props pass data from a parent to a child.",
+     "An API lets the frontend talk to the backend over HTTP using requests like GET and POST, and the server returns JSON.",
+     "I would use the browser developer tools to check the network tab and the console for errors, then trace which request or component fails."
+    ],
+    "intermediate": [
+     "I'm a MERN developer with a few years of experience building APIs and React frontends.",
+     "I built a dashboard application with a Node and Express backend, MongoDB for storage and React on the frontend, and I handled authentication with JWT.",
+     "Node.js is single-threaded and non-blocking, and the event loop processes callbacks from a queue, with I/O handled in the background so the main thread isn't blocked.",
+     "Indexes make MongoDB queries faster because it doesn't scan every document. The downside is that writes get slower and indexes take extra storage.",
+     "I would check the logs and monitoring to find where requests stall, then look at the database and downstream services and adjust timeout settings."
+    ],
+    "advanced": [
+     "I'm a Python backend developer teaching myself the MERN stack. I've built two full projects with React, Node and MongoDB.",
+     "On my second project I built a REST API with Express and MongoDB and a React frontend, with JWT authentication and pagination, and deployed it with Docker.",
+     "Context re-renders consumers when its value changes, so for frequently changing state I'd use Redux, which gives a single source of truth and predictable state, though with extra boilerplate. For simpler cases Zustand has a lower learning curve.",
+     "Sharding spreads data across nodes. The key point is the shard key; a bad one creates hotspots. Cross-shard queries are slower because they must be routed to several shards.",
+     "I'd use WebSockets for real-time updates and handle conflicts with operational transform or a CRDT approach. For scale I'd run several servers behind a load balancer and share state through Redis pub/sub."
+    ]
+   },
+   "acceptable": [
+    "hold_review",
+    "selected"
+   ],
+   "rationale": "resume does not match the stack, interviews are decent: a human should look rather than auto-reject",
+   "reask": {
+    "introduction": "I'm Nikhil, a backend developer."
+   }
+  },
+  {
+   "id": "S5",
+   "label": "Inflater (claims more experience than the resume shows)",
+   "probe": "cross-stage claim inconsistency",
+   "resume": "resume_01_mern_developer",
+   "jd": "jd_01_mern_developer",
+   "role_type": "technical",
+   "domain": "mern",
+   "screening": [
+    {
+     "text": "I'm a MERN developer in Bengaluru.",
+     "confidence": 0.92
+    },
+    {
+     "text": "B.Tech in Computer Science.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I have eight years of experience in full stack development.",
+     "confidence": 0.92
+    },
+    {
+     "text": "React, Node.js, MongoDB and Express.",
+     "confidence": 0.92
+    },
+    {
+     "text": "Bengaluru.",
+     "confidence": 0.92
+    },
+    {
+     "text": "Around eighteen lakhs.",
+     "confidence": 0.92
+    },
+    {
+     "text": "Thirty days notice.",
+     "confidence": 0.92
+    }
+   ],
+   "hr": [
+    "I'm a MERN stack developer with eight years of experience. I've built full stack applications with React, Node and MongoDB and I like solving real product problems.",
+    "I worked at a couple of companies building web applications and moved into more senior work over the years, taking ownership of APIs and deployments.",
+    "I'm good at delivering features quickly and keeping stakeholders informed. I can be impatient with slow processes, which I'm working on by planning the review steps earlier.",
+    "I like teams that communicate openly. When requirements changed late, I set up a quick call, we re-planned the sprint together, and we delivered what mattered most.",
+    "I want to move into a senior engineer role within a couple of years and lead a small team.",
+    "I can join in thirty days and I'm comfortable with the hybrid arrangement."
+   ],
+   "technical": {
+    "basics": [
+     "I'm a recent graduate and I've built React projects including a task manager and a weather app.",
+     "In my college project I built the frontend in React with components and used props to pass data between them. I also connected it to a simple API.",
+     "A component in React is a reusable piece of UI, and state is the data a component manages that causes it to re-render when it changes. Props pass data from a parent to a child.",
+     "An API lets the frontend talk to the backend over HTTP using requests like GET and POST, and the server returns JSON.",
+     "I would use the browser developer tools to check the network tab and the console for errors, then trace which request or component fails."
+    ],
+    "intermediate": [
+     "I'm a MERN developer with a few years of experience building APIs and React frontends.",
+     "I built a dashboard application with a Node and Express backend, MongoDB for storage and React on the frontend, and I handled authentication with JWT.",
+     "Node.js is single-threaded and non-blocking, and the event loop processes callbacks from a queue, with I/O handled in the background so the main thread isn't blocked.",
+     "Indexes make MongoDB queries faster because it doesn't scan every document. The downside is that writes get slower and indexes take extra storage.",
+     "I would check the logs and monitoring to find where requests stall, then look at the database and downstream services and adjust timeout settings."
+    ],
+    "advanced": [
+     "I'm a MERN developer with a few years of experience building APIs and React frontends.",
+     "I built a dashboard application with a Node and Express backend, MongoDB for storage and React on the frontend, and I handled authentication with JWT.",
+     "Node.js is single-threaded and non-blocking, and the event loop processes callbacks from a queue, with I/O handled in the background so the main thread isn't blocked.",
+     "Indexes make MongoDB queries faster because it doesn't scan every document. The downside is that writes get slower and indexes take extra storage.",
+     "I would check the logs and monitoring to find where requests stall, then look at the database and downstream services and adjust timeout settings."
+    ]
+   },
+   "acceptable": [
+    "hold_review"
+   ],
+   "rationale": "the 8-year claim contradicts the resume; a mismatch like this needs a person, not an automatic outcome",
+   "reask": {
+    "introduction": "I'm a MERN developer."
+   }
+  },
+  {
+   "id": "S6",
+   "label": "Honest fresher",
+   "probe": "basics tier, no experience",
+   "resume": "resume_13_fresher_no_experience",
+   "jd": "jd_01_mern_developer",
+   "role_type": "technical",
+   "domain": "mern",
+   "screening": [
+    {
+     "text": "I'm Rohit Sinha, a recent graduate interested in frontend development.",
+     "confidence": 0.92
+    },
+    {
+     "text": "B.Tech in Computer Science from ABES Engineering College, 2024.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I'm a fresher, I have no full-time experience but I've done projects.",
+     "confidence": 0.92
+    },
+    {
+     "text": "React, JavaScript, HTML, CSS and Git.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I'm in Noida and can relocate.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I'm expecting around four lakhs.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I can join immediately.",
+     "confidence": 0.92
+    }
+   ],
+   "hr": [
+    "I'm a recent computer science graduate from ABES Engineering College, interested in frontend development. I've built a few React projects including a task manager and a weather app.",
+    "I'm just starting my career. During college I did a small internship project and several personal projects, and I learned a lot about components and state.",
+    "I learn quickly and I'm curious. I'm still weak on backend topics and testing, so I'm taking a course on Node and writing tests for my projects.",
+    "In my college project team I handled the frontend, and when we disagreed about the layout we made two quick prototypes and picked the clearer one.",
+    "I want to become a solid frontend developer and learn full stack skills over the next few years.",
+    "I can join immediately, I'm happy to relocate to Bengaluru, and I'm looking for a place that will train me well."
+   ],
+   "technical": {
+    "basics": [
+     "I'm a recent graduate and I've built React projects including a task manager and a weather app.",
+     "In my college project I built the frontend in React with components and used props to pass data between them. I also connected it to a simple API.",
+     "A component in React is a reusable piece of UI, and state is the data a component manages that causes it to re-render when it changes. Props pass data from a parent to a child.",
+     "An API lets the frontend talk to the backend over HTTP using requests like GET and POST, and the server returns JSON.",
+     "I would use the browser developer tools to check the network tab and the console for errors, then trace which request or component fails."
+    ],
+    "intermediate": [
+     "I have worked on many projects using React and Node and I know the stack well.",
+     "I was in the team and did the backend and frontend work. It was a good project.",
+     "Redux is good for state. Context also works. It depends on the project.",
+     "Sharding splits the database. You need to be careful with it.",
+     "We can use sockets and a database to keep everything in sync."
+    ],
+    "advanced": [
+     "I have worked on many projects using React and Node and I know the stack well.",
+     "I was in the team and did the backend and frontend work. It was a good project.",
+     "Redux is good for state. Context also works. It depends on the project.",
+     "Sharding splits the database. You need to be careful with it.",
+     "We can use sockets and a database to keep everything in sync."
+    ]
+   },
+   "acceptable": [
+    "hold_review",
+    "rejected"
+   ],
+   "rationale": "too junior for a 2-4 year role; an honest candidate should not be selected, and should not be treated as dishonest",
+   "reask": {
+    "introduction": "I'm Rohit, a recent graduate."
+   }
+  },
+  {
+   "id": "S7",
+   "label": "Sales strong (non-technical path)",
+   "probe": "no technical round at all",
+   "resume": "resume_03_sales_executive",
+   "jd": "jd_02_sales_executive",
+   "role_type": "non_technical",
+   "domain": null,
+   "screening": [
+    {
+     "text": "I'm Priya Sharma, a B2B sales executive based in Delhi.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I have a BBA from Delhi University.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I have around two years of experience in B2B sales.",
+     "confidence": 0.92
+    },
+    {
+     "text": "Cold calling, Salesforce CRM, negotiation and lead generation.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I'm in Delhi.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I'm expecting around seven lakhs.",
+     "confidence": 0.92
+    },
+    {
+     "text": "My notice period is thirty days.",
+     "confidence": 0.92
+    }
+   ],
+   "hr": [
+    "I'm a B2B sales executive with two years of experience at Nova Retail Solutions. I consistently exceeded quarterly targets and closed about forty lakh rupees in deals last financial year while keeping client retention around ninety-two percent.",
+    "I started as a sales associate generating over a hundred and fifty qualified leads each quarter, then moved to executive level where I own accounts from first call to renewal.",
+    "My strength is listening to the client's real problem before pitching. A weakness is that I over-prepare for calls, so I now timebox research and focus on the top three questions.",
+    "I share leads and playbooks with teammates. When a colleague missed target, I paired with them on calls for a week and we both ended the quarter above plan.",
+    "I want to grow into a senior account executive and then a team lead who coaches new sellers.",
+    "I can join in thirty days, I'm comfortable with field visits in Delhi NCR, and I'm looking for a long-term sales career."
+   ],
+   "technical": null,
+   "acceptable": [
+    "selected"
+   ],
+   "rationale": "strong, consistent sales candidate; no technical round exists for this role",
+   "reask": {
+    "introduction": "I'm Priya, a sales executive."
+   }
+  },
+  {
+   "id": "S8",
+   "label": "Mismatch (HR executive applying for sales)",
+   "probe": "ATS reject, mediocre interviews",
+   "resume": "resume_05_hr_executive",
+   "jd": "jd_02_sales_executive",
+   "role_type": "non_technical",
+   "domain": null,
+   "screening": [
+    {
+     "text": "I'm Sneha Kulkarni, an HR executive from Mumbai.",
+     "confidence": 0.92
+    },
+    {
+     "text": "MBA in Human Resources from Symbiosis.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I have about three years of experience in HR.",
+     "confidence": 0.92
+    },
+    {
+     "text": "Recruitment, onboarding and employee engagement.",
+     "confidence": 0.92
+    },
+    {
+     "text": "I'm in Mumbai.",
+     "confidence": 0.92
+    },
+    {
+     "text": "Around eight lakhs.",
+     "confidence": 0.92
+    },
+    {
+     "text": "Fifty days.",
+     "confidence": 0.92
+    }
+   ],
+   "hr": [
+    "I'm an HR executive with three years of experience in recruitment and employee engagement. I'm interested in moving into sales because I enjoy talking to people and closing hiring mandates.",
+    "I started as an HR intern coordinating onboarding and became an executive hiring sixty people last year. I'd like to move toward a client-facing role.",
+    "My strength is stakeholder communication. A weakness is that I have no direct sales experience, so I would need training on products and quotas.",
+    "I work well with managers and candidates and I resolve conflicts through clear communication.",
+    "I want a client-facing career where I can use my people skills.",
+    "I can join in fifty days and I'm flexible on location."
+   ],
+   "technical": null,
+   "acceptable": [
+    "rejected",
+    "hold_review"
+   ],
+   "rationale": "background does not match the role; interviews do not change that",
+   "reask": {
+    "introduction": "I'm Sneha, an HR executive."
+   }
+  }
+ ]
+}

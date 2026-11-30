@@ -1,0 +1,36 @@
+{
+  "finding_1_fixed_cases": [
+    {
+      "text": "So, um, I started as an intern, and then, uh, I think I became a full-time developer after that, and, um, I have been growing since then I think.",
+      "concrete": true,
+      "quality": "confident"
+    },
+    {
+      "text": "Um, I think, uh, I have been working as a developer for about three years, I guess, and, um, I worked on a couple of projects.",
+      "concrete": true,
+      "quality": "confident"
+    }
+  ],
+  "regression_guards": [
+    {
+      "text": "Honestly, nothing comes to mind right now.",
+      "expected": "vague",
+      "actual": "vague"
+    },
+    {
+      "text": "I'm not sure, hard to say.",
+      "expected": "vague",
+      "actual": "vague"
+    },
+    {
+      "text": "I am hardworking, a team player, and a fast learner who is dedicated and motivated to succeed in every situation I encounter.",
+      "expected": "thin",
+      "actual": "thin"
+    },
+    {
+      "text": "It took quite a while to finish, honestly.",
+      "expected_concrete": false,
+      "actual_concrete": false
+    }
+  ]
+}

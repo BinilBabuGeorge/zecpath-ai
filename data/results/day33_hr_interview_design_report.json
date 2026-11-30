@@ -1,0 +1,241 @@
+{
+  "all_combinations": {
+    "fresher_technical": [
+      {
+        "id": "hr-q01",
+        "category": "self_introduction",
+        "phase": "introduction",
+        "text": "Tell me a little about yourself and what's brought you to this interview.",
+        "follow_up_eligible": true
+      },
+      {
+        "id": "hr-q02",
+        "category": "career_journey",
+        "phase": "core_hr",
+        "text": "Walk me through your academic projects and any internships where you applied your technical skills.",
+        "follow_up_eligible": true
+      },
+      {
+        "id": "hr-q03",
+        "category": "strengths_weaknesses",
+        "phase": "core_hr",
+        "text": "What would you say are your greatest strengths, and a weakness you're actively working on?",
+        "follow_up_eligible": true
+      },
+      {
+        "id": "hr-q04",
+        "category": "teamwork_culture_fit",
+        "phase": "core_hr",
+        "text": "Tell me about a time you worked in a group -- a college project or team activity -- and how you contributed.",
+        "follow_up_eligible": true
+      },
+      {
+        "id": "hr-q05",
+        "category": "career_goals",
+        "phase": "role_based_evaluation",
+        "text": "Where do you see your technical growth heading over the next few years?",
+        "follow_up_eligible": false
+      },
+      {
+        "id": "hr-q06",
+        "category": "availability_commitment",
+        "phase": "closing",
+        "text": "How committed are you to a long-term role here, and what's your current availability to join?",
+        "follow_up_eligible": false
+      }
+    ],
+    "fresher_non_technical": [
+      {
+        "id": "hr-q01",
+        "category": "self_introduction",
+        "phase": "introduction",
+        "text": "Tell me a little about yourself and what's brought you to this interview.",
+        "follow_up_eligible": true
+      },
+      {
+        "id": "hr-q02",
+        "category": "career_journey",
+        "phase": "core_hr",
+        "text": "Walk me through your coursework, internships, or extracurricular experience relevant to this role.",
+        "follow_up_eligible": true
+      },
+      {
+        "id": "hr-q03",
+        "category": "strengths_weaknesses",
+        "phase": "core_hr",
+        "text": "What would you say are your greatest strengths, and a weakness you're actively working on?",
+        "follow_up_eligible": true
+      },
+      {
+        "id": "hr-q04",
+        "category": "teamwork_culture_fit",
+        "phase": "core_hr",
+        "text": "Tell me about a time you worked in a group -- a college project or team activity -- and how you contributed.",
+        "follow_up_eligible": true
+      },
+      {
+        "id": "hr-q05",
+        "category": "career_goals",
+        "phase": "role_based_evaluation",
+        "text": "Where do you see your career heading over the next few years, and what draws you to this path?",
+        "follow_up_eligible": false
+      },
+      {
+        "id": "hr-q06",
+        "category": "availability_commitment",
+        "phase": "closing",
+        "text": "How committed are you to a long-term role here, and what's your current availability to join?",
+        "follow_up_eligible": false
+      }
+    ],
+    "experienced_technical": [
+      {
+        "id": "hr-q01",
+        "category": "self_introduction",
+        "phase": "introduction",
+        "text": "Tell me a little about yourself and what's brought you to this interview.",
+        "follow_up_eligible": true
+      },
+      {
+        "id": "hr-q02",
+        "category": "career_journey",
+        "phase": "core_hr",
+        "text": "Walk me through your career progression -- the roles, technologies, and projects that got you here.",
+        "follow_up_eligible": true
+      },
+      {
+        "id": "hr-q03",
+        "category": "strengths_weaknesses",
+        "phase": "core_hr",
+        "text": "What would you say are your greatest strengths, and a weakness you're actively working on?",
+        "follow_up_eligible": true
+      },
+      {
+        "id": "hr-q04",
+        "category": "teamwork_culture_fit",
+        "phase": "core_hr",
+        "text": "Tell me about how you've worked within a team at your current or most recent job, including any conflicts you navigated.",
+        "follow_up_eligible": true
+      },
+      {
+        "id": "hr-q05",
+        "category": "career_goals",
+        "phase": "role_based_evaluation",
+        "text": "Where do you see your technical growth heading over the next few years?",
+        "follow_up_eligible": false
+      },
+      {
+        "id": "hr-q06",
+        "category": "availability_commitment",
+        "phase": "closing",
+        "text": "How committed are you to a long-term role here, and what's your current availability to join?",
+        "follow_up_eligible": false
+      }
+    ],
+    "experienced_non_technical": [
+      {
+        "id": "hr-q01",
+        "category": "self_introduction",
+        "phase": "introduction",
+        "text": "Tell me a little about yourself and what's brought you to this interview.",
+        "follow_up_eligible": true
+      },
+      {
+        "id": "hr-q02",
+        "category": "career_journey",
+        "phase": "core_hr",
+        "text": "Walk me through your career progression and the key responsibilities that shaped it.",
+        "follow_up_eligible": true
+      },
+      {
+        "id": "hr-q03",
+        "category": "strengths_weaknesses",
+        "phase": "core_hr",
+        "text": "What would you say are your greatest strengths, and a weakness you're actively working on?",
+        "follow_up_eligible": true
+      },
+      {
+        "id": "hr-q04",
+        "category": "teamwork_culture_fit",
+        "phase": "core_hr",
+        "text": "Tell me about how you've worked within a team at your current or most recent job, including any conflicts you navigated.",
+        "follow_up_eligible": true
+      },
+      {
+        "id": "hr-q05",
+        "category": "career_goals",
+        "phase": "role_based_evaluation",
+        "text": "Where do you see your career heading over the next few years, and what draws you to this path?",
+        "follow_up_eligible": false
+      },
+      {
+        "id": "hr-q06",
+        "category": "availability_commitment",
+        "phase": "closing",
+        "text": "How committed are you to a long-term role here, and what's your current availability to join?",
+        "follow_up_eligible": false
+      }
+    ]
+  },
+  "session_demo": {
+    "experience_level": "fresher",
+    "role_type": "technical",
+    "is_complete": true,
+    "questions": [
+      {
+        "question_id": "hr-q01",
+        "category": "self_introduction",
+        "phase": "introduction",
+        "response_text": "Hi, I'm a computer science graduate who just finished my degree, excited about backend development.",
+        "follow_up_eligible": true,
+        "follow_up_asked": true,
+        "follow_up_text": "What made you specifically interested in backend development?"
+      },
+      {
+        "question_id": "hr-q02",
+        "category": "career_journey",
+        "phase": "core_hr",
+        "response_text": "I built a full-stack project for my final year and interned for two months doing API work.",
+        "follow_up_eligible": true,
+        "follow_up_asked": false,
+        "follow_up_text": null
+      },
+      {
+        "question_id": "hr-q03",
+        "category": "strengths_weaknesses",
+        "phase": "core_hr",
+        "response_text": "I'd say my strength is picking up new frameworks quickly; I'm working on my public speaking.",
+        "follow_up_eligible": true,
+        "follow_up_asked": false,
+        "follow_up_text": null
+      },
+      {
+        "question_id": "hr-q04",
+        "category": "teamwork_culture_fit",
+        "phase": "core_hr",
+        "response_text": "In my final year project, we split the work across three people and I owned the backend.",
+        "follow_up_eligible": true,
+        "follow_up_asked": false,
+        "follow_up_text": null
+      },
+      {
+        "question_id": "hr-q05",
+        "category": "career_goals",
+        "phase": "role_based_evaluation",
+        "response_text": "I'd like to grow into a backend specialist over the next few years.",
+        "follow_up_eligible": false,
+        "follow_up_asked": false,
+        "follow_up_text": null
+      },
+      {
+        "question_id": "hr-q06",
+        "category": "availability_commitment",
+        "phase": "closing",
+        "response_text": "I'm very committed and can join within two weeks of an offer.",
+        "follow_up_eligible": false,
+        "follow_up_asked": false,
+        "follow_up_text": null
+      }
+    ]
+  }
+}

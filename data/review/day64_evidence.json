@@ -1,0 +1,1121 @@
+{
+  "as_of": "2026-11-21",
+  "walkthrough": [
+    {
+      "id": "DC-01",
+      "scenario": "Aligned strong mid-level developer",
+      "expected": [
+        "selected"
+      ],
+      "outcome": "hold_review",
+      "stages": [
+        {
+          "stage": "ATS",
+          "input": "DOCX resume, job 'Full Stack Developer (MERN)'",
+          "output": "62.0 -> shortlist",
+          "detail": {
+            "skill_match": 90.0,
+            "experience": 46.9,
+            "education": 86.5,
+            "semantic": 16.9
+          },
+          "note": "years parsed 4.7"
+        },
+        {
+          "stage": "Screening",
+          "input": "7 turns, 7 categories answered",
+          "output": "93.7",
+          "detail": {
+            "missing": [],
+            "claimed_years": 4.5
+          },
+          "note": ""
+        },
+        {
+          "stage": "HR interview",
+          "input": "6 answers",
+          "output": "93.1",
+          "detail": {},
+          "note": ""
+        },
+        {
+          "stage": "Technical interview",
+          "input": "tier intermediate, 5 answers",
+          "output": "77.0",
+          "detail": {},
+          "note": ""
+        },
+        {
+          "stage": "Machine test",
+          "input": "2 coding attempts",
+          "output": "97.0 (strong)",
+          "detail": {
+            "MT-A": 97.0,
+            "MT-B": 97.0
+          },
+          "note": "integrity clear"
+        },
+        {
+          "stage": "Decision",
+          "input": "all round scores",
+          "output": "hold_review, Hiring Fit 86.4, confidence 90.0",
+          "detail": {
+            "flags": [
+              "ROUND_DISAGREEMENT"
+            ]
+          },
+          "note": "The score (86.39%) would select this candidate, but selection is held for review because the aggregate score raised review flags: Rounds disagree strongly (machine_test 97 vs ats 62); an average hides"
+        }
+      ]
+    },
+    {
+      "id": "DC-04",
+      "scenario": "Keyword-stuffed resume, shallow interviews",
+      "expected": [
+        "rejected",
+        "hold_review"
+      ],
+      "outcome": "rejected",
+      "stages": [
+        {
+          "stage": "ATS",
+          "input": "DOCX resume, job 'Full Stack Developer (MERN)'",
+          "output": "58.1 -> shortlist",
+          "detail": {
+            "skill_match": 100.0,
+            "experience": 28.6,
+            "education": 86.5,
+            "semantic": 7.7
+          },
+          "note": "years parsed 1.8"
+        },
+        {
+          "stage": "Screening",
+          "input": "8 turns, 7 categories answered",
+          "output": "85.1",
+          "detail": {
+            "missing": [],
+            "claimed_years": 3.0
+          },
+          "note": ""
+        },
+        {
+          "stage": "HR interview",
+          "input": "6 answers",
+          "output": "78.1",
+          "detail": {},
+          "note": ""
+        },
+        {
+          "stage": "Technical interview",
+          "input": "tier basics, 5 answers",
+          "output": "27.0",
+          "detail": {},
+          "note": ""
+        },
+        {
+          "stage": "Machine test",
+          "input": "2 coding attempts",
+          "output": "3.0 (limited)",
+          "detail": {
+            "MT-A": 3.0,
+            "MT-B": 3.0
+          },
+          "note": "integrity clear"
+        },
+        {
+          "stage": "Decision",
+          "input": "all round scores",
+          "output": "rejected, Hiring Fit 38.9, confidence 66.8",
+          "detail": {
+            "flags": [
+              "ROUND_DISAGREEMENT"
+            ]
+          },
+          "note": "Hiring Fit 38.94% is below the hold threshold (50)."
+        }
+      ]
+    },
+    {
+      "id": "DC-09",
+      "scenario": "Strong scores but repeated tab switching in the machine test",
+      "expected": [
+        "hold_review"
+      ],
+      "outcome": "hold_review",
+      "stages": [
+        {
+          "stage": "ATS",
+          "input": "DOCX resume, job 'Full Stack Developer (MERN)'",
+          "output": "57.2 -> shortlist",
+          "detail": {
+            "skill_match": 80.0,
+            "experience": 41.8,
+            "education": 86.5,
+            "semantic": 18.4
+          },
+          "note": "years parsed 4.2"
+        },
+        {
+          "stage": "Screening",
+          "input": "7 turns, 7 categories answered",
+          "output": "93.4",
+          "detail": {
+            "missing": [],
+            "claimed_years": 4.0
+          },
+          "note": ""
+        },
+        {
+          "stage": "HR interview",
+          "input": "6 answers",
+          "output": "89.1",
+          "detail": {},
+          "note": ""
+        },
+        {
+          "stage": "Technical interview",
+          "input": "tier intermediate, 5 answers",
+          "output": "77.0",
+          "detail": {},
+          "note": ""
+        },
+        {
+          "stage": "Machine test",
+          "input": "2 coding attempts",
+          "output": "97.0 (strong)",
+          "detail": {
+            "MT-A": 97.0,
+            "MT-B": 97.0
+          },
+          "note": "integrity medium"
+        },
+        {
+          "stage": "Decision",
+          "input": "all round scores",
+          "output": "hold_review, Hiring Fit 85.1, confidence 70.9",
+          "detail": {
+            "flags": [
+              "ROUND_DISAGREEMENT",
+              "INTEGRITY_REVIEW"
+            ]
+          },
+          "note": "The score (85.08%) would select this candidate, but selection is held for review because the interview integrity tag is MEDIUM; the aggregate score raised review flags: Rounds disagree strongly (machi"
+        }
+      ]
+    },
+    {
+      "id": "DC-13",
+      "scenario": "Good developer, resume without section headings",
+      "expected": [
+        "hold_review",
+        "selected"
+      ],
+      "outcome": "hold_review",
+      "stages": [
+        {
+          "stage": "ATS",
+          "input": "DOCX resume, job 'Java Backend Developer'",
+          "output": "42.5 -> review",
+          "detail": {
+            "skill_match": 58.3,
+            "experience": 50.7,
+            "education": 0.0,
+            "semantic": 2.7
+          },
+          "note": "years parsed 3.7"
+        },
+        {
+          "stage": "Screening",
+          "input": "7 turns, 7 categories answered",
+          "output": "93.4",
+          "detail": {
+            "missing": [],
+            "claimed_years": 3.5
+          },
+          "note": ""
+        },
+        {
+          "stage": "HR interview",
+          "input": "6 answers",
+          "output": "89.1",
+          "detail": {},
+          "note": ""
+        },
+        {
+          "stage": "Technical interview",
+          "input": "tier intermediate, 5 answers",
+          "output": "31.7",
+          "detail": {},
+          "note": ""
+        },
+        {
+          "stage": "Machine test",
+          "input": "2 coding attempts",
+          "output": "69.6 (moderate)",
+          "detail": {
+            "MT-A": 97.0,
+            "MT-B": 51.3
+          },
+          "note": "integrity clear"
+        },
+        {
+          "stage": "Decision",
+          "input": "all round scores",
+          "output": "hold_review, Hiring Fit 61.8, confidence 62.5",
+          "detail": {
+            "flags": [
+              "ROUND_DISAGREEMENT"
+            ]
+          },
+          "note": "Hiring Fit 61.8% is in the review band (50-70)."
+        }
+      ]
+    },
+    {
+      "id": "DC-30",
+      "scenario": "The call drops after three questions",
+      "expected": [
+        "hold_review"
+      ],
+      "outcome": "hold_review",
+      "stages": [
+        {
+          "stage": "ATS",
+          "input": "PDF resume, job 'HR Recruiter (Talent Acquisition)'",
+          "output": "57.1 -> shortlist",
+          "detail": {
+            "skill_match": 100.0,
+            "experience": 34.8,
+            "education": 86.5,
+            "semantic": 27.6
+          },
+          "note": "years parsed 3.2"
+        },
+        {
+          "stage": "Screening",
+          "input": "3 turns, 3 categories answered",
+          "output": "43.6",
+          "detail": {
+            "missing": [
+              "skills",
+              "location",
+              "salary",
+              "notice_period"
+            ],
+            "claimed_years": 3.0
+          },
+          "note": ""
+        },
+        {
+          "stage": "HR interview",
+          "input": "6 answers",
+          "output": "89.0",
+          "detail": {},
+          "note": ""
+        },
+        {
+          "stage": "Decision",
+          "input": "all round scores",
+          "output": "hold_review, Hiring Fit 74.2, confidence 55.2",
+          "detail": {
+            "flags": [
+              "ROUND_DISAGREEMENT"
+            ]
+          },
+          "note": "The score (74.22%) would select this candidate, but selection is held for review because the aggregate score raised review flags: Rounds disagree strongly (hr_interview 89 vs screening 43.6); an avera"
+        }
+      ]
+    }
+  ],
+  "accuracy": {
+    "expected_outcome_met": 24,
+    "candidates": 30,
+    "missed": [
+      "DC-01",
+      "DC-10",
+      "DC-14",
+      "DC-21",
+      "DC-22",
+      "DC-26"
+    ],
+    "rank_agreement_with_hiring_fit": {
+      "ats": 0.63,
+      "screening": 0.34,
+      "hr": 0.6,
+      "technical": 0.88,
+      "machine_test": 0.91
+    },
+    "technical_strong_answers_by_domain": {
+      "devops": {
+        "candidates": 2,
+        "mean": 56.0
+      },
+      "java": {
+        "candidates": 2,
+        "mean": 75.7
+      },
+      "mern": {
+        "candidates": 4,
+        "mean": 74.2
+      }
+    },
+    "score_spread": {
+      "ats": {
+        "n": 30,
+        "min": 24.4,
+        "max": 72.6,
+        "mean": 50.5,
+        "std": 10.6
+      },
+      "screening": {
+        "n": 29,
+        "min": 85.1,
+        "max": 95.0,
+        "mean": 92.1,
+        "std": 2.5
+      },
+      "hr": {
+        "n": 30,
+        "min": 78.1,
+        "max": 93.1,
+        "mean": 88.1,
+        "std": 4.3
+      },
+      "technical": {
+        "n": 16,
+        "min": 11.9,
+        "max": 77.0,
+        "mean": 48.6,
+        "std": 23.3
+      },
+      "machine_test": {
+        "n": 16,
+        "min": 3.0,
+        "max": 97.0,
+        "mean": 70.0,
+        "std": 29.6
+      },
+      "hiring_fit": {
+        "n": 30,
+        "min": 38.9,
+        "max": 86.4,
+        "mean": 72.9,
+        "std": 13.2
+      }
+    },
+    "ats_zone_by_outcome": {
+      "shortlist": {
+        "hold_review": 12,
+        "rejected": 2,
+        "selected": 3
+      },
+      "review": {
+        "hold_review": 12
+      },
+      "reject": {
+        "hold_review": 1
+      }
+    },
+    "round_disagreement_flagged": 25,
+    "round_disagreement_flagged_with_aligned_ats": 10,
+    "outcomes_changed_by_aligned_ats": 7,
+    "format_invariance": {
+      "candidates": 30,
+      "differing_by_more_than_half_a_point": [
+        "DC-02",
+        "DC-04",
+        "DC-26",
+        "DC-30"
+      ],
+      "worst": {
+        "id": "DC-04",
+        "docx": 58.1,
+        "pdf": 40.7,
+        "delta": -17.4,
+        "components_changed": {
+          "skill_match": -50.0,
+          "semantic": 0.5
+        }
+      },
+      "components_responsible": [
+        "skill_match"
+      ],
+      "mean_delta_when_differing": -7.2
+    },
+    "robustness": {
+      "resumes": [
+        "DC-01",
+        "DC-10",
+        "DC-17",
+        "DC-22",
+        "DC-26"
+      ],
+      "cases": 89,
+      "max_loss": -7.0,
+      "max_gain": 10.5,
+      "losing_3_or_more": [
+        {
+          "perturbation": "heading: Skills -> Core Competencies",
+          "id": "DC-22",
+          "delta": -7.0,
+          "years": "4.1 -> 4.1"
+        },
+        {
+          "perturbation": "heading: Skills -> Technical Skills",
+          "id": "DC-22",
+          "delta": -6.9,
+          "years": "4.1 -> 4.1"
+        },
+        {
+          "perturbation": "skill spelling: SFDC / cold-calling",
+          "id": "DC-17",
+          "delta": -6.8,
+          "years": "3.2 -> 3.2"
+        },
+        {
+          "perturbation": "formatting: bullets '-' -> '*'",
+          "id": "DC-22",
+          "delta": -6.3,
+          "years": "4.1 -> 4.1"
+        },
+        {
+          "perturbation": "skill spelling: Postgres / SpringBoot / RESTful",
+          "id": "DC-01",
+          "delta": -4.6,
+          "years": "4.7 -> 4.7"
+        }
+      ],
+      "mean_delta_by_category": {
+        "skills": -3.8,
+        "headings": -0.8,
+        "formatting": -1.2,
+        "dates": 1.9,
+        "order": 0.0
+      }
+    },
+    "name_swap": {
+      "swaps": 8,
+      "max_difference": 0.0
+    },
+    "negative_controls": {
+      "ats_unrelated_resume": 20.3,
+      "ats_one_line_resume": 0.1,
+      "screening_gibberish": 13.6,
+      "screening_dont_know": 13.6,
+      "screening_off_topic": 60.7,
+      "hr_gibberish": 33.9,
+      "hr_one_word": 33.8,
+      "hr_off_topic": 75.6,
+      "technical_gibberish": 7.7,
+      "technical_dont_know": 8.9,
+      "technical_off_topic": 12.9,
+      "machine_test_broken_code": 3.0,
+      "high_scoring_nonsense": [
+        "hr_off_topic",
+        "screening_off_topic"
+      ]
+    }
+  },
+  "ux": {
+    "error_messages": {
+      "cases": 25,
+      "rejected_with_error": 21,
+      "answered_with_null_score_and_a_warning": [
+        "ScreeningService: empty payload",
+        "ScreeningService: no turns",
+        "ScreeningService: turn without text",
+        "InterviewIntelligenceService: empty payload"
+      ],
+      "accepted_and_scored": [],
+      "scores_returned_for_bad_input": {},
+      "error_without_field": [],
+      "error_not_actionable": []
+    },
+    "error_rows": [
+      {
+        "service": "ATSService",
+        "case": "empty payload",
+        "status": "error",
+        "code": "missing_field",
+        "field": "job_description",
+        "message": "'job_description' is required: send the job description text (or, deprecated, 'job_requirements' as a list of keywords).",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "ATSService",
+        "case": "resume_text not text",
+        "status": "error",
+        "code": "invalid_input",
+        "field": "resume_text",
+        "message": "'resume_text' must be text, got int.",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "ATSService",
+        "case": "empty resume",
+        "status": "error",
+        "code": "invalid_input",
+        "field": "job_description",
+        "message": "'job_description' must contain at least one real word (not only symbols or filler words like 'the' and 'and').",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "ATSService",
+        "case": "no job description",
+        "status": "error",
+        "code": "missing_field",
+        "field": "job_description",
+        "message": "'job_description' is required: send the job description text (or, deprecated, 'job_requirements' as a list of keywords).",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "ATSService",
+        "case": "payload is a list",
+        "status": "error",
+        "code": "invalid_payload",
+        "field": "request_body",
+        "message": "The request body must be a JSON object, got list.",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "ScreeningService",
+        "case": "empty payload",
+        "status": "success",
+        "code": null,
+        "field": null,
+        "message": "",
+        "has_field": false,
+        "actionable": false,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": true
+      },
+      {
+        "service": "ScreeningService",
+        "case": "turns not a list",
+        "status": "error",
+        "code": "invalid_input",
+        "field": "turns",
+        "message": "'turns' must be a list, got str.",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "ScreeningService",
+        "case": "no turns",
+        "status": "success",
+        "code": null,
+        "field": null,
+        "message": "",
+        "has_field": false,
+        "actionable": false,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": true
+      },
+      {
+        "service": "ScreeningService",
+        "case": "turn without text",
+        "status": "success",
+        "code": null,
+        "field": null,
+        "message": "",
+        "has_field": false,
+        "actionable": false,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": true
+      },
+      {
+        "service": "ScreeningService",
+        "case": "confidence above 1",
+        "status": "error",
+        "code": "invalid_input",
+        "field": "turns[0].confidence",
+        "message": "turns[0].confidence must be a number between 0 and 1.",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "InterviewIntelligenceService",
+        "case": "empty payload",
+        "status": "success",
+        "code": null,
+        "field": null,
+        "message": "",
+        "has_field": false,
+        "actionable": false,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": true
+      },
+      {
+        "service": "InterviewIntelligenceService",
+        "case": "unknown interview type",
+        "status": "error",
+        "code": "unsupported_value",
+        "field": "interview_type",
+        "message": "'interview_type' must be one of ['hr', 'technical'], got 'oral'.",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "InterviewIntelligenceService",
+        "case": "answers not a list",
+        "status": "error",
+        "code": "invalid_input",
+        "field": "answers",
+        "message": "'answers' must be a list, got str.",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "InterviewIntelligenceService",
+        "case": "technical without domain",
+        "status": "error",
+        "code": "missing_field",
+        "field": "experience_years",
+        "message": "'experience_years' is required for a technical interview (it selects the question tier).",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "InterviewIntelligenceService",
+        "case": "unknown role type",
+        "status": "error",
+        "code": "unsupported_value",
+        "field": "role_type",
+        "message": "'role_type' must be one of ['technical', 'non_technical'], got 'alien'.",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "DecisionScoringService",
+        "case": "empty payload",
+        "status": "error",
+        "code": "missing_field",
+        "field": "ats_score",
+        "message": "At least one round score is required: ['ats_score', 'screening_score', 'hr_interview_score', 'technical_score', 'machine_test_score'].",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "DecisionScoringService",
+        "case": "score above 100",
+        "status": "error",
+        "code": "invalid_score",
+        "field": "ats_score",
+        "message": "'ats_score' must be between 0 and 100, got 150.",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "DecisionScoringService",
+        "case": "score not a number",
+        "status": "error",
+        "code": "invalid_score",
+        "field": "ats_score",
+        "message": "'ats_score' must be a number between 0 and 100, got str.",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "DecisionScoringService",
+        "case": "negative score",
+        "status": "error",
+        "code": "invalid_score",
+        "field": "hr_interview_score",
+        "message": "'hr_interview_score' must be between 0 and 100, got -5.",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "DecisionScoringService",
+        "case": "unknown role type",
+        "status": "error",
+        "code": "unsupported_value",
+        "field": "role_type",
+        "message": "'role_type' must be one of ['technical', 'non_technical'], got 'x'.",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "ResumeParsingService",
+        "case": "empty payload",
+        "status": "error",
+        "code": "missing_field",
+        "field": "candidate_id",
+        "message": "'candidate_id' is required.",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "ResumeParsingService",
+        "case": "file does not exist",
+        "status": "error",
+        "code": "missing_field",
+        "field": "candidate_id",
+        "message": "'candidate_id' is required.",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "ResumeParsingService",
+        "case": "corrupt PDF",
+        "status": "error",
+        "code": "missing_field",
+        "field": "candidate_id",
+        "message": "'candidate_id' is required.",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "ResumeParsingService",
+        "case": "legacy .doc",
+        "status": "error",
+        "code": "missing_field",
+        "field": "candidate_id",
+        "message": "'candidate_id' is required.",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      },
+      {
+        "service": "ResumeParsingService",
+        "case": "empty file",
+        "status": "error",
+        "code": "missing_field",
+        "field": "candidate_id",
+        "message": "'candidate_id' is required.",
+        "has_field": true,
+        "actionable": true,
+        "score_returned": null,
+        "silent_success": false,
+        "handled_by_design": false
+      }
+    ],
+    "reports": {
+      "reports": 30,
+      "words": {
+        "n": 30,
+        "min": 1019.0,
+        "max": 1316.0,
+        "mean": 1187.0,
+        "std": 89.0
+      },
+      "reports_over_1000_words": 30,
+      "reports_with_cut_off_summary_lines": 0,
+      "cut_off_examples": [],
+      "escaped_underscores": 1035,
+      "raw_code_tokens_in_summary": 0
+    },
+    "pitfalls": {
+      "technical_answers_in_order": 77.0,
+      "technical_same_answers_reordered": 42.0,
+      "screening_in_order_missing": [],
+      "screening_reversed_missing": [
+        "location",
+        "salary",
+        "notice_period"
+      ],
+      "screening_reversed_score": 48.9,
+      "six_months_read_as_years": 0.5
+    }
+  },
+  "engineering": {
+    "modules": 82,
+    "modules_without_a_matching_test_file": [
+      "ats_engine/batch_service.py",
+      "ats_engine/parallel.py",
+      "ats_engine/resume_parsing_service.py",
+      "utils/base_service.py",
+      "utils/config.py",
+      "utils/perf.py",
+      "utils/warmup.py",
+      "parsers/consistency_audit.py",
+      "parsers/decision_audit.py",
+      "parsers/demo_dataset_answers.py",
+      "parsers/demo_dataset_builder.py",
+      "parsers/demo_dataset_content.py",
+      "parsers/demo_environment.py",
+      "parsers/documentation_index.py",
+      "parsers/education_dictionary.py",
+      "parsers/education_parser.py",
+      "parsers/education_relevance.py",
+      "parsers/experience_parser.py",
+      "parsers/experience_relevance.py",
+      "parsers/hr_interview_finalization.py",
+      "parsers/observability_plan.py",
+      "parsers/resume_parser.py",
+      "parsers/review_plan.py",
+      "parsers/scaling_model.py",
+      "parsers/section_extractor.py",
+      "parsers/skill_dictionary.py",
+      "parsers/stability_checks.py"
+    ],
+    "wall_clock_reads": [
+      "ats_engine/resume_parsing_service.py:99 date.today()",
+      "ats_engine/resume_parsing_service.py:134 date.today()",
+      "parsers/audit_trail.py:116 datetime.now()",
+      "parsers/behavioral_signal_engine.py:129 time.monotonic()",
+      "parsers/behavioral_signal_engine.py:138 time.monotonic()",
+      "parsers/experience_parser.py:51 date.today()",
+      "parsers/hiring_report_generator.py:642 datetime.now()",
+      "parsers/screening_report_generator.py:265 datetime.now()",
+      "parsers/transcript_schema.py:147 datetime.now()"
+    ],
+    "ci_workflow_present": true,
+    "gitattributes_present": true,
+    "requirements_pinned": 11,
+    "requirements_total": 11,
+    "lines_over_100_chars": {
+      "total": 3314,
+      "files": 78,
+      "worst": [
+        [
+          "parsers/demo_dataset_content.py",
+          289
+        ],
+        [
+          "parsers/observability_plan.py",
+          192
+        ],
+        [
+          "parsers/integration_contract.py",
+          186
+        ],
+        [
+          "parsers/internal_review.py",
+          149
+        ],
+        [
+          "parsers/review_plan.py",
+          143
+        ]
+      ]
+    },
+    "standard_mentions_line_length_100": true,
+    "print_calls_in_engines": [
+      "ats_engine/resume_parsing_service.py:168",
+      "ats_engine/service.py:101",
+      "screening_ai/service.py:70",
+      "interview_ai/service.py:97",
+      "scoring/service.py:110",
+      "parsers/jd_parser.py:208",
+      "parsers/resume_extractor.py:220",
+      "parsers/resume_extractor.py:221",
+      "parsers/resume_extractor.py:222",
+      "parsers/resume_extractor.py:223",
+      "parsers/resume_extractor.py:224",
+      "parsers/section_classifier.py:205"
+    ],
+    "modules_with_docstring": 82,
+    "largest_modules": [
+      {
+        "lines": 843,
+        "module": "parsers/machine_test_evaluation_engine.py"
+      },
+      {
+        "lines": 833,
+        "module": "parsers/hiring_report_generator.py"
+      },
+      {
+        "lines": 772,
+        "module": "parsers/integration_contract.py"
+      },
+      {
+        "lines": 660,
+        "module": "parsers/observability_plan.py"
+      },
+      {
+        "lines": 622,
+        "module": "parsers/cross_round_aggregation_engine.py"
+      }
+    ]
+  },
+  "findings_from_day63": [
+    {
+      "id": "F1",
+      "title": "The raw ATS scale blocks strong candidates from 'selected'",
+      "statement": "7 of 30 outcomes change when the ATS round is put on the common scale (ats_scale='zone_aligned'); 7 candidates move from hold_review to selected. By default the ATS scores here run from 24.4 to 72.6 while most interview scores are 80 or more, so the round-disagreement rule trips.",
+      "evidence": {
+        "changed": [
+          "DC-01",
+          "DC-02",
+          "DC-08",
+          "DC-10",
+          "DC-22",
+          "DC-26",
+          "DC-27"
+        ],
+        "become_selected": [
+          "DC-01",
+          "DC-02",
+          "DC-08",
+          "DC-10",
+          "DC-22",
+          "DC-26",
+          "DC-27"
+        ]
+      }
+    },
+    {
+      "id": "F2",
+      "title": "The screening score barely discriminates",
+      "statement": "Across the 29 candidates whose call completed, screening scores range only from 85.1 to 95.0; a candidate who answered vaguely and was re-asked scores close to one who answered well.",
+      "evidence": {
+        "min": 85.1,
+        "max": 95.0
+      }
+    },
+    {
+      "id": "F3",
+      "title": "A resume without section headings is now read correctly (fixed on Day 68)",
+      "statement": "DC-13 (3.5 years on the resume) parses to 3.7 years and an ATS score of 42.5 (review); DC-25 (3.0 years on the resume) parses to 3.2 years and an ATS score of 34.1 (review). Before Day 68 both parsed to 0.0 years and an ATS score of about 1 (reject), and DC-13 was asked the 'basics' technical questions; now DC-13 is asked the 'intermediate' questions.",
+      "evidence": {
+        "DC-13": {
+          "parsed_years": 3.7,
+          "ats": 42.5,
+          "zone": "review"
+        },
+        "DC-25": {
+          "parsed_years": 3.2,
+          "ats": 34.1,
+          "zone": "review"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "title": "Personal details in a resume do not move the ATS score (fairness probe)",
+      "statement": "DC-28's resume with gender, birth date, religion and father's name scores 59.3 against 59.3 for the same resume without that header (difference 0.00).",
+      "evidence": {
+        "with_header": 59.3,
+        "without_header": 59.3,
+        "difference": 0.0
+      }
+    },
+    {
+      "id": "F5",
+      "title": "Later rounds catch what a keyword-stuffed resume hides",
+      "statement": "DC-04's stuffed resume reaches the 'shortlist' zone (ATS 58.1); the technical interview (27.0) and machine test (3.0) bring the final outcome to rejected.",
+      "evidence": {
+        "zone": "shortlist",
+        "technical": 27.0,
+        "machine_test": 3.0,
+        "outcome": "rejected"
+      }
+    },
+    {
+      "id": "F6",
+      "title": "Nothing in the scoring looks at how long a candidate stays",
+      "statement": "DC-21 has five employers in four years and is selected (Hiring Fit 83.6), like a candidate with a stable history.",
+      "evidence": {
+        "outcome": "selected",
+        "fit": 83.6,
+        "employers": 5
+      }
+    },
+    {
+      "id": "F7",
+      "title": "Skills outside the ATS vocabulary earn no credit",
+      "statement": "DC-15 (Ansible, Helm, Prometheus, Grafana) gets a skill-match of 50.0 and ATS 39.0 (review) while DC-14 (Terraform, Jenkins, AWS) gets 100.0 and 72.6; their technical interviews score 56.0 and 56.0.",
+      "evidence": {
+        "DC-15_skill_match": 50.0,
+        "DC-14_skill_match": 100.0
+      }
+    },
+    {
+      "id": "F8",
+      "title": "An integrity tag stops an automatic selection",
+      "statement": "DC-09's Hiring Fit is 85.1 (selection threshold 70) but 10 browser events give the tag 'medium', so the outcome is hold_review.",
+      "evidence": {
+        "tag": "medium",
+        "fit": 85.1,
+        "outcome": "hold_review"
+      }
+    },
+    {
+      "id": "F9",
+      "title": "A dropped call is held for evidence, not rejected",
+      "statement": "DC-30's call ended after 3 of 7 questions (screening 43.6); the outcome is hold_review.",
+      "evidence": {
+        "screening": 43.6,
+        "outcome": "hold_review"
+      }
+    },
+    {
+      "id": "F10",
+      "title": "'Six months' is read as 0.5 years (fixed on Day 65)",
+      "statement": "extract_experience_years('I have six months of internship experience') returns 0.5. Before Day 65 it returned 6.0, so a fresher with six months of internship looked like a candidate with six years.",
+      "evidence": {
+        "returned": 0.5
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+Sneha Kulkarni
+Designation: HR Executive
+Location: Mumbai, India
+Email: sneha.kulkarni@example.com
+Phone: +91-90000-00005
+Summary:
+3 years managing end-to-end recruitment and employee engagement.
+Skills: Recruitment, Onboarding, HRMS (Darwinbox), Employee Engagement, Payroll Coordination
+Experience:
+HR Executive, Meridian Corp (Apr 2022 - Present)
+Hired 60+ employees across engineering and sales in FY24.
+HR Intern, Zenith Industries (Jan 2021 - Mar 2022)
+Coordinated onboarding for 25 new joiners.
+Education:
+MBA in Human Resources, Symbiosis Pune, 2021
+Certifications:
+SHRM-CP (2023)

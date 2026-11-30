@@ -1,0 +1,62 @@
+{
+  "jobId": "JOB-0003",
+  "jobTitle": "MERN Stack Developer",
+  "jobTitleOriginal": "Frontend Engineer (MERN)",
+  "department": "Product Engineering",
+  "location": "Bengaluru, Karnataka (Remote)",
+  "employmentType": "full-time",
+  "experienceRequired": {
+    "minYears": 3.0,
+    "maxYears": 5.0
+  },
+  "requiredSkills": [
+    {
+      "name": "React.js",
+      "category": "technical"
+    },
+    {
+      "name": "Node.js",
+      "category": "technical"
+    },
+    {
+      "name": "MongoDB",
+      "category": "technical"
+    },
+    {
+      "name": "Express.js",
+      "category": "technical"
+    },
+    {
+      "name": "REST APIs",
+      "category": "technical"
+    },
+    {
+      "name": "Git",
+      "category": "tool"
+    }
+  ],
+  "niceToHaveSkills": [
+    {
+      "name": "TypeScript",
+      "category": "technical"
+    },
+    {
+      "name": "Docker",
+      "category": "tool"
+    }
+  ],
+  "educationRequired": {
+    "degree": "BE/BTech in Computer Science or equivalent",
+    "mandatory": true
+  },
+  "responsibilities": [
+    "Build and maintain UI components in React",
+    "Work with backend engineers on API contracts",
+    "Write unit tests"
+  ],
+  "salaryRange": {
+    "min": 900000,
+    "max": 1500000,
+    "currency": "INR"
+  }
+}

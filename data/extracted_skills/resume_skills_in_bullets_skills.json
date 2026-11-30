@@ -1,0 +1,138 @@
+[
+  {
+    "name": "AWS",
+    "group": "tech",
+    "category": "tool",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "aws",
+      "aws"
+    ]
+  },
+  {
+    "name": "CSS",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "css"
+    ]
+  },
+  {
+    "name": "Docker",
+    "group": "tech",
+    "category": "tool",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "docker"
+    ]
+  },
+  {
+    "name": "Express.js",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "express",
+      "(via 'MERN' stack)"
+    ]
+  },
+  {
+    "name": "Git",
+    "group": "tech",
+    "category": "tool",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "git"
+    ]
+  },
+  {
+    "name": "HTML",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "html"
+    ]
+  },
+  {
+    "name": "JavaScript",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "javascript",
+      "js"
+    ]
+  },
+  {
+    "name": "MongoDB",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "mongodb",
+      "(via 'MERN' stack)"
+    ]
+  },
+  {
+    "name": "Node.js",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "node.js",
+      "(via 'MERN' stack)"
+    ]
+  },
+  {
+    "name": "PostgreSQL",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "postgresql"
+    ]
+  },
+  {
+    "name": "REST APIs",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "rest apis"
+    ]
+  },
+  {
+    "name": "React.js",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "react",
+      "(via 'MERN' stack)"
+    ]
+  },
+  {
+    "name": "TypeScript",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "typescript"
+    ]
+  }
+]

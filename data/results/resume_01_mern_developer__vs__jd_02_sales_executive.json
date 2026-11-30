@@ -1,0 +1,80 @@
+{
+  "overall_score": 22.0,
+  "role_category": "business",
+  "explanation": "Role category: 'business'. Strongest contributor: education (86.5/100, contributing 13.0 points).",
+  "missing_data_notes": [],
+  "components": [
+    {
+      "name": "skill_match",
+      "score": 0.0,
+      "base_weight": 0.25,
+      "effective_weight": 0.25,
+      "contribution": 0.0,
+      "available": true,
+      "details": {
+        "matched_skills": [],
+        "missing_skills": [
+          "CRM",
+          "Cold Calling",
+          "Lead Generation",
+          "Negotiation",
+          "Salesforce"
+        ],
+        "required_count": 5,
+        "matched_count": 0
+      }
+    },
+    {
+      "name": "experience",
+      "score": 25.3,
+      "base_weight": 0.35,
+      "effective_weight": 0.35,
+      "contribution": 8.9,
+      "available": true,
+      "details": {
+        "role_count": 2,
+        "role_breakdown": [
+          {
+            "title": "Software Engineer",
+            "company": "Brightwave Technologies",
+            "role_score": 28.4
+          },
+          {
+            "title": "Junior Developer",
+            "company": "CodeNest Pvt Ltd",
+            "role_score": 16.8
+          }
+        ]
+      }
+    },
+    {
+      "name": "education",
+      "score": 86.5,
+      "base_weight": 0.15,
+      "effective_weight": 0.15,
+      "contribution": 13.0,
+      "available": true,
+      "details": {
+        "best_matching_degree": "B.Tech",
+        "degree_level_score": 100.0,
+        "field_match_score": 70.0,
+        "certification_bonus": 0.0
+      }
+    },
+    {
+      "name": "semantic",
+      "score": 0.2,
+      "base_weight": 0.25,
+      "effective_weight": 0.25,
+      "contribution": 0.1,
+      "available": true,
+      "details": {
+        "component_scores": {
+          "skills": 0.0,
+          "experience": 0.0,
+          "overall": 0.0086
+        }
+      }
+    }
+  ]
+}

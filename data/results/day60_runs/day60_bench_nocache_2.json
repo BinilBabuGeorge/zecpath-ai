@@ -1,0 +1,105 @@
+{
+  "label": "nocache",
+  "python": "3.12.3",
+  "cpu_count": 1,
+  "platform": "Linux-6.18.44-fc-v338-x86_64-with-glibc2.39",
+  "workloads": {
+    "ats_single_same_jd": {
+      "n": 48,
+      "p50_ms": 2.813,
+      "p95_ms": 4.449,
+      "p99_ms": 4.635,
+      "mean_ms": 3.003,
+      "total_ms": 144.1,
+      "fingerprint": "09b7bf4871b8f209"
+    },
+    "ats_single_four_jds": {
+      "n": 128,
+      "p50_ms": 3.083,
+      "p95_ms": 5.721,
+      "p99_ms": 7.037,
+      "mean_ms": 3.37,
+      "total_ms": 431.4,
+      "pairs": 64,
+      "fingerprint": "9eaf657d7ee0b036"
+    },
+    "ats_batch_16": {
+      "runs": 3,
+      "best_ms": 58.5,
+      "median_ms": 58.8,
+      "per_candidate_ms": 3.673,
+      "fingerprint": "48e48ebd8b2497b4"
+    },
+    "ats_batch_100": {
+      "runs": 2,
+      "best_ms": 301.6,
+      "median_ms": 338.6,
+      "per_candidate_ms": 3.386,
+      "fingerprint": "90c0f33bc89f5ce2"
+    },
+    "parse_docx": {
+      "n": 30,
+      "p50_ms": 7.689,
+      "p95_ms": 25.425,
+      "p99_ms": 25.836,
+      "mean_ms": 10.513,
+      "total_ms": 315.4,
+      "fingerprint": "1e12fabad50204fa"
+    },
+    "parse_pdf": {
+      "n": 30,
+      "p50_ms": 20.255,
+      "p95_ms": 24.252,
+      "p99_ms": 67.294,
+      "mean_ms": 22.151,
+      "total_ms": 664.5,
+      "fingerprint": "9764c02d6ecd487c"
+    },
+    "parse_pdf_same_file_again": {
+      "n": 30,
+      "p50_ms": 20.443,
+      "p95_ms": 28.864,
+      "p99_ms": 95.026,
+      "mean_ms": 23.24,
+      "total_ms": 697.2,
+      "note": "the same files parsed again (a retried job or re-upload); caches left on",
+      "fingerprint": "9764c02d6ecd487c"
+    },
+    "screening_7_turns": {
+      "n": 100,
+      "p50_ms": 2.353,
+      "p95_ms": 3.099,
+      "p99_ms": 3.328,
+      "mean_ms": 2.485,
+      "total_ms": 248.5,
+      "fingerprint": "f182bdea6e6d134c"
+    },
+    "interview_hr_4_answers": {
+      "n": 100,
+      "p50_ms": 1.309,
+      "p95_ms": 2.059,
+      "p99_ms": 2.122,
+      "mean_ms": 1.452,
+      "total_ms": 145.2,
+      "fingerprint": "b7ce0d99ea9bd9c0"
+    },
+    "interview_technical_3_answers": {
+      "n": 100,
+      "p50_ms": 0.04,
+      "p95_ms": 0.055,
+      "p99_ms": 0.073,
+      "mean_ms": 0.042,
+      "total_ms": 4.2,
+      "fingerprint": "dd3f475b0df141fd"
+    },
+    "decision": {
+      "n": 250,
+      "p50_ms": 0.07,
+      "p95_ms": 0.1,
+      "p99_ms": 0.208,
+      "mean_ms": 0.077,
+      "total_ms": 19.3,
+      "fingerprint": "3f10efb076f00edb"
+    }
+  }
+}

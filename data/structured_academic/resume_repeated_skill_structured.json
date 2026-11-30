@@ -1,0 +1,28 @@
+{
+  "education": [
+    {
+      "raw_degree": "B.Tech",
+      "degree": "B.Tech",
+      "level": "Bachelor's",
+      "field_of_study": "Computer Science",
+      "institution": "MNIT Jaipur",
+      "year": 2021
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": null,
+      "year": 2022,
+      "category": "Cloud/DevOps"
+    }
+  ],
+  "relevance": {
+    "overall_score": 86.5,
+    "degree_level_score": 100.0,
+    "field_match_score": 70.0,
+    "certification_bonus": 0.0,
+    "best_matching_degree": "B.Tech",
+    "matching_certifications": []
+  }
+}

@@ -1,0 +1,27 @@
+Name: Aditya Verma
+Designation: Machine Learning Engineer
+Location: Hyderabad, India
+Email: aditya.verma@example.com
+Phone: +91-90000-00013
+
+Summary:
+ML engineer with 3 years building recommendation and NLP systems.
+
+Skills:
+Python, PyTorch, scikit-learn, SQL, Docker, MLflow
+
+Experience:
+- ML Engineer, VectorSpace AI (Mar 2022 - Present)
+  Built a product recommendation model improving click-through rate by 14%.
+- Data Science Intern, Insight Analytica (Jun 2021 - Feb 2022)
+  Trained a churn prediction model for a subscription business.
+
+Projects:
+- Resume Section Classifier: Built a rule + NLP hybrid classifier to tag resume text blocks (personal project, open source).
+- Movie Recommender: Collaborative filtering system trained on 1M+ ratings, deployed as a Flask API.
+
+Education:
+- M.Tech in Artificial Intelligence, IIIT Hyderabad, 2021
+
+Certifications:
+- TensorFlow Developer Certificate (2022)

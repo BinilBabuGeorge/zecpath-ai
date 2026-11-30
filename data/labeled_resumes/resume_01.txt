@@ -1,0 +1,15 @@
+Name: Ananya Rao
+Designation: MERN Stack Developer
+
+Skills:
+React.js, Node.js, MongoDB, Express.js
+
+Experience:
+- Software Engineer, Brightwave Technologies (Jun 2022 - Present)
+Built REST APIs serving 50k+ daily users.
+
+Education:
+- B.Tech in Computer Science, VIT Vellore, 2021
+
+Certifications:
+- MongoDB Certified Developer Associate (2023)

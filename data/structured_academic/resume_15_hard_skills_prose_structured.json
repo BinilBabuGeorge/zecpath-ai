@@ -1,0 +1,28 @@
+{
+  "education": [
+    {
+      "raw_degree": "BCA",
+      "degree": "BCA",
+      "level": "Bachelor's",
+      "field_of_study": null,
+      "institution": "Cochin University of Science and Technology",
+      "year": 2022
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Application Developer",
+      "issuer": null,
+      "year": 2023,
+      "category": "Cloud/DevOps"
+    }
+  ],
+  "relevance": {
+    "overall_score": 86.5,
+    "degree_level_score": 100.0,
+    "field_match_score": 70.0,
+    "certification_bonus": 0.0,
+    "best_matching_degree": "BCA",
+    "matching_certifications": []
+  }
+}

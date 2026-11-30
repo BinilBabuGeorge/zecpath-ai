@@ -1,0 +1,118 @@
+{
+  "decisions": [
+    {
+      "should_follow_up": true,
+      "follow_up_type": "clarification",
+      "follow_up_text": "Could you clarify -- what's the one thing you'd most want me to know about you?",
+      "answer_quality": "vague",
+      "reason": "Answer was vague/hedged -- asking for clarification."
+    },
+    {
+      "should_follow_up": false,
+      "follow_up_type": null,
+      "follow_up_text": null,
+      "answer_quality": "thin",
+      "reason": "Already asked one follow-up on this question -- capped at 1 to prevent repetitive questioning."
+    },
+    {
+      "should_follow_up": true,
+      "follow_up_type": "deepening",
+      "follow_up_text": "Could you go a bit deeper -- what specifically did you do in that role?",
+      "answer_quality": "thin",
+      "reason": "Answer was thin/generic with no concrete example -- probing deeper."
+    },
+    {
+      "should_follow_up": false,
+      "follow_up_type": null,
+      "follow_up_text": null,
+      "answer_quality": "confident",
+      "reason": "Already asked one follow-up on this question -- capped at 1 to prevent repetitive questioning."
+    },
+    {
+      "should_follow_up": true,
+      "follow_up_type": "example_based",
+      "follow_up_text": "Can you give me a specific example of a time that strength (or weakness) played out at work?",
+      "answer_quality": "confident",
+      "reason": "Answer was confident and concrete -- following up with a scenario-based probe."
+    },
+    {
+      "should_follow_up": false,
+      "follow_up_type": null,
+      "follow_up_text": null,
+      "answer_quality": "thin",
+      "reason": "Already asked one follow-up on this question -- capped at 1 to prevent repetitive questioning."
+    },
+    {
+      "should_follow_up": true,
+      "follow_up_type": "deepening",
+      "follow_up_text": "Could you tell me more about that -- what was your specific role in the team?",
+      "answer_quality": "thin",
+      "reason": "Answer was thin/generic with no concrete example -- probing deeper."
+    },
+    {
+      "should_follow_up": false,
+      "follow_up_type": null,
+      "follow_up_text": null,
+      "answer_quality": "thin",
+      "reason": "Already asked one follow-up on this question -- capped at 1 to prevent repetitive questioning."
+    },
+    {
+      "should_follow_up": false,
+      "follow_up_type": null,
+      "follow_up_text": null,
+      "answer_quality": "thin",
+      "reason": "'career_goals' is not eligible for a follow-up by design (see Day 33's category defaults)."
+    },
+    {
+      "should_follow_up": false,
+      "follow_up_type": null,
+      "follow_up_text": null,
+      "answer_quality": "thin",
+      "reason": "'availability_commitment' is not eligible for a follow-up by design (see Day 33's category defaults)."
+    }
+  ],
+  "follow_up_types_used": [
+    "clarification",
+    "deepening",
+    "example_based",
+    "deepening"
+  ],
+  "session_summary": [
+    {
+      "category": "self_introduction",
+      "follow_up_asked": true,
+      "follow_up_type": "clarification",
+      "follow_up_text": "Could you clarify -- what's the one thing you'd most want me to know about you?"
+    },
+    {
+      "category": "career_journey",
+      "follow_up_asked": true,
+      "follow_up_type": "deepening",
+      "follow_up_text": "Could you go a bit deeper -- what specifically did you do in that role?"
+    },
+    {
+      "category": "strengths_weaknesses",
+      "follow_up_asked": true,
+      "follow_up_type": "example_based",
+      "follow_up_text": "Can you give me a specific example of a time that strength (or weakness) played out at work?"
+    },
+    {
+      "category": "teamwork_culture_fit",
+      "follow_up_asked": true,
+      "follow_up_type": "deepening",
+      "follow_up_text": "Could you tell me more about that -- what was your specific role in the team?"
+    },
+    {
+      "category": "career_goals",
+      "follow_up_asked": false,
+      "follow_up_type": null,
+      "follow_up_text": null
+    },
+    {
+      "category": "availability_commitment",
+      "follow_up_asked": false,
+      "follow_up_type": null,
+      "follow_up_text": null
+    }
+  ]
+}

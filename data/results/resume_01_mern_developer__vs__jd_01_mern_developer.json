@@ -1,0 +1,86 @@
+{
+  "overall_score": 50.5,
+  "role_category": "tech",
+  "explanation": "Role category: 'tech'. Strongest contributor: skill_match (80.0/100, contributing 28.0 points).",
+  "missing_data_notes": [],
+  "components": [
+    {
+      "name": "skill_match",
+      "score": 80.0,
+      "base_weight": 0.35,
+      "effective_weight": 0.35,
+      "contribution": 28.0,
+      "available": true,
+      "details": {
+        "matched_skills": [
+          "Docker",
+          "Express.js",
+          "Git",
+          "MongoDB",
+          "Node.js",
+          "REST APIs",
+          "React.js",
+          "TypeScript"
+        ],
+        "missing_skills": [
+          "CI/CD",
+          "Kubernetes"
+        ],
+        "required_count": 10,
+        "matched_count": 8
+      }
+    },
+    {
+      "name": "experience",
+      "score": 21.7,
+      "base_weight": 0.3,
+      "effective_weight": 0.3,
+      "contribution": 6.5,
+      "available": true,
+      "details": {
+        "role_count": 2,
+        "role_breakdown": [
+          {
+            "title": "Software Engineer",
+            "company": "Brightwave Technologies",
+            "role_score": 14.0
+          },
+          {
+            "title": "Junior Developer",
+            "company": "CodeNest Pvt Ltd",
+            "role_score": 43.2
+          }
+        ]
+      }
+    },
+    {
+      "name": "education",
+      "score": 86.5,
+      "base_weight": 0.15,
+      "effective_weight": 0.15,
+      "contribution": 13.0,
+      "available": true,
+      "details": {
+        "best_matching_degree": "B.Tech",
+        "degree_level_score": 100.0,
+        "field_match_score": 70.0,
+        "certification_bonus": 0.0
+      }
+    },
+    {
+      "name": "semantic",
+      "score": 14.9,
+      "base_weight": 0.2,
+      "effective_weight": 0.2,
+      "contribution": 3.0,
+      "available": true,
+      "details": {
+        "component_scores": {
+          "skills": 0.2042,
+          "experience": 0.06,
+          "overall": 0.1818
+        }
+      }
+    }
+  ]
+}

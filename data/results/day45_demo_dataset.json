@@ -1,0 +1,100 @@
+{
+  "interview": [
+    {
+      "question_id": "hr-q01",
+      "category": "self_introduction",
+      "stored_text": "For example, I led the migration project and delivered it two weeks ahead of schedule. [REDACTED], so I've gotten very good at managing my time efficiently.",
+      "demographic_categories_scrubbed": [
+        "Marital/family status"
+      ],
+      "follow_up_triggered": true,
+      "answer_quality": "confident"
+    },
+    {
+      "question_id": "hr-q02",
+      "category": "career_journey",
+      "stored_text": "I steadily grew from junior to senior engineer over four years, taking on more ownership each year.",
+      "demographic_categories_scrubbed": [],
+      "follow_up_triggered": true,
+      "answer_quality": "confident"
+    },
+    {
+      "question_id": "hr-q03",
+      "category": "strengths_weaknesses",
+      "stored_text": "My strength is ownership; my weakness is I sometimes take on too much at once.",
+      "demographic_categories_scrubbed": [],
+      "follow_up_triggered": true,
+      "answer_quality": "thin"
+    },
+    {
+      "question_id": "hr-q04",
+      "category": "teamwork_culture_fit",
+      "stored_text": "For example, I resolved a conflict between two teammates by listening to both sides and proposing a compromise.",
+      "demographic_categories_scrubbed": [],
+      "follow_up_triggered": true,
+      "answer_quality": "confident"
+    },
+    {
+      "question_id": "hr-q05",
+      "category": "career_goals",
+      "stored_text": "For example, I want to grow into a tech lead role where I can mentor others and own architecture decisions.",
+      "demographic_categories_scrubbed": [],
+      "follow_up_triggered": false,
+      "answer_quality": null
+    },
+    {
+      "question_id": "hr-q06",
+      "category": "availability_commitment",
+      "stored_text": "I'm available to start within two weeks of an offer and can work the standard team hours.",
+      "demographic_categories_scrubbed": [],
+      "follow_up_triggered": false,
+      "answer_quality": null
+    }
+  ],
+  "scoring_breakdown": {
+    "hr_interview_score": 85.8,
+    "hr_interview_score_is_representative": true,
+    "ats_score": 82.0,
+    "ats_score_is_representative": true,
+    "screening_score": 74.0,
+    "screening_score_is_representative": true
+  },
+  "final_recommendation": {
+    "candidate_id": "DEMO-CANDIDATE-001",
+    "role_type": "technical",
+    "hiring_fit_percentage": 82.51,
+    "decision": "selected",
+    "weights_used": {
+      "ats": 0.4,
+      "screening": 0.15,
+      "hr_interview": 0.45
+    },
+    "missing_rounds": [],
+    "contributions": [
+      {
+        "round_name": "ats",
+        "raw_score": 82.0,
+        "base_weight": 0.4,
+        "effective_weight": 0.4,
+        "contribution": 32.8,
+        "included": true
+      },
+      {
+        "round_name": "screening",
+        "raw_score": 74.0,
+        "base_weight": 0.15,
+        "effective_weight": 0.15,
+        "contribution": 11.1,
+        "included": true
+      },
+      {
+        "round_name": "hr_interview",
+        "raw_score": 85.8,
+        "base_weight": 0.45,
+        "effective_weight": 0.45,
+        "contribution": 38.61,
+        "included": true
+      }
+    ]
+  }
+}

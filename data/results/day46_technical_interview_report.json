@@ -1,0 +1,119 @@
+{
+  "Junior MERN candidate": {
+    "name": "Junior MERN candidate",
+    "domain": "mern",
+    "years_of_experience": 1,
+    "tier": "basics",
+    "questions": [
+      {
+        "phase": "introduction",
+        "question_id": "tech-intro-01",
+        "prompt": "Tell me about your technical background and what you've been working on recently."
+      },
+      {
+        "phase": "experience_based",
+        "question_id": "tech-exp-mern-01",
+        "prompt": "Walk me through a MERN project you built end-to-end -- what was your role, and what technical decisions did you make?"
+      },
+      {
+        "phase": "conceptual",
+        "question_id": "tech-mern-basics-c01",
+        "prompt": "What is the difference between state and props in React?"
+      },
+      {
+        "phase": "conceptual",
+        "question_id": "tech-mern-basics-c02",
+        "prompt": "What is middleware in Express, and why is it used?"
+      },
+      {
+        "phase": "scenario_based",
+        "question_id": "tech-mern-basics-s01",
+        "prompt": "A user reports that a list of items re-renders every time they type in an unrelated search box. How would you investigate and fix this in a React app?"
+      }
+    ],
+    "phase_sequence_followed": [
+      "introduction",
+      "experience_based",
+      "conceptual",
+      "scenario_based"
+    ]
+  },
+  "Mid-level Java candidate": {
+    "name": "Mid-level Java candidate",
+    "domain": "java",
+    "years_of_experience": 4,
+    "tier": "intermediate",
+    "questions": [
+      {
+        "phase": "introduction",
+        "question_id": "tech-intro-01",
+        "prompt": "Tell me about your technical background and what you've been working on recently."
+      },
+      {
+        "phase": "experience_based",
+        "question_id": "tech-exp-java-01",
+        "prompt": "Walk me through a Java project or service you've owned -- what was your role, and what technical decisions did you make?"
+      },
+      {
+        "phase": "conceptual",
+        "question_id": "tech-java-intermediate-c01",
+        "prompt": "Explain how Java's garbage collector decides when to reclaim memory."
+      },
+      {
+        "phase": "conceptual",
+        "question_id": "tech-java-intermediate-c02",
+        "prompt": "What's the difference between '==' and '.equals()' when comparing objects in Java?"
+      },
+      {
+        "phase": "scenario_based",
+        "question_id": "tech-java-intermediate-s01",
+        "prompt": "Your Spring Boot service is experiencing slow response times under moderate load. How would you profile and address this?"
+      }
+    ],
+    "phase_sequence_followed": [
+      "introduction",
+      "experience_based",
+      "conceptual",
+      "scenario_based"
+    ]
+  },
+  "Senior DevOps candidate": {
+    "name": "Senior DevOps candidate",
+    "domain": "devops",
+    "years_of_experience": 9,
+    "tier": "advanced",
+    "questions": [
+      {
+        "phase": "introduction",
+        "question_id": "tech-intro-01",
+        "prompt": "Tell me about your technical background and what you've been working on recently."
+      },
+      {
+        "phase": "experience_based",
+        "question_id": "tech-exp-devops-01",
+        "prompt": "Walk me through a deployment or infrastructure system you've owned -- what was your role, and what technical decisions did you make?"
+      },
+      {
+        "phase": "conceptual",
+        "question_id": "tech-devops-advanced-c01",
+        "prompt": "How would you design a zero-downtime deployment strategy for a stateful service?"
+      },
+      {
+        "phase": "conceptual",
+        "question_id": "tech-devops-advanced-c02",
+        "prompt": "What trade-offs would you weigh when choosing between a monolithic CI pipeline and per-service pipelines in a microservices architecture?"
+      },
+      {
+        "phase": "scenario_based",
+        "question_id": "tech-devops-advanced-s01",
+        "prompt": "You need to design a multi-region, highly available infrastructure for a service with strict RPO/RTO requirements. Walk me through your approach."
+      }
+    ],
+    "phase_sequence_followed": [
+      "introduction",
+      "experience_based",
+      "conceptual",
+      "scenario_based"
+    ]
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "runs_before": 3,
+  "runs_after": 3,
+  "cpu_count": 1,
+  "python": "3.12.3",
+  "workloads": {
+    "ats_single_same_jd": {
+      "before": 5.155,
+      "after": 2.963,
+      "speedup": 1.74,
+      "after_caches_off": 3.703,
+      "speedup_caches_off": 1.39,
+      "p95_before": 5.777,
+      "p95_after": 3.476,
+      "unit": "ms"
+    },
+    "ats_single_four_jds": {
+      "before": 4.431,
+      "after": 2.466,
+      "speedup": 1.8,
+      "after_caches_off": 3.346,
+      "speedup_caches_off": 1.32,
+      "p95_before": 6.204,
+      "p95_after": 3.15,
+      "unit": "ms"
+    },
+    "ats_batch_16": {
+      "before": 81.8,
+      "after": 49.8,
+      "speedup": 1.64,
+      "after_caches_off": 58.4,
+      "speedup_caches_off": 1.4,
+      "p95_before": null,
+      "p95_after": null,
+      "unit": "ms"
+    },
+    "ats_batch_100": {
+      "before": 464.4,
+      "after": 300.9,
+      "speedup": 1.54,
+      "after_caches_off": 338.6,
+      "speedup_caches_off": 1.37,
+      "p95_before": null,
+      "p95_after": null,
+      "unit": "ms"
+    },
+    "parse_docx": {
+      "before": 9.451,
+      "after": 6.722,
+      "speedup": 1.41,
+      "after_caches_off": 8.028,
+      "speedup_caches_off": 1.18,
+      "p95_before": 27.526,
+      "p95_after": 23.782,
+      "unit": "ms"
+    },
+    "parse_pdf": {
+      "before": 21.245,
+      "after": 16.104,
+      "speedup": 1.32,
+      "after_caches_off": 20.255,
+      "speedup_caches_off": 1.05,
+      "p95_before": 77.479,
+      "p95_after": 26.229,
+      "unit": "ms"
+    },
+    "parse_pdf_same_file_again": {
+      "before": 21.626,
+      "after": 0.144,
+      "speedup": 150.18,
+      "after_caches_off": 19.685,
+      "speedup_caches_off": 1.1,
+      "p95_before": 38.813,
+      "p95_after": 0.202,
+      "unit": "ms"
+    },
+    "screening_7_turns": {
+      "before": 2.848,
+      "after": 1.664,
+      "speedup": 1.71,
+      "after_caches_off": 2.199,
+      "speedup_caches_off": 1.3,
+      "p95_before": 4.122,
+      "p95_after": 1.738,
+      "unit": "ms"
+    },
+    "interview_hr_4_answers": {
+      "before": 1.995,
+      "after": 1.216,
+      "speedup": 1.64,
+      "after_caches_off": 1.256,
+      "speedup_caches_off": 1.59,
+      "p95_before": 2.923,
+      "p95_after": 1.326,
+      "unit": "ms"
+    },
+    "interview_technical_3_answers": {
+      "before": 0.042,
+      "after": 0.039,
+      "speedup": 1.08,
+      "after_caches_off": 0.04,
+      "speedup_caches_off": 1.05,
+      "p95_before": 0.061,
+      "p95_after": 0.054,
+      "unit": "ms"
+    },
+    "decision": {
+      "before": 0.074,
+      "after": 0.067,
+      "speedup": 1.1,
+      "after_caches_off": 0.068,
+      "speedup_caches_off": 1.09,
+      "p95_before": 0.095,
+      "p95_after": 0.089,
+      "unit": "ms"
+    }
+  },
+  "answers_unchanged": true,
+  "cold_start": {
+    "before": {
+      "import_ms": 21.4,
+      "warmup_ms": null,
+      "first_call_ms": 1235.3,
+      "second_call_ms": 6.7
+    },
+    "after": {
+      "import_ms": 12.1,
+      "warmup_ms": 991.9,
+      "first_call_ms": 3.8,
+      "second_call_ms": 3.1
+    }
+  },
+  "memory_by_service_mb": {
+    "before": {
+      "nothing": 11.6,
+      "decision": 137.6,
+      "interview": 137.9,
+      "screening": 137.7,
+      "ats": 153.8,
+      "parsing": 40.9
+    },
+    "after": {
+      "nothing": 11.6,
+      "decision": 19.0,
+      "interview": 19.5,
+      "screening": 19.4,
+      "ats": 153.7,
+      "parsing": 40.9
+    }
+  },
+  "batch_100_python_memory_mb": {
+    "before": 1.55,
+    "after": 1.79,
+    "input_kb": 72.8
+  },
+  "logging_overhead_ms": [
+    0.005,
+    0.175
+  ],
+  "cache_stats_batch_100": {
+    "skill_fuzzy": {
+      "name": "skill_fuzzy",
+      "entries": 29,
+      "max_items": 8192,
+      "approx_bytes": 3512,
+      "max_bytes": 2000000,
+      "hits": 1,
+      "misses": 29,
+      "evictions": 0,
+      "hit_rate": 0.0333
+    },
+    "skill_extract_text": {
+      "name": "skill_extract_text",
+      "entries": 52,
+      "max_items": 1024,
+      "approx_bytes": 59550,
+      "max_bytes": 8000000,
+      "hits": 336,
+      "misses": 52,
+      "evictions": 0,
+      "hit_rate": 0.866
+    }
+  },
+  "cache_memory_ceiling_mb": 9.5
+}

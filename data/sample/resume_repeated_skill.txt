@@ -1,0 +1,24 @@
+Name: Sanjay Rathore
+Designation: Backend Developer
+Location: Jaipur, India
+Email: sanjay.rathore@example.com
+Phone: +91-90000-00021
+
+Summary:
+Python developer with 4 years building backend systems.
+
+Skills:
+Python, Django, PostgreSQL, Docker, AWS
+
+Experience:
+- Backend Developer, StackForge (Feb 2022 - Present)
+  Wrote Python services handling 1M+ requests/day.
+  Optimized Python code paths, reducing average latency by 30%.
+- Python Developer Intern, CodeWorks (Jun 2021 - Jan 2022)
+  Built internal tools in Python for the data team.
+
+Education:
+- B.Tech in Computer Science, MNIT Jaipur, 2021
+
+Certifications:
+- AWS Certified Developer Associate (2022)

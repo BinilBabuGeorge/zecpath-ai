@@ -1,0 +1,13 @@
+{
+  "job_id": "jd_01_mern_developer",
+  "min_ats_score": null,
+  "mandatory_skills": ["React.js"],
+  "min_experience_years": null,
+  "max_experience_years": null,
+  "allowed_locations": null,
+  "require_availability": false,
+  "_comments": {
+    "note": "Same JD as jd_01_mern_developer.json, but configured for a junior/entry-level hiring track: no experience floor at all (freshers are explicitly welcome), and only React.js is mandatory (not Node.js) since a junior track may train the backend half on the job.",
+    "min_experience_years": "Unset -- resume_13_fresher_no_experience (0 years) should be able to reach ELIGIBLE or REVIEW here, not an automatic REJECTED the way it is under jd_01_mern_developer.json's 1-year floor."
+  }
+}

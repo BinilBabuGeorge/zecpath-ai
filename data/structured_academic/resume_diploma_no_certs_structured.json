@@ -1,0 +1,21 @@
+{
+  "education": [
+    {
+      "raw_degree": "Diploma",
+      "degree": "Diploma",
+      "level": "Diploma",
+      "field_of_study": "Computer Engineering",
+      "institution": "Government Polytechnic Chennai",
+      "year": 2023
+    }
+  ],
+  "certifications": [],
+  "relevance": {
+    "overall_score": 65.9,
+    "degree_level_score": 65.0,
+    "field_match_score": 67.0,
+    "certification_bonus": 0.0,
+    "best_matching_degree": "Diploma",
+    "matching_certifications": []
+  }
+}

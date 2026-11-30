@@ -1,0 +1,86 @@
+{
+  "overall_score": 41.4,
+  "role_category": "tech",
+  "explanation": "Role category: 'tech'. Strongest contributor: skill_match (50.0/100, contributing 20.6 points). Note: 1 component(s) had missing data -- see missing_data_notes.",
+  "missing_data_notes": [
+    "education: No education entries found on resume -- weight redistributed to other components"
+  ],
+  "components": [
+    {
+      "name": "skill_match",
+      "score": 50.0,
+      "base_weight": 0.35,
+      "effective_weight": 0.412,
+      "contribution": 20.6,
+      "available": true,
+      "details": {
+        "matched_skills": [
+          "Docker",
+          "Express.js",
+          "MongoDB",
+          "Node.js",
+          "React.js"
+        ],
+        "missing_skills": [
+          "CI/CD",
+          "Git",
+          "Kubernetes",
+          "REST APIs",
+          "TypeScript"
+        ],
+        "required_count": 10,
+        "matched_count": 5
+      }
+    },
+    {
+      "name": "experience",
+      "score": 50.6,
+      "base_weight": 0.3,
+      "effective_weight": 0.353,
+      "contribution": 17.9,
+      "available": true,
+      "details": {
+        "role_count": 2,
+        "role_breakdown": [
+          {
+            "title": "Senior Developer",
+            "company": "WebForge Studio",
+            "role_score": 53.7
+          },
+          {
+            "title": "Developer",
+            "company": "Freelance",
+            "role_score": 40.3
+          }
+        ]
+      }
+    },
+    {
+      "name": "education",
+      "score": 0.0,
+      "base_weight": 0.15,
+      "effective_weight": 0.0,
+      "contribution": 0.0,
+      "available": false,
+      "details": {
+        "reason": "No education entries found on resume",
+        "certifications_found": 0
+      }
+    },
+    {
+      "name": "semantic",
+      "score": 12.4,
+      "base_weight": 0.2,
+      "effective_weight": 0.235,
+      "contribution": 2.9,
+      "available": true,
+      "details": {
+        "component_scores": {
+          "skills": 0.2172,
+          "experience": 0.0098,
+          "overall": 0.1131
+        }
+      }
+    }
+  ]
+}

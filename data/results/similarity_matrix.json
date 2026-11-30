@@ -1,0 +1,674 @@
+[
+  {
+    "resume": "resume_01_mern_developer",
+    "jd": "jd_01_mern_developer",
+    "overall_score": 0.1492,
+    "component_scores": {
+      "skills": 0.2042,
+      "experience": 0.06,
+      "overall": 0.1818
+    },
+    "classification": "Strong Match",
+    "ground_truth_match": true
+  },
+  {
+    "resume": "resume_01_mern_developer",
+    "jd": "jd_02_sales_executive",
+    "overall_score": 0.0017,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0086
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_01_mern_developer",
+    "jd": "jd_03_frontend_engineer_mern",
+    "overall_score": 0.2279,
+    "component_scores": {
+      "skills": 0.4194,
+      "experience": 0.0263,
+      "overall": 0.1497
+    },
+    "classification": "Strong Match",
+    "ground_truth_match": true
+  },
+  {
+    "resume": "resume_01_mern_developer",
+    "jd": "jd_04_business_development_executive",
+    "overall_score": 0.0011,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0056
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_02_uiux_designer",
+    "jd": "jd_01_mern_developer",
+    "overall_score": 0.0155,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0266,
+      "overall": 0.0312
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_02_uiux_designer",
+    "jd": "jd_02_sales_executive",
+    "overall_score": 0.0019,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0095
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_02_uiux_designer",
+    "jd": "jd_03_frontend_engineer_mern",
+    "overall_score": 0.0205,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0443,
+      "overall": 0.0248
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_02_uiux_designer",
+    "jd": "jd_04_business_development_executive",
+    "overall_score": 0.0007,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0037
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_03_sales_executive",
+    "jd": "jd_01_mern_developer",
+    "overall_score": 0.0027,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0133
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_03_sales_executive",
+    "jd": "jd_02_sales_executive",
+    "overall_score": 0.1376,
+    "component_scores": {
+      "skills": 0.1837,
+      "experience": 0.0361,
+      "overall": 0.2116
+    },
+    "classification": "Strong Match",
+    "ground_truth_match": true
+  },
+  {
+    "resume": "resume_03_sales_executive",
+    "jd": "jd_03_frontend_engineer_mern",
+    "overall_score": 0.0024,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.012
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_03_sales_executive",
+    "jd": "jd_04_business_development_executive",
+    "overall_score": 0.1982,
+    "component_scores": {
+      "skills": 0.3549,
+      "experience": 0.0325,
+      "overall": 0.1354
+    },
+    "classification": "Strong Match",
+    "ground_truth_match": true
+  },
+  {
+    "resume": "resume_04_data_analyst",
+    "jd": "jd_01_mern_developer",
+    "overall_score": 0.0019,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0093
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_04_data_analyst",
+    "jd": "jd_02_sales_executive",
+    "overall_score": 0.0163,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0348,
+      "overall": 0.0208
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_04_data_analyst",
+    "jd": "jd_03_frontend_engineer_mern",
+    "overall_score": 0.0013,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0064
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_04_data_analyst",
+    "jd": "jd_04_business_development_executive",
+    "overall_score": 0.0255,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0447,
+      "overall": 0.0495
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_05_hr_executive",
+    "jd": "jd_01_mern_developer",
+    "overall_score": 0.0016,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0081
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_05_hr_executive",
+    "jd": "jd_02_sales_executive",
+    "overall_score": 0.0205,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0303,
+      "overall": 0.0494
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_05_hr_executive",
+    "jd": "jd_03_frontend_engineer_mern",
+    "overall_score": 0.0036,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0178
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_05_hr_executive",
+    "jd": "jd_04_business_development_executive",
+    "overall_score": 0.0201,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0389,
+      "overall": 0.0322
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_06_mechanical_engineer",
+    "jd": "jd_01_mern_developer",
+    "overall_score": 0.0398,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0868,
+      "overall": 0.0471
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_06_mechanical_engineer",
+    "jd": "jd_02_sales_executive",
+    "overall_score": 0.0011,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0057
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_06_mechanical_engineer",
+    "jd": "jd_03_frontend_engineer_mern",
+    "overall_score": 0.0142,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0154,
+      "overall": 0.0439
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_06_mechanical_engineer",
+    "jd": "jd_04_business_development_executive",
+    "overall_score": 0.0008,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0039
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_07_content_writer",
+    "jd": "jd_01_mern_developer",
+    "overall_score": 0.001,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0051
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_07_content_writer",
+    "jd": "jd_02_sales_executive",
+    "overall_score": 0.0011,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0055
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_07_content_writer",
+    "jd": "jd_03_frontend_engineer_mern",
+    "overall_score": 0.0008,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0041
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_07_content_writer",
+    "jd": "jd_04_business_development_executive",
+    "overall_score": 0.0007,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0037
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_08_digital_marketer",
+    "jd": "jd_01_mern_developer",
+    "overall_score": 0.001,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0051
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_08_digital_marketer",
+    "jd": "jd_02_sales_executive",
+    "overall_score": 0.0037,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0185
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_08_digital_marketer",
+    "jd": "jd_03_frontend_engineer_mern",
+    "overall_score": 0.0008,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0041
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_08_digital_marketer",
+    "jd": "jd_04_business_development_executive",
+    "overall_score": 0.0027,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0137
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_09_accountant",
+    "jd": "jd_01_mern_developer",
+    "overall_score": 0.0017,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0087
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_09_accountant",
+    "jd": "jd_02_sales_executive",
+    "overall_score": 0.0175,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0349,
+      "overall": 0.0264
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_09_accountant",
+    "jd": "jd_03_frontend_engineer_mern",
+    "overall_score": 0.0024,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0118
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_09_accountant",
+    "jd": "jd_04_business_development_executive",
+    "overall_score": 0.0397,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0799,
+      "overall": 0.0585
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_10_customer_support",
+    "jd": "jd_01_mern_developer",
+    "overall_score": 0.0019,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0097
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_10_customer_support",
+    "jd": "jd_02_sales_executive",
+    "overall_score": 0.0384,
+    "component_scores": {
+      "skills": 0.0722,
+      "experience": 0.0,
+      "overall": 0.0298
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_10_customer_support",
+    "jd": "jd_03_frontend_engineer_mern",
+    "overall_score": 0.0013,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0067
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_10_customer_support",
+    "jd": "jd_04_business_development_executive",
+    "overall_score": 0.0035,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0174
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_11_python_backend_dev",
+    "jd": "jd_01_mern_developer",
+    "overall_score": 0.0455,
+    "component_scores": {
+      "skills": 0.0469,
+      "experience": 0.0304,
+      "overall": 0.0687
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_11_python_backend_dev",
+    "jd": "jd_02_sales_executive",
+    "overall_score": 0.0012,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0058
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_11_python_backend_dev",
+    "jd": "jd_03_frontend_engineer_mern",
+    "overall_score": 0.0535,
+    "component_scores": {
+      "skills": 0.0813,
+      "experience": 0.0227,
+      "overall": 0.0449
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_11_python_backend_dev",
+    "jd": "jd_04_business_development_executive",
+    "overall_score": 0.0008,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.004
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_12_partial_mern_match",
+    "jd": "jd_01_mern_developer",
+    "overall_score": 0.1122,
+    "component_scores": {
+      "skills": 0.1743,
+      "experience": 0.022,
+      "overall": 0.1304
+    },
+    "classification": "Moderate Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_12_partial_mern_match",
+    "jd": "jd_02_sales_executive",
+    "overall_score": 0.0012,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0058
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_12_partial_mern_match",
+    "jd": "jd_03_frontend_engineer_mern",
+    "overall_score": 0.1605,
+    "component_scores": {
+      "skills": 0.3021,
+      "experience": 0.0105,
+      "overall": 0.1042
+    },
+    "classification": "Strong Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_12_partial_mern_match",
+    "jd": "jd_04_business_development_executive",
+    "overall_score": 0.0008,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.004
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_13_fresher_no_experience",
+    "jd": "jd_01_mern_developer",
+    "overall_score": 0.0414,
+    "component_scores": {
+      "skills": 0.0536,
+      "experience": 0.0,
+      "overall": 0.0863
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_13_fresher_no_experience",
+    "jd": "jd_02_sales_executive",
+    "overall_score": 0.0006,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.003
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_13_fresher_no_experience",
+    "jd": "jd_03_frontend_engineer_mern",
+    "overall_score": 0.0598,
+    "component_scores": {
+      "skills": 0.0929,
+      "experience": 0.0,
+      "overall": 0.0902
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_13_fresher_no_experience",
+    "jd": "jd_04_business_development_executive",
+    "overall_score": 0.0053,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0,
+      "overall": 0.0267
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_14_no_education",
+    "jd": "jd_01_mern_developer",
+    "overall_score": 0.1238,
+    "component_scores": {
+      "skills": 0.2172,
+      "experience": 0.0098,
+      "overall": 0.1131
+    },
+    "classification": "Moderate Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_14_no_education",
+    "jd": "jd_02_sales_executive",
+    "overall_score": 0.0076,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0114,
+      "overall": 0.0179
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_14_no_education",
+    "jd": "jd_03_frontend_engineer_mern",
+    "overall_score": 0.2272,
+    "component_scores": {
+      "skills": 0.4676,
+      "experience": 0.0,
+      "overall": 0.084
+    },
+    "classification": "Strong Match",
+    "ground_truth_match": false
+  },
+  {
+    "resume": "resume_14_no_education",
+    "jd": "jd_04_business_development_executive",
+    "overall_score": 0.0129,
+    "component_scores": {
+      "skills": 0.0,
+      "experience": 0.0146,
+      "overall": 0.0387
+    },
+    "classification": "Weak Match",
+    "ground_truth_match": false
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "jd_id": "jd_02_sales_executive",
+  "zone_counts": {
+    "shortlist": 1,
+    "review": 3,
+    "reject": 2
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "candidate": "resume_03_sales_executive",
+      "job": "jd_02_sales_executive",
+      "score": 61.3,
+      "zone": "SHORTLIST",
+      "role_category": "business",
+      "strongest_factor": "skill_match",
+      "flags": "-"
+    },
+    {
+      "rank": 2,
+      "candidate": "resume_10_customer_support",
+      "job": "jd_02_sales_executive",
+      "score": 31.0,
+      "zone": "REVIEW",
+      "role_category": "business",
+      "strongest_factor": "education",
+      "flags": "-"
+    },
+    {
+      "rank": 3,
+      "candidate": "resume_05_hr_executive",
+      "job": "jd_02_sales_executive",
+      "score": 27.6,
+      "zone": "REVIEW",
+      "role_category": "business",
+      "strongest_factor": "experience",
+      "flags": "-"
+    },
+    {
+      "rank": 4,
+      "candidate": "resume_08_digital_marketer",
+      "job": "jd_02_sales_executive",
+      "score": 25.4,
+      "zone": "REVIEW",
+      "role_category": "business",
+      "strongest_factor": "education",
+      "flags": "-"
+    },
+    {
+      "rank": 5,
+      "candidate": "resume_01_mern_developer",
+      "job": "jd_02_sales_executive",
+      "score": 22.0,
+      "zone": "REJECT",
+      "role_category": "business",
+      "strongest_factor": "education",
+      "flags": "-"
+    },
+    {
+      "rank": 6,
+      "candidate": "resume_14_no_education",
+      "job": "jd_02_sales_executive",
+      "score": 8.4,
+      "zone": "REJECT",
+      "role_category": "business",
+      "strongest_factor": "experience",
+      "flags": "education: No education entries found on resume"
+    }
+  ]
+}

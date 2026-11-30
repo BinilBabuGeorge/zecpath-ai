@@ -1,0 +1,58 @@
+[
+  {
+    "name": "AWS",
+    "group": "tech",
+    "category": "tool",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "aws",
+      "aws"
+    ]
+  },
+  {
+    "name": "Django",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "django"
+    ]
+  },
+  {
+    "name": "Docker",
+    "group": "tech",
+    "category": "tool",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "docker"
+    ]
+  },
+  {
+    "name": "PostgreSQL",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "postgresql"
+    ]
+  },
+  {
+    "name": "Python",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "python",
+      "python",
+      "python",
+      "python",
+      "python",
+      "python"
+    ]
+  }
+]

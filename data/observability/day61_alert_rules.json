@@ -1,0 +1,299 @@
+[
+  {
+    "rule_id": "A01",
+    "name": "availability_fast_burn",
+    "severity": "page",
+    "kind": "burn_rate",
+    "window_s": 300,
+    "for_s": 0,
+    "interval_s": 60,
+    "params": {
+      "long_s": 3600,
+      "short_s": 300,
+      "slo": 0.999,
+      "burn": 14.4,
+      "min_events": 30
+    },
+    "description": "Server errors are using the 30-day error budget 14 times too fast, on both the last hour and the last 5 minutes",
+    "runbook": "Open the gateway and worker dashboards; check the last deploy and warm-up status; roll back if a deploy preceded it.",
+    "owner": "on-call engineer",
+    "status": "evaluable",
+    "blocked_by": null
+  },
+  {
+    "rule_id": "A02",
+    "name": "availability_slow_burn",
+    "severity": "ticket",
+    "kind": "burn_rate",
+    "window_s": 1800,
+    "for_s": 0,
+    "interval_s": 300,
+    "params": {
+      "long_s": 21600,
+      "short_s": 1800,
+      "slo": 0.999,
+      "burn": 6.0,
+      "min_events": 60
+    },
+    "description": "A slow leak of server errors: 6 times the sustainable rate over 6 hours and 30 minutes",
+    "runbook": "Group errors by code and operation; look for one failing dependency or one worker.",
+    "owner": "service owner",
+    "status": "evaluable",
+    "blocked_by": null
+  },
+  {
+    "rule_id": "A03",
+    "name": "latency_p95_regression",
+    "severity": "ticket",
+    "kind": "latency",
+    "window_s": 300,
+    "for_s": 600,
+    "interval_s": 60,
+    "params": {
+      "thresholds_ms": {
+        "score_ats": 50.0,
+        "score_screening": 50.0,
+        "score_interview": 50.0,
+        "recommend_decision": 50.0,
+        "parse_resume": 300.0,
+        "score_ats_batch": 2000.0
+      },
+      "relative_factor": 5.0,
+      "relative_floor_ms": 5.0,
+      "min_events": 20
+    },
+    "description": "p95 compute time of an operation above its SLO threshold, or above 5 times its own baseline (and over 5 ms), measured over 5 minutes, for 10 minutes running",
+    "runbook": "Compare with the last benchmark (run_day60_benchmark.py); check cache hit rates, cold workers, input sizes.",
+    "owner": "service owner",
+    "status": "evaluable",
+    "blocked_by": null
+  },
+  {
+    "rule_id": "A04",
+    "name": "client_error_spike",
+    "severity": "ticket",
+    "kind": "ratio",
+    "window_s": 900,
+    "for_s": 300,
+    "interval_s": 60,
+    "params": {
+      "numerator": "client_errors",
+      "threshold": 0.25,
+      "min_events": 50
+    },
+    "description": "More than a quarter of requests were refused as invalid: an upstream caller is sending bad requests (not an outage)",
+    "runbook": "Group by error code and field; tell the calling team; do NOT page the AI team.",
+    "owner": "integration owner",
+    "status": "evaluable",
+    "blocked_by": null
+  },
+  {
+    "rule_id": "A05",
+    "name": "resume_parse_failure_ratio",
+    "severity": "ticket",
+    "kind": "ratio",
+    "window_s": 3600,
+    "for_s": 0,
+    "interval_s": 300,
+    "params": {
+      "numerator": "parse_failures",
+      "threshold": 0.1,
+      "min_events": 20
+    },
+    "description": "More than one resume in ten could not be read (empty, corrupt, unsupported or missing file)",
+    "runbook": "Look at the error-code mix: unsupported_type means an upload form problem, corrupt_file a storage or extractor problem.",
+    "owner": "service owner",
+    "status": "evaluable",
+    "blocked_by": null
+  },
+  {
+    "rule_id": "A06",
+    "name": "ats_score_drift",
+    "severity": "ticket",
+    "kind": "psi",
+    "window_s": 21600,
+    "for_s": 0,
+    "interval_s": 1800,
+    "params": {
+      "psi_threshold": 0.25,
+      "min_events": 300
+    },
+    "description": "The distribution of ATS scores over 6 hours differs from the baseline (PSI above 0.25)",
+    "runbook": "Check for a new job-description template, a changed upload source, or a config change; compare with the evaluation set before trusting new scores.",
+    "owner": "model owner",
+    "status": "evaluable",
+    "blocked_by": null
+  },
+  {
+    "rule_id": "A07",
+    "name": "zone_mix_shift",
+    "severity": "ticket",
+    "kind": "zone_shift",
+    "window_s": 21600,
+    "for_s": 0,
+    "interval_s": 1800,
+    "params": {
+      "points": 0.15,
+      "min_events": 300
+    },
+    "description": "The share of ATS shortlist results moved by more than 15 points from the baseline",
+    "runbook": "Same as A06; a shift in who is shortlisted is the visible symptom of drift.",
+    "owner": "model owner",
+    "status": "evaluable",
+    "blocked_by": null
+  },
+  {
+    "rule_id": "A08",
+    "name": "automated_rejection_invariant",
+    "severity": "page",
+    "kind": "invariant",
+    "window_s": 300,
+    "for_s": 0,
+    "interval_s": 60,
+    "params": {
+      "min_events": 1
+    },
+    "description": "A rejection was recommended without human confirmation required, or with an automated action: a rule of the system was broken",
+    "runbook": "Stop the automated path for that tenant; this must never happen (Day 52, Day 55 R6); capture the request id and open an incident.",
+    "owner": "on-call engineer + compliance",
+    "status": "evaluable",
+    "blocked_by": null
+  },
+  {
+    "rule_id": "A09",
+    "name": "human_review_rate_band",
+    "severity": "ticket",
+    "kind": "band",
+    "window_s": 86400,
+    "for_s": 0,
+    "interval_s": 3600,
+    "params": {
+      "lo": 0.0,
+      "hi": 0.9,
+      "min_events": 100
+    },
+    "description": "The share of decisions asking for human review left its expected band",
+    "runbook": "Too many: a rule or an upstream score changed. Too few: a review rule may have stopped firing.",
+    "owner": "model owner",
+    "status": "evaluable",
+    "blocked_by": null
+  },
+  {
+    "rule_id": "A10",
+    "name": "screening_call_failure_surge",
+    "severity": "ticket",
+    "kind": "surge",
+    "window_s": 3600,
+    "for_s": 600,
+    "interval_s": 300,
+    "params": {
+      "statuses": [
+        "incomplete",
+        "ended_early"
+      ],
+      "threshold": 0.5,
+      "min_events": 30
+    },
+    "description": "More than half of screening conversations ended early or incomplete",
+    "runbook": "Check speech-to-text and telephony health first (silent calls); then the conversation flow.",
+    "owner": "service owner",
+    "status": "evaluable",
+    "blocked_by": null
+  },
+  {
+    "rule_id": "A11",
+    "name": "no_traffic",
+    "severity": "page",
+    "kind": "absence",
+    "window_s": 900,
+    "for_s": 0,
+    "interval_s": 60,
+    "params": {},
+    "description": "No API requests at all for 15 minutes on a tier that normally has traffic (a silent failure looks like a quiet system)",
+    "runbook": "Check the load balancer and gateway; a healthy-looking service with no requests is usually an upstream outage.",
+    "owner": "on-call engineer",
+    "status": "evaluable",
+    "blocked_by": null
+  },
+  {
+    "rule_id": "A12",
+    "name": "decision_audit_gap",
+    "severity": "page",
+    "kind": "extra",
+    "window_s": 900,
+    "for_s": 0,
+    "interval_s": 300,
+    "params": {
+      "extra": "decisions_without_audit"
+    },
+    "description": "A decision was produced and no audit entry exists for it",
+    "runbook": "Compliance issue: find the request id, write the missing entry from the log, and fix the recorder.",
+    "owner": "on-call engineer + compliance",
+    "status": "evaluable",
+    "blocked_by": null
+  },
+  {
+    "rule_id": "A13",
+    "name": "log_policy_violation",
+    "severity": "ticket",
+    "kind": "extra",
+    "window_s": 3600,
+    "for_s": 0,
+    "interval_s": 300,
+    "params": {
+      "extra": "log_policy_violations"
+    },
+    "description": "The logger refused an event because it contained a forbidden field or free text: code is trying to log personal content",
+    "runbook": "Find the call site from the request id; the event was NOT written, but the bug must be fixed.",
+    "owner": "service owner",
+    "status": "evaluable",
+    "blocked_by": null
+  },
+  {
+    "rule_id": "A14",
+    "name": "job_queue_oldest_age",
+    "severity": "ticket",
+    "kind": "extra",
+    "window_s": 300,
+    "for_s": 300,
+    "interval_s": 60,
+    "params": {
+      "threshold_s": 30
+    },
+    "description": "The oldest waiting job is older than 30 seconds at the busiest hour (the Day 60 autoscaling signal)",
+    "runbook": "Scale out the async tier; check for a stuck consumer.",
+    "owner": "service owner",
+    "status": "planned",
+    "blocked_by": "needs the job queue (Day 59 gateway and queue are not built)"
+  },
+  {
+    "rule_id": "A15",
+    "name": "human_override_rate",
+    "severity": "ticket",
+    "kind": "extra",
+    "window_s": 604800,
+    "for_s": 0,
+    "interval_s": 3600,
+    "params": {},
+    "description": "Recruiters change the AI recommendation much more often than before (the online accuracy proxy)",
+    "runbook": "Review a sample of the overridden cases with the model owner.",
+    "owner": "model owner",
+    "status": "planned",
+    "blocked_by": "needs recruiter review outcomes recorded (ai_human_override_total)"
+  },
+  {
+    "rule_id": "A16",
+    "name": "selection_rate_gap",
+    "severity": "ticket",
+    "kind": "extra",
+    "window_s": 2592000,
+    "for_s": 0,
+    "interval_s": 86400,
+    "params": {},
+    "description": "Selection rates differ between groups beyond an agreed limit (Day 58 F6)",
+    "runbook": "Fairness review; see the bias-monitoring plan.",
+    "owner": "model owner + compliance",
+    "status": "planned",
+    "blocked_by": "needs consented, separately stored demographic data; the platform deliberately does not collect it (Day 55); cannot be built from the logs"
+  }
+]

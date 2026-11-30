@@ -1,0 +1,240 @@
+{
+  "overall_communication_score": 77.8,
+  "category_scores": {
+    "self_introduction": 96.0,
+    "career_journey": 54.1,
+    "strengths_weaknesses": 76.5,
+    "teamwork_culture_fit": 84.8
+  },
+  "low_reliability_answer_count": 0,
+  "answer_evaluations": [
+    {
+      "question_id": "hr-q01",
+      "category": "self_introduction",
+      "word_count": 56,
+      "sample_size_reliability": "normal",
+      "communication_score": 96.0,
+      "component_breakdown": {
+        "fluency_score": 100.0,
+        "grammar_score": 100.0,
+        "vocabulary_score": 100.0,
+        "clarity_score": 80.0,
+        "structure_score": 100.0,
+        "base_average": 96.0,
+        "filler_penalty": -0.0
+      },
+      "fluency": {
+        "sentence_count": 4,
+        "avg_sentence_length": 14.0,
+        "run_on_count": 0,
+        "fragment_count": 0,
+        "continuity_connectors_found": [
+          "as a result"
+        ],
+        "sentence_boundary_confidence": "normal",
+        "fluency_score": 100.0
+      },
+      "grammar": {
+        "errors_found": [],
+        "repeated_word_pairs": [],
+        "grammar_score": 100.0
+      },
+      "vocabulary": {
+        "total_words": 58,
+        "unique_words": 47,
+        "root_ttr": 6.17,
+        "vocabulary_score": 100.0
+      },
+      "clarity": {
+        "has_concrete_grounding": true,
+        "clarity_connectors_found": [],
+        "is_vague": false,
+        "clarity_score": 80.0
+      },
+      "structure": {
+        "sentence_count": 4,
+        "structuring_connectors_found": [
+          "first",
+          "as a result",
+          "for example"
+        ],
+        "structure_score": 100.0
+      },
+      "filler": {
+        "filler_count": 0,
+        "filler_phrases_found": [],
+        "hesitation_rate_per_100_words": 0.0
+      }
+    },
+    {
+      "question_id": "hr-q02",
+      "category": "career_journey",
+      "word_count": 27,
+      "sample_size_reliability": "normal",
+      "communication_score": 54.1,
+      "component_breakdown": {
+        "fluency_score": 100.0,
+        "grammar_score": 80.0,
+        "vocabulary_score": 70.5,
+        "clarity_score": 60.0,
+        "structure_score": 60.0,
+        "base_average": 74.1,
+        "filler_penalty": -20.0
+      },
+      "fluency": {
+        "sentence_count": 2,
+        "avg_sentence_length": 13.5,
+        "run_on_count": 0,
+        "fragment_count": 0,
+        "continuity_connectors_found": [
+          "so"
+        ],
+        "sentence_boundary_confidence": "normal",
+        "fluency_score": 100.0
+      },
+      "grammar": {
+        "errors_found": [
+          "he don't"
+        ],
+        "repeated_word_pairs": [
+          "the"
+        ],
+        "grammar_score": 80.0
+      },
+      "vocabulary": {
+        "total_words": 27,
+        "unique_words": 22,
+        "root_ttr": 4.23,
+        "vocabulary_score": 70.5
+      },
+      "clarity": {
+        "has_concrete_grounding": false,
+        "clarity_connectors_found": [],
+        "is_vague": false,
+        "clarity_score": 60.0
+      },
+      "structure": {
+        "sentence_count": 2,
+        "structuring_connectors_found": [],
+        "structure_score": 60.0
+      },
+      "filler": {
+        "filler_count": 4,
+        "filler_phrases_found": [
+          "you know",
+          "kind of"
+        ],
+        "hesitation_rate_per_100_words": 14.8
+      }
+    },
+    {
+      "question_id": "hr-q03",
+      "category": "strengths_weaknesses",
+      "word_count": 23,
+      "sample_size_reliability": "normal",
+      "communication_score": 76.5,
+      "component_breakdown": {
+        "fluency_score": 100.0,
+        "grammar_score": 100.0,
+        "vocabulary_score": 62.5,
+        "clarity_score": 60.0,
+        "structure_score": 60.0,
+        "base_average": 76.5,
+        "filler_penalty": -0.0
+      },
+      "fluency": {
+        "sentence_count": 2,
+        "avg_sentence_length": 11.5,
+        "run_on_count": 0,
+        "fragment_count": 0,
+        "continuity_connectors_found": [],
+        "sentence_boundary_confidence": "normal",
+        "fluency_score": 100.0
+      },
+      "grammar": {
+        "errors_found": [],
+        "repeated_word_pairs": [],
+        "grammar_score": 100.0
+      },
+      "vocabulary": {
+        "total_words": 23,
+        "unique_words": 18,
+        "root_ttr": 3.75,
+        "vocabulary_score": 62.5
+      },
+      "clarity": {
+        "has_concrete_grounding": false,
+        "clarity_connectors_found": [],
+        "is_vague": false,
+        "clarity_score": 60.0
+      },
+      "structure": {
+        "sentence_count": 2,
+        "structuring_connectors_found": [],
+        "structure_score": 60.0
+      },
+      "filler": {
+        "filler_count": 0,
+        "filler_phrases_found": [],
+        "hesitation_rate_per_100_words": 0.0
+      }
+    },
+    {
+      "question_id": "hr-q04",
+      "category": "teamwork_culture_fit",
+      "word_count": 27,
+      "sample_size_reliability": "normal",
+      "communication_score": 84.8,
+      "component_breakdown": {
+        "fluency_score": 100.0,
+        "grammar_score": 100.0,
+        "vocabulary_score": 73.8,
+        "clarity_score": 60.0,
+        "structure_score": 90.0,
+        "base_average": 84.8,
+        "filler_penalty": -0.0
+      },
+      "fluency": {
+        "sentence_count": 3,
+        "avg_sentence_length": 9.0,
+        "run_on_count": 0,
+        "fragment_count": 0,
+        "continuity_connectors_found": [
+          "then"
+        ],
+        "sentence_boundary_confidence": "normal",
+        "fluency_score": 100.0
+      },
+      "grammar": {
+        "errors_found": [],
+        "repeated_word_pairs": [],
+        "grammar_score": 100.0
+      },
+      "vocabulary": {
+        "total_words": 27,
+        "unique_words": 23,
+        "root_ttr": 4.43,
+        "vocabulary_score": 73.8
+      },
+      "clarity": {
+        "has_concrete_grounding": false,
+        "clarity_connectors_found": [],
+        "is_vague": false,
+        "clarity_score": 60.0
+      },
+      "structure": {
+        "sentence_count": 3,
+        "structuring_connectors_found": [
+          "first",
+          "then"
+        ],
+        "structure_score": 90.0
+      },
+      "filler": {
+        "filler_count": 0,
+        "filler_phrases_found": [],
+        "hesitation_rate_per_100_words": 0.0
+      }
+    }
+  ]
+}

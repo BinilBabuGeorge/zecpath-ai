@@ -1,0 +1,213 @@
+{
+ "engine": "answer_intent_engine as of Day 53 (unmodified)",
+ "predictions": [
+  {
+   "id": "e01",
+   "predicted": "vague"
+  },
+  {
+   "id": "e02",
+   "predicted": "vague"
+  },
+  {
+   "id": "e03",
+   "predicted": "vague"
+  },
+  {
+   "id": "e04",
+   "predicted": "vague"
+  },
+  {
+   "id": "e05",
+   "predicted": "vague"
+  },
+  {
+   "id": "e06",
+   "predicted": "vague"
+  },
+  {
+   "id": "e07",
+   "predicted": "vague"
+  },
+  {
+   "id": "e08",
+   "predicted": "vague"
+  },
+  {
+   "id": "e09",
+   "predicted": "vague"
+  },
+  {
+   "id": "e10",
+   "predicted": "vague"
+  },
+  {
+   "id": "e11",
+   "predicted": "vague"
+  },
+  {
+   "id": "e12",
+   "predicted": "vague"
+  },
+  {
+   "id": "e13",
+   "predicted": "vague"
+  },
+  {
+   "id": "e14",
+   "predicted": "vague"
+  },
+  {
+   "id": "e15",
+   "predicted": "vague"
+  },
+  {
+   "id": "e16",
+   "predicted": "vague"
+  },
+  {
+   "id": "e17",
+   "predicted": "ok"
+  },
+  {
+   "id": "e18",
+   "predicted": "ok"
+  },
+  {
+   "id": "e19",
+   "predicted": "ok"
+  },
+  {
+   "id": "e20",
+   "predicted": "ok"
+  },
+  {
+   "id": "e21",
+   "predicted": "vague"
+  },
+  {
+   "id": "e22",
+   "predicted": "vague"
+  },
+  {
+   "id": "e23",
+   "predicted": "vague"
+  },
+  {
+   "id": "e24",
+   "predicted": "vague"
+  },
+  {
+   "id": "e25",
+   "predicted": "off_topic"
+  },
+  {
+   "id": "l01",
+   "predicted": "vague"
+  },
+  {
+   "id": "l02",
+   "predicted": "vague"
+  },
+  {
+   "id": "l03",
+   "predicted": "vague"
+  },
+  {
+   "id": "l04",
+   "predicted": "vague"
+  },
+  {
+   "id": "l05",
+   "predicted": "vague"
+  },
+  {
+   "id": "l06",
+   "predicted": "vague"
+  },
+  {
+   "id": "l07",
+   "predicted": "vague"
+  },
+  {
+   "id": "l08",
+   "predicted": "vague"
+  },
+  {
+   "id": "l09",
+   "predicted": "vague"
+  },
+  {
+   "id": "l10",
+   "predicted": "vague"
+  },
+  {
+   "id": "l11",
+   "predicted": "vague"
+  },
+  {
+   "id": "l12",
+   "predicted": "vague"
+  },
+  {
+   "id": "l13",
+   "predicted": "ok"
+  },
+  {
+   "id": "l14",
+   "predicted": "ok"
+  },
+  {
+   "id": "l15",
+   "predicted": "vague"
+  },
+  {
+   "id": "l16",
+   "predicted": "vague"
+  },
+  {
+   "id": "l17",
+   "predicted": "vague"
+  },
+  {
+   "id": "l18",
+   "predicted": "vague"
+  },
+  {
+   "id": "l19",
+   "predicted": "vague"
+  },
+  {
+   "id": "l20",
+   "predicted": "vague"
+  },
+  {
+   "id": "l21",
+   "predicted": "vague"
+  },
+  {
+   "id": "l22",
+   "predicted": "vague"
+  },
+  {
+   "id": "l23",
+   "predicted": "vague"
+  },
+  {
+   "id": "l24",
+   "predicted": "vague"
+  },
+  {
+   "id": "l25",
+   "predicted": "vague"
+  },
+  {
+   "id": "l26",
+   "predicted": "off_topic"
+  },
+  {
+   "id": "l27",
+   "predicted": "missing"
+  }
+ ]
+}

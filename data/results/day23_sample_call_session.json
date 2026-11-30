@@ -1,0 +1,243 @@
+{
+  "call_id": "call_3f389a3fef89",
+  "candidate_id": "resume_01_mern_developer",
+  "job_id": "jd_01_mern_developer",
+  "started_at": "2026-08-30T05:38:47.150564+00:00",
+  "ended_at": "2026-08-30T05:38:47.317318+00:00",
+  "status": "completed",
+  "language": "en",
+  "turns": [
+    {
+      "turn_id": "call_3f389a3fef89-t000",
+      "call_id": "call_3f389a3fef89",
+      "candidate_id": "resume_01_mern_developer",
+      "job_id": "jd_01_mern_developer",
+      "question_id": "jd_01_mern_developer-q01",
+      "turn_index": 0,
+      "question_text": "Could you briefly introduce yourself and walk me through your professional background?",
+      "raw_transcript": "Hi, I'm a full stack developer with about three years of experience, mostly working on React and Node.js projects.",
+      "asr_confidence": 0.93,
+      "timestamp": "2026-08-30T05:38:47.150564+00:00",
+      "expected_answer_type": "free_text",
+      "normalized": {
+        "value": "Hi, I'm a full stack developer with about three years of experience, mostly working on React and Node.js projects.",
+        "status": "not_applicable",
+        "raw_text": "Hi, I'm a full stack developer with about three years of experience, mostly working on React and Node.js projects.",
+        "note": null
+      }
+    },
+    {
+      "turn_id": "call_3f389a3fef89-t001",
+      "call_id": "call_3f389a3fef89",
+      "candidate_id": "resume_01_mern_developer",
+      "job_id": "jd_01_mern_developer",
+      "question_id": "jd_01_mern_developer-q02",
+      "turn_index": 1,
+      "question_text": "This role prefers candidates with B.Tech/B.E. in Computer Science or related field. Could you tell me about your educational background in that context?",
+      "raw_transcript": "I did my B.Tech in Computer Science from a college in Bengaluru.",
+      "asr_confidence": 0.88,
+      "timestamp": "2026-08-30T05:38:47.163758+00:00",
+      "expected_answer_type": "free_text",
+      "normalized": {
+        "value": "I did my B.Tech in Computer Science from a college in Bengaluru.",
+        "status": "not_applicable",
+        "raw_text": "I did my B.Tech in Computer Science from a college in Bengaluru.",
+        "note": null
+      }
+    },
+    {
+      "turn_id": "call_3f389a3fef89-t002",
+      "call_id": "call_3f389a3fef89",
+      "candidate_id": "resume_01_mern_developer",
+      "job_id": "jd_01_mern_developer",
+      "question_id": "jd_01_mern_developer-q03",
+      "turn_index": 2,
+      "question_text": "This role is looking for 2.0-4.0 years of experience. You have approximately 5.2 years -- could you walk me through how your background lines up with this role?",
+      "raw_transcript": "Sure -- I've been working professionally for around three years now, starting as a junior developer and now as a software engineer.",
+      "asr_confidence": 0.91,
+      "timestamp": "2026-08-30T05:38:47.170430+00:00",
+      "expected_answer_type": "free_text",
+      "normalized": {
+        "value": "Sure -- I've been working professionally for around three years now, starting as a junior developer and now as a software engineer.",
+        "status": "not_applicable",
+        "raw_text": "Sure -- I've been working professionally for around three years now, starting as a junior developer and now as a software engineer.",
+        "note": null
+      }
+    },
+    {
+      "turn_id": "call_3f389a3fef89-t003",
+      "call_id": "call_3f389a3fef89",
+      "candidate_id": "resume_01_mern_developer",
+      "job_id": "jd_01_mern_developer",
+      "question_id": "jd_01_mern_developer-q04",
+      "turn_index": 3,
+      "question_text": "Could you describe your experience with CI/CD?",
+      "raw_transcript": "Yeah, I've used Docker quite a bit for containerizing our services.",
+      "asr_confidence": 0.85,
+      "timestamp": "2026-08-30T05:38:47.176455+00:00",
+      "expected_answer_type": "free_text",
+      "normalized": {
+        "value": "Yeah, I've used Docker quite a bit for containerizing our services.",
+        "status": "not_applicable",
+        "raw_text": "Yeah, I've used Docker quite a bit for containerizing our services.",
+        "note": null
+      }
+    },
+    {
+      "turn_id": "call_3f389a3fef89-t004",
+      "call_id": "call_3f389a3fef89",
+      "candidate_id": "resume_01_mern_developer",
+      "job_id": "jd_01_mern_developer",
+      "question_id": "jd_01_mern_developer-q05",
+      "turn_index": 4,
+      "question_text": "Could you describe your experience with Docker?",
+      "raw_transcript": "Yeah, I've used Docker quite a bit for containerizing our services.",
+      "asr_confidence": 0.85,
+      "timestamp": "2026-08-30T05:38:47.190908+00:00",
+      "expected_answer_type": "free_text",
+      "normalized": {
+        "value": "Yeah, I've used Docker quite a bit for containerizing our services.",
+        "status": "not_applicable",
+        "raw_text": "Yeah, I've used Docker quite a bit for containerizing our services.",
+        "note": null
+      }
+    },
+    {
+      "turn_id": "call_3f389a3fef89-t005",
+      "call_id": "call_3f389a3fef89",
+      "candidate_id": "resume_01_mern_developer",
+      "job_id": "jd_01_mern_developer",
+      "question_id": "jd_01_mern_developer-q06",
+      "turn_index": 5,
+      "question_text": "Could you describe your experience with Express.js?",
+      "raw_transcript": "Yeah, I've used Docker quite a bit for containerizing our services.",
+      "asr_confidence": 0.85,
+      "timestamp": "2026-08-30T05:38:47.240440+00:00",
+      "expected_answer_type": "free_text",
+      "normalized": {
+        "value": "Yeah, I've used Docker quite a bit for containerizing our services.",
+        "status": "not_applicable",
+        "raw_text": "Yeah, I've used Docker quite a bit for containerizing our services.",
+        "note": null
+      }
+    },
+    {
+      "turn_id": "call_3f389a3fef89-t006",
+      "call_id": "call_3f389a3fef89",
+      "candidate_id": "resume_01_mern_developer",
+      "job_id": "jd_01_mern_developer",
+      "question_id": "jd_01_mern_developer-q07",
+      "turn_index": 6,
+      "question_text": "What is your current location, and are you open to relocating or working on-site/hybrid for this role?",
+      "raw_transcript": "I'm currently based in Bengaluru and I'm fine with hybrid work.",
+      "asr_confidence": 0.95,
+      "timestamp": "2026-08-30T05:38:47.248487+00:00",
+      "expected_answer_type": "free_text",
+      "normalized": {
+        "value": "I'm currently based in Bengaluru and I'm fine with hybrid work.",
+        "status": "not_applicable",
+        "raw_text": "I'm currently based in Bengaluru and I'm fine with hybrid work.",
+        "note": null
+      }
+    },
+    {
+      "turn_id": "call_3f389a3fef89-t007",
+      "call_id": "call_3f389a3fef89",
+      "candidate_id": "resume_01_mern_developer",
+      "job_id": "jd_01_mern_developer",
+      "question_id": "jd_01_mern_developer-q08",
+      "turn_index": 7,
+      "question_text": "This role's budgeted range is 800000-1400000 INR. Could you share your current compensation and expectations?",
+      "raw_transcript": "My current CTC is about eleven lakhs and I'm expecting somewhere in the twelve to fourteen range.",
+      "asr_confidence": 0.4,
+      "timestamp": "2026-08-30T05:38:47.264553+00:00",
+      "expected_answer_type": "number",
+      "normalized": {
+        "value": null,
+        "status": "needs_review",
+        "raw_text": "My current CTC is about eleven lakhs and I'm expecting somewhere in the twelve to fourteen range.",
+        "note": "ASR confidence 0.40 below threshold 0.55 -- not auto-normalized"
+      }
+    },
+    {
+      "turn_id": "call_3f389a3fef89-t008",
+      "call_id": "call_3f389a3fef89",
+      "candidate_id": "resume_01_mern_developer",
+      "job_id": "jd_01_mern_developer",
+      "question_id": "jd_01_mern_developer-q09",
+      "turn_index": 8,
+      "question_text": "What is your current notice period, or how soon would you be able to join if selected?",
+      "raw_transcript": "I can join immediately, I'm not serving notice right now.",
+      "asr_confidence": 0.97,
+      "timestamp": "2026-08-30T05:38:47.279995+00:00",
+      "expected_answer_type": "duration",
+      "normalized": {
+        "value": {
+          "amount": 0,
+          "unit": "days",
+          "immediate": true
+        },
+        "status": "ok",
+        "raw_text": "I can join immediately, I'm not serving notice right now.",
+        "note": null
+      }
+    },
+    {
+      "turn_id": "call_3f389a3fef89-t009",
+      "call_id": "call_3f389a3fef89",
+      "candidate_id": "resume_01_mern_developer",
+      "job_id": "jd_01_mern_developer",
+      "question_id": "jd_01_mern_developer-q10",
+      "turn_index": 9,
+      "question_text": "This role requires CI/CD, which we didn't find highlighted on your resume -- do you have hands-on experience with it?",
+      "raw_transcript": "Um, not really, I haven't worked with that one.",
+      "asr_confidence": 0.62,
+      "timestamp": "2026-08-30T05:38:47.282003+00:00",
+      "expected_answer_type": "free_text",
+      "normalized": {
+        "value": "Um, not really, I haven't worked with that one.",
+        "status": "not_applicable",
+        "raw_text": "Um, not really, I haven't worked with that one.",
+        "note": null
+      }
+    },
+    {
+      "turn_id": "call_3f389a3fef89-t010",
+      "call_id": "call_3f389a3fef89",
+      "candidate_id": "resume_01_mern_developer",
+      "job_id": "jd_01_mern_developer",
+      "question_id": "jd_01_mern_developer-q11",
+      "turn_index": 10,
+      "question_text": "This role requires Kubernetes, which we didn't find highlighted on your resume -- do you have hands-on experience with it?",
+      "raw_transcript": "Um, not really, I haven't worked with that one.",
+      "asr_confidence": 0.62,
+      "timestamp": "2026-08-30T05:38:47.292073+00:00",
+      "expected_answer_type": "free_text",
+      "normalized": {
+        "value": "Um, not really, I haven't worked with that one.",
+        "status": "not_applicable",
+        "raw_text": "Um, not really, I haven't worked with that one.",
+        "note": null
+      }
+    },
+    {
+      "turn_id": "call_3f389a3fef89-t011",
+      "call_id": "call_3f389a3fef89",
+      "candidate_id": "resume_01_mern_developer",
+      "job_id": "jd_01_mern_developer",
+      "question_id": "jd_01_mern_developer-q12",
+      "turn_index": 11,
+      "question_text": "You've listed Docker on your resume -- could you walk me through a specific project where you used it?",
+      "raw_transcript": "Um, not really, I haven't worked with that one.",
+      "asr_confidence": 0.62,
+      "timestamp": "2026-08-30T05:38:47.300655+00:00",
+      "expected_answer_type": "free_text",
+      "normalized": {
+        "value": "Um, not really, I haven't worked with that one.",
+        "status": "not_applicable",
+        "raw_text": "Um, not really, I haven't worked with that one.",
+        "note": null
+      }
+    }
+  ]
+}

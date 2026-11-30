@@ -1,0 +1,11 @@
+Name: Rohan Kapoor
+Designation: Backend Developer
+
+Python, Django, PostgreSQL, Redis
+
+Backend Developer, Streamline Systems (Aug 2023 - Present)
+Built async task processing pipeline.
+
+B.Tech in Information Technology, Manipal Institute, 2022
+
+AWS Certified Developer Associate (2024)

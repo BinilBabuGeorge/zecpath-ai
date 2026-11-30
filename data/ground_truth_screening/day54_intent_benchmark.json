@@ -1,0 +1,430 @@
+{
+ "description": "Day 54 intent-detection benchmark. Each case is (category, text, human_expected_quality), labelled by reading the answer as a recruiter would, and FROZEN BEFORE any Day 54 change to the engine so it measures the fix rather than being shaped by it. Groups separate the documented gaps from the negatives a fix must not break. HONESTY: small (n=52), written by the same author as the fix (so not independent), and a regression + gap benchmark, not an estimate of production accuracy. Add cases labelled by a second person before trusting any number from it.",
+ "labelled_by": "Day 54 author, as a recruiter-reader, before the engine change",
+ "cases": [
+  {
+   "id": "e01",
+   "category": "education",
+   "text": "B.Sc IT",
+   "human_expected_quality": "ok",
+   "group": "gap_education_abbreviation",
+   "note": "Day 32's documented example"
+  },
+  {
+   "id": "e02",
+   "category": "education",
+   "text": "M.Sc Physics",
+   "human_expected_quality": "ok",
+   "group": "gap_education_abbreviation",
+   "note": ""
+  },
+  {
+   "id": "e03",
+   "category": "education",
+   "text": "B.Com",
+   "human_expected_quality": "ok",
+   "group": "gap_education_abbreviation",
+   "note": ""
+  },
+  {
+   "id": "e04",
+   "category": "education",
+   "text": "M.Com Finance",
+   "human_expected_quality": "ok",
+   "group": "gap_education_abbreviation",
+   "note": ""
+  },
+  {
+   "id": "e05",
+   "category": "education",
+   "text": "MBA",
+   "human_expected_quality": "ok",
+   "group": "gap_education_abbreviation",
+   "note": ""
+  },
+  {
+   "id": "e06",
+   "category": "education",
+   "text": "BCA",
+   "human_expected_quality": "ok",
+   "group": "gap_education_abbreviation",
+   "note": ""
+  },
+  {
+   "id": "e07",
+   "category": "education",
+   "text": "MCA",
+   "human_expected_quality": "ok",
+   "group": "gap_education_abbreviation",
+   "note": ""
+  },
+  {
+   "id": "e08",
+   "category": "education",
+   "text": "BBA",
+   "human_expected_quality": "ok",
+   "group": "gap_education_abbreviation",
+   "note": ""
+  },
+  {
+   "id": "e09",
+   "category": "education",
+   "text": "PhD",
+   "human_expected_quality": "ok",
+   "group": "gap_education_abbreviation",
+   "note": ""
+  },
+  {
+   "id": "e10",
+   "category": "education",
+   "text": "B.E. ECE",
+   "human_expected_quality": "ok",
+   "group": "gap_education_abbreviation",
+   "note": "dotted B.E"
+  },
+  {
+   "id": "e11",
+   "category": "education",
+   "text": "M.Tech CSE",
+   "human_expected_quality": "ok",
+   "group": "gap_education_abbreviation",
+   "note": "only B.Tech is in the lexicon"
+  },
+  {
+   "id": "e12",
+   "category": "education",
+   "text": "MBBS",
+   "human_expected_quality": "ok",
+   "group": "gap_education_abbreviation",
+   "note": ""
+  },
+  {
+   "id": "e13",
+   "category": "education",
+   "text": "LLB",
+   "human_expected_quality": "ok",
+   "group": "gap_education_abbreviation",
+   "note": ""
+  },
+  {
+   "id": "e14",
+   "category": "education",
+   "text": "B.Pharm",
+   "human_expected_quality": "ok",
+   "group": "gap_education_abbreviation",
+   "note": ""
+  },
+  {
+   "id": "e15",
+   "category": "education",
+   "text": "BE Mechanical",
+   "human_expected_quality": "ok",
+   "group": "hard_known_remaining",
+   "note": "undotted 'BE' is the English word 'be'; deliberately not matched"
+  },
+  {
+   "id": "e16",
+   "category": "education",
+   "text": "B.A English",
+   "human_expected_quality": "ok",
+   "group": "hard_known_remaining",
+   "note": "'ba' is too ambiguous to add safely"
+  },
+  {
+   "id": "e17",
+   "category": "education",
+   "text": "Diploma in Mechanical",
+   "human_expected_quality": "ok",
+   "group": "control_already_ok",
+   "note": ""
+  },
+  {
+   "id": "e18",
+   "category": "education",
+   "text": "B.Tech CSE",
+   "human_expected_quality": "ok",
+   "group": "control_already_ok",
+   "note": ""
+  },
+  {
+   "id": "e19",
+   "category": "education",
+   "text": "12th standard",
+   "human_expected_quality": "ok",
+   "group": "control_already_ok",
+   "note": "contains a digit"
+  },
+  {
+   "id": "e20",
+   "category": "education",
+   "text": "I completed my B.Sc in Computer Science from Calicut University",
+   "human_expected_quality": "ok",
+   "group": "control_already_ok",
+   "note": ""
+  },
+  {
+   "id": "e21",
+   "category": "education",
+   "text": "Not sure",
+   "human_expected_quality": "vague",
+   "group": "negative_hedge",
+   "note": ""
+  },
+  {
+   "id": "e22",
+   "category": "education",
+   "text": "Whatever",
+   "human_expected_quality": "vague",
+   "group": "negative_non_answer",
+   "note": ""
+  },
+  {
+   "id": "e23",
+   "category": "education",
+   "text": "Hmm",
+   "human_expected_quality": "vague",
+   "group": "negative_non_answer",
+   "note": ""
+  },
+  {
+   "id": "e24",
+   "category": "education",
+   "text": "maybe a degree",
+   "human_expected_quality": "vague",
+   "group": "negative_hedge",
+   "note": ""
+  },
+  {
+   "id": "e25",
+   "category": "education",
+   "text": "Ten lakhs",
+   "human_expected_quality": "off_topic",
+   "group": "negative_wrong_category",
+   "note": "a salary answer to an education question"
+  },
+  {
+   "id": "l01",
+   "category": "location",
+   "text": "Chennai",
+   "human_expected_quality": "ok",
+   "group": "gap_location_bare_place",
+   "note": ""
+  },
+  {
+   "id": "l02",
+   "category": "location",
+   "text": "Kochi",
+   "human_expected_quality": "ok",
+   "group": "gap_location_bare_place",
+   "note": ""
+  },
+  {
+   "id": "l03",
+   "category": "location",
+   "text": "Bangalore",
+   "human_expected_quality": "ok",
+   "group": "gap_location_bare_place",
+   "note": ""
+  },
+  {
+   "id": "l04",
+   "category": "location",
+   "text": "Thiruvananthapuram",
+   "human_expected_quality": "ok",
+   "group": "gap_location_bare_place",
+   "note": ""
+  },
+  {
+   "id": "l05",
+   "category": "location",
+   "text": "Pune",
+   "human_expected_quality": "ok",
+   "group": "gap_location_bare_place",
+   "note": ""
+  },
+  {
+   "id": "l06",
+   "category": "location",
+   "text": "Pune, Maharashtra",
+   "human_expected_quality": "ok",
+   "group": "gap_location_bare_place",
+   "note": ""
+  },
+  {
+   "id": "l07",
+   "category": "location",
+   "text": "Hyderabad",
+   "human_expected_quality": "ok",
+   "group": "gap_location_bare_place",
+   "note": ""
+  },
+  {
+   "id": "l08",
+   "category": "location",
+   "text": "Remote",
+   "human_expected_quality": "vague",
+   "group": "negative_non_answer",
+   "note": "'Remote' is a work mode, not a location (Day 30 decided this deliberately and tests it). Originally mislabelled ok; corrected after the Day 30 tests exposed the inconsistency."
+  },
+  {
+   "id": "l09",
+   "category": "location",
+   "text": "Navi Mumbai",
+   "human_expected_quality": "ok",
+   "group": "gap_location_bare_place",
+   "note": ""
+  },
+  {
+   "id": "l10",
+   "category": "location",
+   "text": "Delhi NCR",
+   "human_expected_quality": "ok",
+   "group": "gap_location_bare_place",
+   "note": ""
+  },
+  {
+   "id": "l11",
+   "category": "location",
+   "text": "Thrissur Kerala",
+   "human_expected_quality": "ok",
+   "group": "gap_location_bare_place",
+   "note": ""
+  },
+  {
+   "id": "l12",
+   "category": "location",
+   "text": "kochi",
+   "human_expected_quality": "ok",
+   "group": "gap_location_bare_place",
+   "note": "lowercase form mimics speech-to-text output"
+  },
+  {
+   "id": "l13",
+   "category": "location",
+   "text": "I live in Chennai",
+   "human_expected_quality": "ok",
+   "group": "control_already_ok",
+   "note": ""
+  },
+  {
+   "id": "l14",
+   "category": "location",
+   "text": "Currently based in Kochi",
+   "human_expected_quality": "ok",
+   "group": "control_already_ok",
+   "note": ""
+  },
+  {
+   "id": "l15",
+   "category": "location",
+   "text": "Maybe",
+   "human_expected_quality": "vague",
+   "group": "negative_hedge",
+   "note": ""
+  },
+  {
+   "id": "l16",
+   "category": "location",
+   "text": "Not sure",
+   "human_expected_quality": "vague",
+   "group": "negative_hedge",
+   "note": ""
+  },
+  {
+   "id": "l17",
+   "category": "location",
+   "text": "I don't know",
+   "human_expected_quality": "vague",
+   "group": "negative_hedge",
+   "note": ""
+  },
+  {
+   "id": "l18",
+   "category": "location",
+   "text": "Depends",
+   "human_expected_quality": "vague",
+   "group": "negative_hedge",
+   "note": ""
+  },
+  {
+   "id": "l19",
+   "category": "location",
+   "text": "Hmm",
+   "human_expected_quality": "vague",
+   "group": "negative_non_answer",
+   "note": ""
+  },
+  {
+   "id": "l20",
+   "category": "location",
+   "text": "No idea",
+   "human_expected_quality": "vague",
+   "group": "negative_non_answer",
+   "note": ""
+  },
+  {
+   "id": "l21",
+   "category": "location",
+   "text": "Whatever",
+   "human_expected_quality": "vague",
+   "group": "negative_non_answer",
+   "note": ""
+  },
+  {
+   "id": "l22",
+   "category": "location",
+   "text": "Skip",
+   "human_expected_quality": "vague",
+   "group": "negative_non_answer",
+   "note": ""
+  },
+  {
+   "id": "l23",
+   "category": "location",
+   "text": "Pass",
+   "human_expected_quality": "vague",
+   "group": "negative_non_answer",
+   "note": ""
+  },
+  {
+   "id": "l24",
+   "category": "location",
+   "text": "Later",
+   "human_expected_quality": "vague",
+   "group": "negative_non_answer",
+   "note": ""
+  },
+  {
+   "id": "l25",
+   "category": "location",
+   "text": "Banana",
+   "human_expected_quality": "vague",
+   "group": "known_tradeoff",
+   "note": "a nonsense word is indistinguishable from an unfamiliar place name without a gazetteer; accepted trade-off, caught downstream by completeness scoring"
+  },
+  {
+   "id": "l26",
+   "category": "location",
+   "text": "Ten lakhs",
+   "human_expected_quality": "off_topic",
+   "group": "negative_wrong_category",
+   "note": ""
+  },
+  {
+   "id": "l27",
+   "category": "location",
+   "text": "",
+   "human_expected_quality": "missing",
+   "group": "control_already_ok",
+   "note": ""
+  }
+ ],
+ "revisions": [
+  {
+   "case": "l08",
+   "from": "ok",
+   "to": "vague",
+   "reason": "Author's labelling error, found when the existing Day 30 tests ('Hybrid'/'Onsite' alone stay vague) contradicted it. Recorded rather than silently edited; the before-predictions snapshot was taken from the unmodified engine and is unaffected."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+Priya Sharma
+Designation: Sales Executive
+Location: Delhi, India
+Email: priya.sharma@example.com
+Phone: +91-90000-00003
+Summary:
+2 years in B2B sales, consistently exceeding quarterly targets.
+Skills: Cold Calling, CRM (Salesforce), Negotiation, Lead Generation, Client Relationship Management
+Experience:
+Sales Executive, Nova Retail Solutions (Mar 2023 - Present)
+Closed deals worth ₹40L in FY24; maintained 92% client retention.
+Sales Associate, Trident Distributors (Jun 2022 - Feb 2023)
+Generated 150+ qualified leads per quarter.
+Education:
+BBA, Delhi University, 2022
+Certifications:
+Salesforce Certified Associate (2023)

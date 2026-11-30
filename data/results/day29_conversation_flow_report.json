@@ -1,0 +1,136 @@
+{
+  "call_complete": true,
+  "action_type_distribution": {
+    "retry_silence": 2,
+    "advance": 5,
+    "ask_fallback": 2,
+    "clarify_confusion": 1,
+    "ask_follow_up": 1,
+    "redirect_off_topic": 1,
+    "polite_skip": 1,
+    "acknowledge_repeated": 1,
+    "end_call": 1
+  },
+  "action_log": [
+    {
+      "action_type": "retry_silence",
+      "message": "Are you still there? No problem -- in short, what's your name and current role?",
+      "category": "introduction",
+      "attempt_number": 1,
+      "reason": "No speech detected -- re-prompting.",
+      "quality": "missing"
+    },
+    {
+      "action_type": "advance",
+      "message": "Thanks, that's helpful.",
+      "category": "introduction",
+      "attempt_number": 2,
+      "reason": "Answer was complete and on-topic.",
+      "quality": "ok"
+    },
+    {
+      "action_type": "retry_silence",
+      "message": "Are you still there? Just to simplify -- what degree did you complete, and from where?",
+      "category": "education",
+      "attempt_number": 1,
+      "reason": "No speech detected -- re-prompting.",
+      "quality": "missing"
+    },
+    {
+      "action_type": "ask_fallback",
+      "message": "Just to simplify -- what degree did you complete, and from where?",
+      "category": "education",
+      "attempt_number": 2,
+      "reason": "Still silent after max retries -- one simplified fallback attempt.",
+      "quality": "missing"
+    },
+    {
+      "action_type": "advance",
+      "message": "Thanks, that's helpful.",
+      "category": "education",
+      "attempt_number": 3,
+      "reason": "Answer was complete and on-topic.",
+      "quality": "ok"
+    },
+    {
+      "action_type": "clarify_confusion",
+      "message": "In short -- how many years of relevant experience do you have?",
+      "category": "experience",
+      "attempt_number": 1,
+      "reason": "Candidate signaled confusion about the question.",
+      "quality": "off_topic"
+    },
+    {
+      "action_type": "ask_follow_up",
+      "message": "Understood -- what did that experience mainly involve?",
+      "category": "experience",
+      "attempt_number": 2,
+      "reason": "Answer was on-topic but thin (5 words) -- probing once for more detail.",
+      "quality": "ok"
+    },
+    {
+      "action_type": "advance",
+      "message": "Thanks, that's helpful.",
+      "category": "experience",
+      "attempt_number": 3,
+      "reason": "Answer was complete and on-topic.",
+      "quality": "ok"
+    },
+    {
+      "action_type": "redirect_off_topic",
+      "message": "That's helpful, but I actually wanted to ask about your skills. Simply put -- what are the main technical skills you'd like to highlight?",
+      "category": "skills",
+      "attempt_number": 1,
+      "reason": "Answer matched a different category's content.",
+      "quality": "off_topic"
+    },
+    {
+      "action_type": "polite_skip",
+      "message": "That's alright, let's move on to the next question.",
+      "category": "skills",
+      "attempt_number": 2,
+      "reason": "Still off-topic after max attempts.",
+      "quality": "off_topic"
+    },
+    {
+      "action_type": "ask_fallback",
+      "message": "Just to confirm -- which city are you currently based in?",
+      "category": "location",
+      "attempt_number": 1,
+      "reason": "Answer was too vague/hedged to score -- one simplified fallback attempt.",
+      "quality": "vague"
+    },
+    {
+      "action_type": "advance",
+      "message": "Thanks, that's helpful.",
+      "category": "location",
+      "attempt_number": 2,
+      "reason": "Answer was complete and on-topic.",
+      "quality": "ok"
+    },
+    {
+      "action_type": "acknowledge_repeated",
+      "message": "I think you've mentioned that already -- let's continue.",
+      "category": "salary",
+      "attempt_number": 1,
+      "reason": "Answer's wording closely matches something said earlier in the call.",
+      "quality": "ok"
+    },
+    {
+      "action_type": "advance",
+      "message": "Thanks, that's helpful.",
+      "category": "notice_period",
+      "attempt_number": 1,
+      "reason": "Answer was complete and on-topic.",
+      "quality": "ok"
+    },
+    {
+      "action_type": "end_call",
+      "message": "Thank you, that's everything I needed. We'll be in touch with next steps.",
+      "category": "",
+      "attempt_number": 0,
+      "reason": "Call already complete -- no more categories to ask.",
+      "quality": null
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "cand-A": {
+    "title": "Strong everywhere, clean session",
+    "report_id": "HIR-f2265c8525ed",
+    "outcome": "selected",
+    "hiring_fit_percentage": 88.7,
+    "files": [
+      "HIR-f2265c8525ed.json",
+      "HIR-f2265c8525ed.md",
+      "HIR-f2265c8525ed.html"
+    ],
+    "preview": {
+      "schema_version": "1.0",
+      "report_id": "HIR-f2265c8525ed",
+      "candidate_id": "cand-A",
+      "outcome": "selected",
+      "hiring_fit_percentage": 88.7,
+      "access_level": "preview",
+      "note": "Full report (strengths, weaknesses, risks, round detail) requires unlocking."
+    }
+  },
+  "cand-B": {
+    "title": "Strong scores but integrity MEDIUM and timing spikes",
+    "report_id": "HIR-c93d7c9b34dc",
+    "outcome": "hold_review",
+    "hiring_fit_percentage": 85.9,
+    "files": [
+      "HIR-c93d7c9b34dc.json",
+      "HIR-c93d7c9b34dc.md",
+      "HIR-c93d7c9b34dc.html"
+    ],
+    "preview": {
+      "schema_version": "1.0",
+      "report_id": "HIR-c93d7c9b34dc",
+      "candidate_id": "cand-B",
+      "outcome": "hold_review",
+      "hiring_fit_percentage": 85.9,
+      "access_level": "preview",
+      "note": "Full report (strengths, weaknesses, risks, round detail) requires unlocking."
+    }
+  },
+  "cand-C": {
+    "title": "Weak across the board",
+    "report_id": "HIR-2a8a21c9dd45",
+    "outcome": "rejected",
+    "hiring_fit_percentage": 34.15,
+    "files": [
+      "HIR-2a8a21c9dd45.json",
+      "HIR-2a8a21c9dd45.md",
+      "HIR-2a8a21c9dd45.html"
+    ],
+    "preview": {
+      "schema_version": "1.0",
+      "report_id": "HIR-2a8a21c9dd45",
+      "candidate_id": "cand-C",
+      "outcome": "rejected",
+      "hiring_fit_percentage": 34.15,
+      "access_level": "preview",
+      "note": "Full report (strengths, weaknesses, risks, round detail) requires unlocking."
+    }
+  },
+  "cand-D": {
+    "title": "Machine test not taken yet",
+    "report_id": "HIR-cd47623266dd",
+    "outcome": "hold_review",
+    "hiring_fit_percentage": 78.14,
+    "files": [
+      "HIR-cd47623266dd.json",
+      "HIR-cd47623266dd.md",
+      "HIR-cd47623266dd.html"
+    ],
+    "preview": {
+      "schema_version": "1.0",
+      "report_id": "HIR-cd47623266dd",
+      "candidate_id": "cand-D",
+      "outcome": "hold_review",
+      "hiring_fit_percentage": 78.14,
+      "access_level": "preview",
+      "note": "Full report (strengths, weaknesses, risks, round detail) requires unlocking."
+    }
+  }
+}

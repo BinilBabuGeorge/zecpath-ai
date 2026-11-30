@@ -1,0 +1,22 @@
+Name: Tanvi Oberoi
+Designation: Full Stack Developer
+Location: Bengaluru, India
+Email: tanvi.oberoi@example.com
+Phone: +91-90000-00051
+
+Summary:
+2.5 years building full-stack applications with React and Node.js.
+
+Skills: React.js, Node.js, Express.js, PostgreSQL, Git, REST APIs
+
+Experience:
+- Full Stack Developer, Northgate Apps (Mar 2023 - Present)
+  Built React frontends and Node/Express backends, using PostgreSQL instead of a NoSQL database.
+- Software Engineer Intern, Northgate Apps (Sep 2022 - Feb 2023)
+  Wrote REST API endpoints for the internal reporting tool.
+
+Education:
+- B.E. in Information Science, RV College of Engineering, 2022
+
+Certifications:
+- Meta React Developer Certificate (2023)

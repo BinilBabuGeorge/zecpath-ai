@@ -1,0 +1,37 @@
+[
+  {
+    "accent": "clear",
+    "noise_level": 0.0,
+    "avg_wer_raw": 0.0,
+    "avg_wer_cleaned": 0.0,
+    "improvement": 0.0
+  },
+  {
+    "accent": "clear",
+    "noise_level": 0.3,
+    "avg_wer_raw": 0.096,
+    "avg_wer_cleaned": 0.031,
+    "improvement": 0.065
+  },
+  {
+    "accent": "clear",
+    "noise_level": 0.6,
+    "avg_wer_raw": 0.309,
+    "avg_wer_cleaned": 0.142,
+    "improvement": 0.167
+  },
+  {
+    "accent": "indian_en",
+    "noise_level": 0.2,
+    "avg_wer_raw": 0.157,
+    "avg_wer_cleaned": 0.092,
+    "improvement": 0.065
+  },
+  {
+    "accent": "indian_en",
+    "noise_level": 0.5,
+    "avg_wer_raw": 0.371,
+    "avg_wer_cleaned": 0.142,
+    "improvement": 0.229
+  }
+]

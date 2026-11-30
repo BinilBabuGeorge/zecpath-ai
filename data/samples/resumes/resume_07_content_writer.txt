@@ -1,0 +1,22 @@
+Name: Meera Pillai
+Designation: Content Writer
+Location: Kochi, India
+Email: meera.pillai@example.com
+Phone: +91-90000-00007
+
+Summary:
+2 years writing SEO-driven content for SaaS and e-commerce brands.
+
+Skills: SEO Writing, Content Strategy, WordPress, Copywriting, Keyword Research
+
+Experience:
+- Content Writer, WordCraft Media (Jun 2023 - Present)
+  Wrote 80+ blog posts; increased organic traffic by 35%.
+- Freelance Writer (Jan 2022 - May 2023)
+  Delivered content for 15+ clients across niches.
+
+Education:
+- B.A. in English Literature, University of Kerala, 2021
+
+Certifications:
+- HubSpot Content Marketing Certification (2022)

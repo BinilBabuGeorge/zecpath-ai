@@ -1,0 +1,72 @@
+[
+  {
+    "line": "Name: Divya Menon",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Designation: Accountant",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Location: Hyderabad, India",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Email: divya.menon@example.com",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Phone: +91-90000-00009",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Summary:",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "4 years managing accounts payable/receivable and statutory compliance.",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Skills: Tally ERP, GST Filing, Excel, Accounts Reconciliation, Financial Reporting",
+    "predicted": "Skills",
+    "method": "fallback"
+  },
+  {
+    "line": "- Senior Accountant, Meridian Finserv (Feb 2021 - Present)",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "Managed monthly closing for 3 business units; reduced reconciliation time by 30%.",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "- Accounts Executive, ClearBooks Pvt Ltd (Jul 2019 - Jan 2021)",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "Handled GST filings for 40+ client accounts.",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "- B.Com, Osmania University, 2019",
+    "predicted": "Education",
+    "method": "heading"
+  },
+  {
+    "line": "- Tally Certified Professional (2020)",
+    "predicted": "Certifications",
+    "method": "heading"
+  }
+]

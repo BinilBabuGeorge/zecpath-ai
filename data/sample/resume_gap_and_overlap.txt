@@ -1,0 +1,18 @@
+Name: Aakash Verma
+Designation: Product Manager
+Location: Mumbai, India
+Email: aakash.verma@example.com
+Phone: +91-90000-00030
+
+Experience:
+- Senior Product Manager, Northstar Retail (Mar 2023 - Present)
+Leading the checkout and payments product line.
+- Product Consultant, Freelance (Jan 2023 - Jun 2023)
+Advised two early-stage startups on product strategy part-time.
+- Product Manager, Vantage Systems (Aug 2020 - Sep 2022)
+Owned the onboarding and activation roadmap.
+- Associate Product Manager, Vantage Systems (Jun 2019 - Jul 2020)
+Supported pricing experiments and A/B testing infrastructure.
+
+Education:
+- MBA, Indian Institute of Management Bangalore, 2019

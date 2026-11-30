@@ -1,0 +1,57 @@
+{
+  "strong": {
+    "candidate_id": "CAND-STRONG-01",
+    "job_role": "MERN Stack Developer",
+    "total_score": 89.9,
+    "communication_strength_score": 100.0,
+    "categories_answered": [
+      "introduction",
+      "education",
+      "experience",
+      "skills",
+      "location",
+      "salary",
+      "notice_period"
+    ],
+    "categories_missing": [],
+    "strengths_count": 7,
+    "risks_count": 0
+  },
+  "mixed": {
+    "candidate_id": "CAND-MIXED-01",
+    "job_role": "QA Tester",
+    "total_score": 69.4,
+    "communication_strength_score": 100.0,
+    "categories_answered": [
+      "introduction",
+      "education",
+      "experience",
+      "skills",
+      "location",
+      "salary",
+      "notice_period"
+    ],
+    "categories_missing": [],
+    "strengths_count": 5,
+    "risks_count": 2
+  },
+  "weak": {
+    "candidate_id": "CAND-WEAK-01",
+    "job_role": "Sales Executive",
+    "total_score": 23.2,
+    "communication_strength_score": 78.6,
+    "categories_answered": [
+      "introduction",
+      "education",
+      "experience",
+      "skills"
+    ],
+    "categories_missing": [
+      "location",
+      "salary",
+      "notice_period"
+    ],
+    "strengths_count": 1,
+    "risks_count": 5
+  }
+}

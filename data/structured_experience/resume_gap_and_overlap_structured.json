@@ -1,0 +1,80 @@
+{
+  "entries": [
+    {
+      "title": "Senior Product Manager",
+      "company": "Northstar Retail",
+      "start": "2023-03",
+      "end": "Present",
+      "duration_months": 42,
+      "description": "Leading the checkout and payments product line."
+    },
+    {
+      "title": "Product Consultant",
+      "company": "Freelance",
+      "start": "2023-01",
+      "end": "2023-06",
+      "duration_months": 6,
+      "description": "Advised two early-stage startups on product strategy part-time."
+    },
+    {
+      "title": "Product Manager",
+      "company": "Vantage Systems",
+      "start": "2020-08",
+      "end": "2022-09",
+      "duration_months": 26,
+      "description": "Owned the onboarding and activation roadmap."
+    },
+    {
+      "title": "Associate Product Manager",
+      "company": "Vantage Systems",
+      "start": "2019-06",
+      "end": "2020-07",
+      "duration_months": 14,
+      "description": "Supported pricing experiments and A/B testing infrastructure."
+    }
+  ],
+  "total_experience": {
+    "years": 7.0,
+    "months": 84,
+    "gap_count": 1,
+    "overlap_count": 1
+  },
+  "relevance": {
+    "target_title": "Product Manager",
+    "overall_score": 59.0,
+    "role_breakdown": [
+      {
+        "title": "Senior Product Manager",
+        "company": "Northstar Retail",
+        "title_similarity": 1.0,
+        "skill_overlap": 0.0,
+        "recency_weight": 1.0,
+        "role_score": 65.0
+      },
+      {
+        "title": "Product Consultant",
+        "company": "Freelance",
+        "title_similarity": 0.61,
+        "skill_overlap": 0.0,
+        "recency_weight": 0.52,
+        "role_score": 39.4
+      },
+      {
+        "title": "Product Manager",
+        "company": "Vantage Systems",
+        "title_similarity": 1.0,
+        "skill_overlap": 0.0,
+        "recency_weight": 0.41,
+        "role_score": 65.0
+      },
+      {
+        "title": "Associate Product Manager",
+        "company": "Vantage Systems",
+        "title_similarity": 1.0,
+        "skill_overlap": 0.0,
+        "recency_weight": 0.3,
+        "role_score": 65.0
+      }
+    ]
+  }
+}

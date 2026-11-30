@@ -1,0 +1,67 @@
+[
+  {
+    "line": "Name: Rohan Kapoor",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Designation: Backend Developer",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Location: Gurgaon, India",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Email: rohan.kapoor@example.com",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Phone: +91-90000-00011",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Backend developer with 2 years of experience building scalable APIs.",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Python, Django, PostgreSQL, Redis, Docker, AWS, Celery",
+    "predicted": "Skills",
+    "method": "fallback"
+  },
+  {
+    "line": "Backend Developer, Streamline Systems (Aug 2023 - Present)",
+    "predicted": "Work Experience",
+    "method": "fallback"
+  },
+  {
+    "line": "Built async task processing pipeline handling 200k jobs/day using Celery and Redis.",
+    "predicted": "Work Experience",
+    "method": "fallback"
+  },
+  {
+    "line": "Software Engineer Intern, DataForge Labs (Jan 2023 - Jul 2023)",
+    "predicted": "Work Experience",
+    "method": "fallback"
+  },
+  {
+    "line": "Wrote database migration scripts for a legacy PostgreSQL system.",
+    "predicted": "Work Experience",
+    "method": "fallback"
+  },
+  {
+    "line": "B.Tech in Information Technology, Manipal Institute of Technology, 2022",
+    "predicted": "Education",
+    "method": "fallback"
+  },
+  {
+    "line": "AWS Certified Developer Associate (2024)",
+    "predicted": "Certifications",
+    "method": "fallback"
+  }
+]

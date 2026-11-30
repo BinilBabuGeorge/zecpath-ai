@@ -1,0 +1,17 @@
+Name: Vivek Chandran
+Designation: Full Stack Developer
+Location: Kochi, India
+Email: vivek.chandran@example.com
+Phone: +91-90000-00015
+
+Comfortable working across the stack, mainly using React and Node on the frontend and backend, with some exposure to Docker for containerization.
+
+Full Stack Developer, Coastline Software (Jan 2023 - Present)
+Rebuilt the checkout flow reducing cart abandonment by 8%.
+
+Intern, Coastline Software (Jul 2022 - Dec 2022)
+Fixed cross-browser rendering bugs across the marketing site.
+
+BCA, Cochin University of Science and Technology, 2022
+
+Certified Kubernetes Application Developer (2023)

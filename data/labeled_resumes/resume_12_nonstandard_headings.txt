@@ -1,0 +1,23 @@
+Name: Ishita Bansal
+Designation: Product Designer
+Location: Bengaluru, India
+Email: ishita.bansal@example.com
+Phone: +91-90000-00012
+
+About Me:
+Product designer passionate about accessible, data-informed design systems.
+
+What I Know:
+Figma, Design Systems, Accessibility (WCAG), User Testing, Framer
+
+My Journey:
+- Product Designer, Loopwise Studio (Feb 2022 - Present)
+  Led the accessibility audit that brought the app to WCAG 2.1 AA compliance.
+- Associate Designer, Craftbox Design (Jun 2020 - Jan 2022)
+  Designed the onboarding flow used by 200k+ new users.
+
+Academic Background:
+- B.Des in Industrial Design, MIT Institute of Design, 2020
+
+Licenses & Badges:
+- Certified Usability Analyst (2021)

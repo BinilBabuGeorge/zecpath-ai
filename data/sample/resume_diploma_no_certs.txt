@@ -1,0 +1,12 @@
+Name: Suresh Pillai
+Designation: Junior Web Developer
+Location: Chennai, India
+Email: suresh.pillai@example.com
+Phone: +91-90000-00040
+
+Experience:
+- Junior Web Developer, LocalWeb Studio (Jan 2024 - Present)
+Maintains client websites built with WordPress and basic PHP.
+
+Education:
+- Diploma in Computer Engineering, Government Polytechnic Chennai, 2023

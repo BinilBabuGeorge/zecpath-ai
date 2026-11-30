@@ -1,0 +1,155 @@
+{
+  "overall_behavioral_confidence_score": 58.3,
+  "overall_stress_score": 20.1,
+  "inconsistency_flags": {
+    "mixed_sentiment_within_answer_count": 0,
+    "cross_answer_swings": [
+      "hr-q02 -> hr-q03: +119.2 (possible inconsistency, not confirmed)",
+      "hr-q03 -> hr-q04: -200.0 (possible inconsistency, not confirmed)"
+    ]
+  },
+  "answer_evaluations": [
+    {
+      "question_id": "hr-q01",
+      "category": "self_introduction",
+      "behavioral_confidence_score": 100.0,
+      "component_breakdown": {
+        "base": 100.0,
+        "hesitation_penalty": -0.0,
+        "uncertainty_penalty": -0.0,
+        "repeated_word_penalty": -0.0,
+        "mixed_sentiment_penalty": -0.0,
+        "sentiment_adjustment": 0.0
+      },
+      "mixed_sentiment_flag": false,
+      "stress": {
+        "stress_score": 0.0,
+        "breakdown": {
+          "hesitation_contribution": 0.0,
+          "uncertainty_contribution": 0.0,
+          "repeated_word_contribution": 0.0,
+          "negative_sentiment_bonus": 0.0,
+          "mixed_sentiment_bonus": 0.0
+        }
+      },
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "hesitation": {
+        "filler_count": 0,
+        "hesitation_rate_per_100_words": 0.0,
+        "uncertainty_rate_per_100_words": 0.0,
+        "repeated_word_pairs": [],
+        "long_pauses_note": "Not computed -- pause timing requires real audio, and Day 24's STT layer is a documented mock with no timing output."
+      }
+    },
+    {
+      "question_id": "hr-q02",
+      "category": "career_journey",
+      "behavioral_confidence_score": 33.2,
+      "component_breakdown": {
+        "base": 100.0,
+        "hesitation_penalty": -23.0,
+        "uncertainty_penalty": -30.0,
+        "repeated_word_penalty": -10.0,
+        "mixed_sentiment_penalty": -0.0,
+        "sentiment_adjustment": -3.8
+      },
+      "mixed_sentiment_flag": false,
+      "stress": {
+        "stress_score": 65.3,
+        "breakdown": {
+          "hesitation_contribution": 17.2,
+          "uncertainty_contribution": 23.1,
+          "repeated_word_contribution": 10.0,
+          "negative_sentiment_bonus": 15.0,
+          "mixed_sentiment_bonus": 0.0
+        }
+      },
+      "sentiment": {
+        "label": "negative",
+        "score": -19.2
+      },
+      "hesitation": {
+        "filler_count": 3,
+        "hesitation_rate_per_100_words": 11.5,
+        "uncertainty_rate_per_100_words": 15.4,
+        "repeated_word_pairs": [
+          "i"
+        ],
+        "long_pauses_note": "Not computed -- pause timing requires real audio, and Day 24's STT layer is a documented mock with no timing output."
+      }
+    },
+    {
+      "question_id": "hr-q03",
+      "category": "strengths_weaknesses",
+      "behavioral_confidence_score": 100.0,
+      "component_breakdown": {
+        "base": 100.0,
+        "hesitation_penalty": -0.0,
+        "uncertainty_penalty": -0.0,
+        "repeated_word_penalty": -0.0,
+        "mixed_sentiment_penalty": -0.0,
+        "sentiment_adjustment": 20.0
+      },
+      "mixed_sentiment_flag": false,
+      "stress": {
+        "stress_score": 0.0,
+        "breakdown": {
+          "hesitation_contribution": 0.0,
+          "uncertainty_contribution": 0.0,
+          "repeated_word_contribution": 0.0,
+          "negative_sentiment_bonus": 0.0,
+          "mixed_sentiment_bonus": 0.0
+        }
+      },
+      "sentiment": {
+        "label": "positive",
+        "score": 100.0
+      },
+      "hesitation": {
+        "filler_count": 0,
+        "hesitation_rate_per_100_words": 0.0,
+        "uncertainty_rate_per_100_words": 0.0,
+        "repeated_word_pairs": [],
+        "long_pauses_note": "Not computed -- pause timing requires real audio, and Day 24's STT layer is a documented mock with no timing output."
+      }
+    },
+    {
+      "question_id": "hr-q04",
+      "category": "teamwork_culture_fit",
+      "behavioral_confidence_score": 80.0,
+      "component_breakdown": {
+        "base": 100.0,
+        "hesitation_penalty": -0.0,
+        "uncertainty_penalty": -0.0,
+        "repeated_word_penalty": -0.0,
+        "mixed_sentiment_penalty": -0.0,
+        "sentiment_adjustment": -20.0
+      },
+      "mixed_sentiment_flag": false,
+      "stress": {
+        "stress_score": 15.0,
+        "breakdown": {
+          "hesitation_contribution": 0.0,
+          "uncertainty_contribution": 0.0,
+          "repeated_word_contribution": 0.0,
+          "negative_sentiment_bonus": 15.0,
+          "mixed_sentiment_bonus": 0.0
+        }
+      },
+      "sentiment": {
+        "label": "negative",
+        "score": -100.0
+      },
+      "hesitation": {
+        "filler_count": 0,
+        "hesitation_rate_per_100_words": 0.0,
+        "uncertainty_rate_per_100_words": 0.0,
+        "repeated_word_pairs": [],
+        "long_pauses_note": "Not computed -- pause timing requires real audio, and Day 24's STT layer is a documented mock with no timing output."
+      }
+    }
+  ]
+}

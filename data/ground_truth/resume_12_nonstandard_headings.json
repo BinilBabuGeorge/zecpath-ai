@@ -1,0 +1,58 @@
+[
+  {
+    "line": "Name: Ishita Bansal",
+    "section": "Other"
+  },
+  {
+    "line": "Designation: Product Designer",
+    "section": "Other"
+  },
+  {
+    "line": "Location: Bengaluru, India",
+    "section": "Other"
+  },
+  {
+    "line": "Email: ishita.bansal@example.com",
+    "section": "Other"
+  },
+  {
+    "line": "Phone: +91-90000-00012",
+    "section": "Other"
+  },
+  {
+    "line": "About Me:",
+    "section": "Other"
+  },
+  {
+    "line": "Product designer passionate about accessible, data-informed design systems.",
+    "section": "Other"
+  },
+  {
+    "line": "Figma, Design Systems, Accessibility (WCAG), User Testing, Framer",
+    "section": "Skills"
+  },
+  {
+    "line": "- Product Designer, Loopwise Studio (Feb 2022 - Present)",
+    "section": "Work Experience"
+  },
+  {
+    "line": "Led the accessibility audit that brought the app to WCAG 2.1 AA compliance.",
+    "section": "Work Experience"
+  },
+  {
+    "line": "- Associate Designer, Craftbox Design (Jun 2020 - Jan 2022)",
+    "section": "Work Experience"
+  },
+  {
+    "line": "Designed the onboarding flow used by 200k+ new users.",
+    "section": "Work Experience"
+  },
+  {
+    "line": "- B.Des in Industrial Design, MIT Institute of Design, 2020",
+    "section": "Education"
+  },
+  {
+    "line": "- Certified Usability Analyst (2021)",
+    "section": "Certifications"
+  }
+]

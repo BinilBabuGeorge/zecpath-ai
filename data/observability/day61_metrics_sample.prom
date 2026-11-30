@@ -1,0 +1,210 @@
+# HELP ai_decision_total Hiring recommendations by outcome
+# TYPE ai_decision_total counter
+ai_decision_total{decision="hold_review",hold_kind="insufficient_evidence_to_reject"} 1
+ai_decision_total{decision="hold_review",hold_kind="mid_score"} 11
+ai_decision_total{decision="hold_review",hold_kind="pending_evidence"} 20
+ai_decision_total{decision="hold_review",hold_kind="selection_blocked"} 3
+ai_decision_total{decision="rejected",hold_kind="none"} 5
+# HELP ai_errors_total AI API errors by operation and error code
+# TYPE ai_errors_total counter
+ai_errors_total{op="parse_resume",code="file_not_found"} 1
+ai_errors_total{op="parse_resume",code="unsupported_value"} 1
+ai_errors_total{op="recommend_decision",code="invalid_score"} 1
+ai_errors_total{op="recommend_decision",code="missing_field"} 1
+ai_errors_total{op="score_ats",code="invalid_input"} 2
+ai_errors_total{op="score_ats",code="missing_field"} 1
+ai_errors_total{op="score_interview",code="missing_field"} 1
+ai_errors_total{op="score_interview",code="unsupported_value"} 1
+ai_errors_total{op="score_screening",code="invalid_input"} 1
+# HELP ai_human_review_required_total Results that ask for a person to review
+# TYPE ai_human_review_required_total counter
+ai_human_review_required_total{op="recommend_decision"} 27
+# HELP ai_interviews_total Interview scoring requests by type and status
+# TYPE ai_interviews_total counter
+ai_interviews_total{interview_type="hr",interview_status="scored"} 40
+ai_interviews_total{interview_type="technical",interview_status="scored"} 25
+# HELP ai_invariant_violations_total Rules that must never be broken (for example an automated rejection)
+# TYPE ai_invariant_violations_total counter
+# HELP ai_log_dropped_total Log events refused or lost, by reason
+# TYPE ai_log_dropped_total counter
+# HELP ai_request_duration_seconds Compute time of one AI call, in seconds
+# TYPE ai_request_duration_seconds histogram
+ai_request_duration_seconds_bucket{op="parse_resume",le="0.0005"} 1
+ai_request_duration_seconds_bucket{op="parse_resume",le="0.001"} 2
+ai_request_duration_seconds_bucket{op="parse_resume",le="0.0025"} 2
+ai_request_duration_seconds_bucket{op="parse_resume",le="0.005"} 2
+ai_request_duration_seconds_bucket{op="parse_resume",le="0.01"} 2
+ai_request_duration_seconds_bucket{op="parse_resume",le="0.025"} 2
+ai_request_duration_seconds_bucket{op="parse_resume",le="0.05"} 11
+ai_request_duration_seconds_bucket{op="parse_resume",le="0.1"} 15
+ai_request_duration_seconds_bucket{op="parse_resume",le="0.25"} 22
+ai_request_duration_seconds_bucket{op="parse_resume",le="0.5"} 22
+ai_request_duration_seconds_bucket{op="parse_resume",le="1.0"} 22
+ai_request_duration_seconds_bucket{op="parse_resume",le="2.5"} 22
+ai_request_duration_seconds_bucket{op="parse_resume",le="5.0"} 22
+ai_request_duration_seconds_bucket{op="parse_resume",le="10.0"} 22
+ai_request_duration_seconds_bucket{op="parse_resume",le="+Inf"} 22
+ai_request_duration_seconds_sum{op="parse_resume"} 1.569249
+ai_request_duration_seconds_count{op="parse_resume"} 22
+ai_request_duration_seconds_bucket{op="recommend_decision",le="0.0005"} 29
+ai_request_duration_seconds_bucket{op="recommend_decision",le="0.001"} 34
+ai_request_duration_seconds_bucket{op="recommend_decision",le="0.0025"} 42
+ai_request_duration_seconds_bucket{op="recommend_decision",le="0.005"} 42
+ai_request_duration_seconds_bucket{op="recommend_decision",le="0.01"} 42
+ai_request_duration_seconds_bucket{op="recommend_decision",le="0.025"} 42
+ai_request_duration_seconds_bucket{op="recommend_decision",le="0.05"} 42
+ai_request_duration_seconds_bucket{op="recommend_decision",le="0.1"} 42
+ai_request_duration_seconds_bucket{op="recommend_decision",le="0.25"} 42
+ai_request_duration_seconds_bucket{op="recommend_decision",le="0.5"} 42
+ai_request_duration_seconds_bucket{op="recommend_decision",le="1.0"} 42
+ai_request_duration_seconds_bucket{op="recommend_decision",le="2.5"} 42
+ai_request_duration_seconds_bucket{op="recommend_decision",le="5.0"} 42
+ai_request_duration_seconds_bucket{op="recommend_decision",le="10.0"} 42
+ai_request_duration_seconds_bucket{op="recommend_decision",le="+Inf"} 42
+ai_request_duration_seconds_sum{op="recommend_decision"} 0.023332
+ai_request_duration_seconds_count{op="recommend_decision"} 42
+ai_request_duration_seconds_bucket{op="score_ats",le="0.0005"} 3
+ai_request_duration_seconds_bucket{op="score_ats",le="0.001"} 3
+ai_request_duration_seconds_bucket{op="score_ats",le="0.0025"} 3
+ai_request_duration_seconds_bucket{op="score_ats",le="0.005"} 3
+ai_request_duration_seconds_bucket{op="score_ats",le="0.01"} 7
+ai_request_duration_seconds_bucket{op="score_ats",le="0.025"} 65
+ai_request_duration_seconds_bucket{op="score_ats",le="0.05"} 67
+ai_request_duration_seconds_bucket{op="score_ats",le="0.1"} 67
+ai_request_duration_seconds_bucket{op="score_ats",le="0.25"} 67
+ai_request_duration_seconds_bucket{op="score_ats",le="0.5"} 67
+ai_request_duration_seconds_bucket{op="score_ats",le="1.0"} 67
+ai_request_duration_seconds_bucket{op="score_ats",le="2.5"} 67
+ai_request_duration_seconds_bucket{op="score_ats",le="5.0"} 67
+ai_request_duration_seconds_bucket{op="score_ats",le="10.0"} 67
+ai_request_duration_seconds_bucket{op="score_ats",le="+Inf"} 67
+ai_request_duration_seconds_sum{op="score_ats"} 0.974492
+ai_request_duration_seconds_count{op="score_ats"} 67
+ai_request_duration_seconds_bucket{op="score_interview",le="0.0005"} 22
+ai_request_duration_seconds_bucket{op="score_interview",le="0.001"} 24
+ai_request_duration_seconds_bucket{op="score_interview",le="0.0025"} 29
+ai_request_duration_seconds_bucket{op="score_interview",le="0.005"} 49
+ai_request_duration_seconds_bucket{op="score_interview",le="0.01"} 67
+ai_request_duration_seconds_bucket{op="score_interview",le="0.025"} 67
+ai_request_duration_seconds_bucket{op="score_interview",le="0.05"} 67
+ai_request_duration_seconds_bucket{op="score_interview",le="0.1"} 67
+ai_request_duration_seconds_bucket{op="score_interview",le="0.25"} 67
+ai_request_duration_seconds_bucket{op="score_interview",le="0.5"} 67
+ai_request_duration_seconds_bucket{op="score_interview",le="1.0"} 67
+ai_request_duration_seconds_bucket{op="score_interview",le="2.5"} 67
+ai_request_duration_seconds_bucket{op="score_interview",le="5.0"} 67
+ai_request_duration_seconds_bucket{op="score_interview",le="10.0"} 67
+ai_request_duration_seconds_bucket{op="score_interview",le="+Inf"} 67
+ai_request_duration_seconds_sum{op="score_interview"} 0.222369
+ai_request_duration_seconds_count{op="score_interview"} 67
+ai_request_duration_seconds_bucket{op="score_screening",le="0.0005"} 0
+ai_request_duration_seconds_bucket{op="score_screening",le="0.001"} 2
+ai_request_duration_seconds_bucket{op="score_screening",le="0.0025"} 4
+ai_request_duration_seconds_bucket{op="score_screening",le="0.005"} 8
+ai_request_duration_seconds_bucket{op="score_screening",le="0.01"} 34
+ai_request_duration_seconds_bucket{op="score_screening",le="0.025"} 41
+ai_request_duration_seconds_bucket{op="score_screening",le="0.05"} 41
+ai_request_duration_seconds_bucket{op="score_screening",le="0.1"} 41
+ai_request_duration_seconds_bucket{op="score_screening",le="0.25"} 41
+ai_request_duration_seconds_bucket{op="score_screening",le="0.5"} 41
+ai_request_duration_seconds_bucket{op="score_screening",le="1.0"} 41
+ai_request_duration_seconds_bucket{op="score_screening",le="2.5"} 41
+ai_request_duration_seconds_bucket{op="score_screening",le="5.0"} 41
+ai_request_duration_seconds_bucket{op="score_screening",le="10.0"} 41
+ai_request_duration_seconds_bucket{op="score_screening",le="+Inf"} 41
+ai_request_duration_seconds_sum{op="score_screening"} 0.306636
+ai_request_duration_seconds_count{op="score_screening"} 41
+# HELP ai_requests_total AI API requests by operation, outcome and error class (none, client, server)
+# TYPE ai_requests_total counter
+ai_requests_total{op="parse_resume",status="error",error_class="client"} 2
+ai_requests_total{op="parse_resume",status="success",error_class="none"} 20
+ai_requests_total{op="recommend_decision",status="error",error_class="client"} 2
+ai_requests_total{op="recommend_decision",status="success",error_class="none"} 40
+ai_requests_total{op="score_ats",status="error",error_class="client"} 3
+ai_requests_total{op="score_ats",status="success",error_class="none"} 64
+ai_requests_total{op="score_interview",status="error",error_class="client"} 2
+ai_requests_total{op="score_interview",status="success",error_class="none"} 65
+ai_requests_total{op="score_screening",status="error",error_class="client"} 1
+ai_requests_total{op="score_screening",status="success",error_class="none"} 40
+# HELP ai_resume_parses_total Resume parses by file type and outcome (parsed, no_text, error code)
+# TYPE ai_resume_parses_total counter
+ai_resume_parses_total{file_type="docx",outcome="parsed"} 10
+ai_resume_parses_total{file_type="other",outcome="unsupported_value"} 1
+ai_resume_parses_total{file_type="pdf",outcome="file_not_found"} 1
+ai_resume_parses_total{file_type="pdf",outcome="parsed"} 10
+# HELP ai_score_value Distribution of produced scores (0-100), for drift monitoring
+# TYPE ai_score_value histogram
+ai_score_value_bucket{op="recommend_decision",score="hiring_fit_score",le="10.0"} 0
+ai_score_value_bucket{op="recommend_decision",score="hiring_fit_score",le="20.0"} 0
+ai_score_value_bucket{op="recommend_decision",score="hiring_fit_score",le="30.0"} 0
+ai_score_value_bucket{op="recommend_decision",score="hiring_fit_score",le="40.0"} 5
+ai_score_value_bucket{op="recommend_decision",score="hiring_fit_score",le="50.0"} 15
+ai_score_value_bucket{op="recommend_decision",score="hiring_fit_score",le="60.0"} 24
+ai_score_value_bucket{op="recommend_decision",score="hiring_fit_score",le="70.0"} 35
+ai_score_value_bucket{op="recommend_decision",score="hiring_fit_score",le="80.0"} 39
+ai_score_value_bucket{op="recommend_decision",score="hiring_fit_score",le="90.0"} 40
+ai_score_value_bucket{op="recommend_decision",score="hiring_fit_score",le="100.0"} 40
+ai_score_value_bucket{op="recommend_decision",score="hiring_fit_score",le="+Inf"} 40
+ai_score_value_sum{op="recommend_decision",score="hiring_fit_score"} 2184.920000
+ai_score_value_count{op="recommend_decision",score="hiring_fit_score"} 40
+ai_score_value_bucket{op="score_ats",score="ats_score",le="10.0"} 2
+ai_score_value_bucket{op="score_ats",score="ats_score",le="20.0"} 30
+ai_score_value_bucket{op="score_ats",score="ats_score",le="30.0"} 48
+ai_score_value_bucket{op="score_ats",score="ats_score",le="40.0"} 52
+ai_score_value_bucket{op="score_ats",score="ats_score",le="50.0"} 56
+ai_score_value_bucket{op="score_ats",score="ats_score",le="60.0"} 62
+ai_score_value_bucket{op="score_ats",score="ats_score",le="70.0"} 64
+ai_score_value_bucket{op="score_ats",score="ats_score",le="80.0"} 64
+ai_score_value_bucket{op="score_ats",score="ats_score",le="90.0"} 64
+ai_score_value_bucket{op="score_ats",score="ats_score",le="100.0"} 64
+ai_score_value_bucket{op="score_ats",score="ats_score",le="+Inf"} 64
+ai_score_value_sum{op="score_ats",score="ats_score"} 1697.100000
+ai_score_value_count{op="score_ats",score="ats_score"} 64
+ai_score_value_bucket{op="score_interview",score="hr_score",le="10.0"} 0
+ai_score_value_bucket{op="score_interview",score="hr_score",le="20.0"} 0
+ai_score_value_bucket{op="score_interview",score="hr_score",le="30.0"} 0
+ai_score_value_bucket{op="score_interview",score="hr_score",le="40.0"} 0
+ai_score_value_bucket{op="score_interview",score="hr_score",le="50.0"} 4
+ai_score_value_bucket{op="score_interview",score="hr_score",le="60.0"} 17
+ai_score_value_bucket{op="score_interview",score="hr_score",le="70.0"} 29
+ai_score_value_bucket{op="score_interview",score="hr_score",le="80.0"} 38
+ai_score_value_bucket{op="score_interview",score="hr_score",le="90.0"} 40
+ai_score_value_bucket{op="score_interview",score="hr_score",le="100.0"} 40
+ai_score_value_bucket{op="score_interview",score="hr_score",le="+Inf"} 40
+ai_score_value_sum{op="score_interview",score="hr_score"} 2524.500000
+ai_score_value_count{op="score_interview",score="hr_score"} 40
+ai_score_value_bucket{op="score_interview",score="technical_score",le="10.0"} 7
+ai_score_value_bucket{op="score_interview",score="technical_score",le="20.0"} 16
+ai_score_value_bucket{op="score_interview",score="technical_score",le="30.0"} 20
+ai_score_value_bucket{op="score_interview",score="technical_score",le="40.0"} 25
+ai_score_value_bucket{op="score_interview",score="technical_score",le="50.0"} 25
+ai_score_value_bucket{op="score_interview",score="technical_score",le="60.0"} 25
+ai_score_value_bucket{op="score_interview",score="technical_score",le="70.0"} 25
+ai_score_value_bucket{op="score_interview",score="technical_score",le="80.0"} 25
+ai_score_value_bucket{op="score_interview",score="technical_score",le="90.0"} 25
+ai_score_value_bucket{op="score_interview",score="technical_score",le="100.0"} 25
+ai_score_value_bucket{op="score_interview",score="technical_score",le="+Inf"} 25
+ai_score_value_sum{op="score_interview",score="technical_score"} 448.700000
+ai_score_value_count{op="score_interview",score="technical_score"} 25
+ai_score_value_bucket{op="score_screening",score="screening_score",le="10.0"} 0
+ai_score_value_bucket{op="score_screening",score="screening_score",le="20.0"} 5
+ai_score_value_bucket{op="score_screening",score="screening_score",le="30.0"} 7
+ai_score_value_bucket{op="score_screening",score="screening_score",le="40.0"} 7
+ai_score_value_bucket{op="score_screening",score="screening_score",le="50.0"} 10
+ai_score_value_bucket{op="score_screening",score="screening_score",le="60.0"} 11
+ai_score_value_bucket{op="score_screening",score="screening_score",le="70.0"} 12
+ai_score_value_bucket{op="score_screening",score="screening_score",le="80.0"} 12
+ai_score_value_bucket{op="score_screening",score="screening_score",le="90.0"} 12
+ai_score_value_bucket{op="score_screening",score="screening_score",le="100.0"} 40
+ai_score_value_bucket{op="score_screening",score="screening_score",le="+Inf"} 40
+ai_score_value_sum{op="score_screening",score="screening_score"} 2895.400000
+ai_score_value_count{op="score_screening",score="screening_score"} 40
+# HELP ai_screening_calls_total Screening conversations by how they ended
+# TYPE ai_screening_calls_total counter
+ai_screening_calls_total{call_status="completed"} 28
+ai_screening_calls_total{call_status="incomplete"} 12
+# HELP ai_zone_total ATS scoring results by zone
+# TYPE ai_zone_total counter
+ai_zone_total{zone="reject"} 47
+ai_zone_total{zone="review"} 7
+ai_zone_total{zone="shortlist"} 10

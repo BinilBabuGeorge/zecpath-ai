@@ -1,0 +1,17 @@
+Farhan Sheikh
+Designation: Customer Support Executive
+Location: Noida, India
+Email: farhan.sheikh@example.com
+Phone: +91-90000-00010
+Summary:
+1.5 years resolving customer issues for a SaaS product via chat and email.
+Skills: Zendesk, Customer Communication, Troubleshooting, CRM, Conflict Resolution
+Experience:
+ Customer Support Executive, CloudServe Technologies (Sep 2023 - Present)
+Maintained 95% CSAT across 40+ tickets/day.
+ Support Intern, HelpDesk360 (Mar 2023 - Aug 2023)
+Handled Tier-1 queries for onboarding issues.
+Education:
+ B.A. in Sociology, Delhi University, 2022
+Certifications:
+ Zendesk Support Fundamentals (2023)

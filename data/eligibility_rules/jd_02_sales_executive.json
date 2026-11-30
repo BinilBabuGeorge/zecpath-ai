@@ -1,0 +1,13 @@
+{
+  "job_id": "jd_02_sales_executive",
+  "min_ats_score": null,
+  "mandatory_skills": ["Salesforce"],
+  "min_experience_years": 1.0,
+  "max_experience_years": null,
+  "allowed_locations": ["Bengaluru", "Mumbai", "Delhi"],
+  "require_availability": true,
+  "_comments": {
+    "allowed_locations": "This role is in-office/field-sales, unlike the remote-friendly MERN role -- location is a genuine soft constraint here (mismatch downgrades to REVIEW, never auto-rejects, since relocation is still possible for a strong candidate).",
+    "require_availability": "Set to True mainly for transparency in the eligibility result's reasons -- does not add an actual gate (see eligibility_engine.py docstring); notice period is still asked on the call."
+  }
+}

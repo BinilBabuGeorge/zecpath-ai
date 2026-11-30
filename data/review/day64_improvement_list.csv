@@ -1,0 +1,29 @@
+id,area,title,priority,priority_score,impact,confidence,effort_days,harm,gate_before_real_use,decision_needed,acceptance
+ACC-01,accuracy,Wrapped lines of the Skills section are dropped,P0,7.5,5,3,2.0,True,False,,format_invariance: no candidate differs by more than 0.5 point between DOCX and PDF
+ACC-05,accuracy,The raw ATS scale makes the round-disagreement rule fire for most candidates,P0,6.0,4,3,2.0,True,False,Owner: change a default that alters results,round_disagreement_flagged is below half of the candidates
+ENG-02,engineering,Engine code reads today's date,P0,6.0,4,3,2.0,True,False,,engine modules read the clock only in one function
+ACC-02,accuracy,Nonsense answers: the screening call is fixed (Day 68); the HR round (ACC-03) is not,P0,5.0,5,3,3.0,True,False,,"negative_controls: every screening control scores below 40, or the call is marked incomplete"
+ACC-04,accuracy,"A resume without section headings: years and skills are now read, education and the score gap remain",P0,5.0,5,3,3.0,True,False,,robustness: a headingless resume keeps its years and scores within 10 points of the same resume with headings
+ACC-03,accuracy,Off-topic HR answers score 75,P0,4.0,4,3,3.0,True,False,,negative_controls: every HR control scores below 40
+ENG-01,engineering,There is no automated test run on every push,P1,24.0,4,3,0.5,False,False,,a push runs the suite on both versions
+ENG-04,engineering,Line endings differ between machines,P1,24.0,2,3,0.25,False,False,,git status shows no changes that are line endings only
+ACC-10,accuracy,'Six months' is read as six years,P1,18.0,3,3,0.5,True,False,,the function returns 0.5
+PERF-02,performance,The first request pays an import cost,P1,12.0,2,3,0.5,False,False,,first-candidate stage within 3 times the median
+UX-04,ux,A screening turn with no text is scored,P1,12.0,2,3,0.5,False,False,,accepted_and_scored is empty
+ENG-03,engineering,The code standard is not followed or enforced,P1,6.0,2,3,1.0,False,False,Owner: enforce or relax the standard,CI runs flake8 with the chosen limit and passes
+UX-01,ux,Answers are matched to questions by position,P1,6.0,4,3,2.0,False,False,,reordering answers that carry ids does not change the score
+UX-03,ux,Some error messages do not say what to do,P1,6.0,2,3,1.0,False,False,,error_not_actionable and error_without_field are empty
+ACC-07,accuracy,Heading and bullet variants change the score,P1,4.5,3,3,2.0,False,False,,robustness: no heading or bullet variant loses 3 or more points
+UX-02,ux,"Recruiter reports are long, and some lines are cut off",P1,4.5,3,3,2.0,False,False,,reports_with_cut_off_summary_lines is 0 and the summary fits one page
+ACC-06,accuracy,Skills the ATS does not know earn nothing,P1,4.0,4,3,3.0,False,False,,robustness: no skill-spelling variant loses 3 or more points; DC-15's skill match rises
+PERF-01,performance,PDF reading is the slowest part of the cheap stages,P1,4.0,2,2,1.0,False,False,,a repeated PDF read takes under 5 ms
+ACC-09,accuracy,The screening score barely separates candidates,P1,3.0,3,3,3.0,False,False,,score spread among completed calls is at least 25 points
+ACC-11,accuracy,The technical tier counts years of any kind,P1,3.0,3,2,2.0,False,False,,DC-05 receives the intermediate tier
+ACC-08,accuracy,Technical interview scoring may under-reward DevOps answers,P2,2.7,4,2,3.0,False,False,,strong answers in every domain score within 10 points of each other
+ACC-12,accuracy,Nothing reads how long a candidate stays,P2,2.7,2,2,1.5,False,False,Owner: is job-hopping a recruiter judgement or a system flag?,a flag appears for DC-21 and is not used in the score
+GOV-02,governance,"No legal review of consent, retention or fairness",P2,2.4,4,3,5.0,False,True,Owner: who commissions it,a written review exists
+ENG-05,engineering,Some modules have no test file of their own,P2,2.0,2,2,2.0,False,False,,a coverage report is produced in CI
+GOV-01,governance,"Tenant isolation, storage and the gateway are designs, not systems",P3,1.2,4,3,10.0,False,True,,an authenticated request reaches a service through the gateway
+ACC-14,accuracy,Machine tests exist only for Python,P3,0.9,3,3,10.0,False,False,,a JavaScript task is scored for a MERN candidate
+ENG-07,engineering,No sandbox exists for running candidate code,P3,0.9,3,3,10.0,False,False,,a sandbox design is reviewed
+ACC-13,accuracy,"Weights and thresholds are reasoned, not calibrated",P3,0.8,5,3,20.0,False,True,,at least 200 labelled candidates and a calibration report

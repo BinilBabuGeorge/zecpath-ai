@@ -1,0 +1,128 @@
+{
+  "default_weights_report": {
+    "overall_hr_score": 68.6,
+    "weights_used": {
+      "relevance": 0.35,
+      "communication": 0.25,
+      "confidence": 0.25,
+      "consistency": 0.15
+    },
+    "num_questions_answered": 4,
+    "component_averages": {
+      "avg_relevance": 70.0,
+      "avg_communication": 73.9,
+      "avg_confidence": 78.3
+    },
+    "consistency": {
+      "swing_count": 2,
+      "mixed_sentiment_count": 0,
+      "issue_rate": 0.333,
+      "consistency_penalty": 5.0,
+      "findings": [
+        "hr-q02 -> hr-q03: +119.2 (possible inconsistency, not confirmed)",
+        "hr-q03 -> hr-q04: -200.0 (possible inconsistency, not confirmed)"
+      ]
+    },
+    "answer_breakdowns": [
+      {
+        "question_id": "hr-q01",
+        "category": "self_introduction",
+        "relevance_quality": "confident",
+        "relevance_score": 100.0,
+        "communication_score": 87.7,
+        "confidence_score": 100.0,
+        "weighted_positive_component": 96.4
+      },
+      {
+        "question_id": "hr-q02",
+        "category": "career_journey",
+        "relevance_quality": "thin",
+        "relevance_score": 60.0,
+        "communication_score": 55.1,
+        "confidence_score": 33.2,
+        "weighted_positive_component": 50.7
+      },
+      {
+        "question_id": "hr-q03",
+        "category": "strengths_weaknesses",
+        "relevance_quality": "thin",
+        "relevance_score": 60.0,
+        "communication_score": 75.8,
+        "confidence_score": 100.0,
+        "weighted_positive_component": 76.4
+      },
+      {
+        "question_id": "hr-q04",
+        "category": "teamwork_culture_fit",
+        "relevance_quality": "thin",
+        "relevance_score": 60.0,
+        "communication_score": 77.0,
+        "confidence_score": 80.0,
+        "weighted_positive_component": 70.9
+      }
+    ]
+  },
+  "relevance_heavy_weights_report": {
+    "overall_hr_score": 68.0,
+    "weights_used": {
+      "relevance": 0.7,
+      "communication": 0.1,
+      "confidence": 0.1,
+      "consistency": 0.1
+    },
+    "num_questions_answered": 4,
+    "component_averages": {
+      "avg_relevance": 70.0,
+      "avg_communication": 73.9,
+      "avg_confidence": 78.3
+    },
+    "consistency": {
+      "swing_count": 2,
+      "mixed_sentiment_count": 0,
+      "issue_rate": 0.333,
+      "consistency_penalty": 3.3,
+      "findings": [
+        "hr-q02 -> hr-q03: +119.2 (possible inconsistency, not confirmed)",
+        "hr-q03 -> hr-q04: -200.0 (possible inconsistency, not confirmed)"
+      ]
+    },
+    "answer_breakdowns": [
+      {
+        "question_id": "hr-q01",
+        "category": "self_introduction",
+        "relevance_quality": "confident",
+        "relevance_score": 100.0,
+        "communication_score": 87.7,
+        "confidence_score": 100.0,
+        "weighted_positive_component": 98.6
+      },
+      {
+        "question_id": "hr-q02",
+        "category": "career_journey",
+        "relevance_quality": "thin",
+        "relevance_score": 60.0,
+        "communication_score": 55.1,
+        "confidence_score": 33.2,
+        "weighted_positive_component": 56.5
+      },
+      {
+        "question_id": "hr-q03",
+        "category": "strengths_weaknesses",
+        "relevance_quality": "thin",
+        "relevance_score": 60.0,
+        "communication_score": 75.8,
+        "confidence_score": 100.0,
+        "weighted_positive_component": 66.2
+      },
+      {
+        "question_id": "hr-q04",
+        "category": "teamwork_culture_fit",
+        "relevance_quality": "thin",
+        "relevance_score": 60.0,
+        "communication_score": 77.0,
+        "confidence_score": 80.0,
+        "weighted_positive_component": 64.1
+      }
+    ]
+  }
+}

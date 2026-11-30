@@ -1,0 +1,16 @@
+Name: Vikas Patel
+Designation: MERN Stack Developer
+Location: Ahmedabad, India
+Email: vikas.patel@example.com
+Phone: +91-90000-00061
+
+Summary:
+Self-taught developer with 4 years of professional experience, no formal degree.
+
+Skills: React.js, Node.js, MongoDB, Express.js, Docker, AWS
+
+Experience:
+- Senior Developer, WebForge Studio (Jan 2021 - Present)
+Led development of a MERN-based SaaS product used by 200+ businesses.
+- Developer, Freelance (Mar 2020 - Dec 2020)
+Built custom web applications for small business clients.

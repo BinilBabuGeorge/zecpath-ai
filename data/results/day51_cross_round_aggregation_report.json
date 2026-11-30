@@ -1,0 +1,868 @@
+{
+  "cand-A": {
+    "title": "Experienced, strong everywhere",
+    "candidate_id": "cand-A",
+    "role_type": "technical",
+    "experience_level": "experienced",
+    "weight_profile_id": "technical/experienced/v1",
+    "hiring_fit_percentage": 85.1,
+    "recommendation": "selected",
+    "provisional": false,
+    "coverage": 1.0,
+    "automated_decision": "none",
+    "human_review_required": false,
+    "human_review_reasons": [],
+    "integrity_risk_tag": null,
+    "formula": "hiring_fit = sum(score_r x effective_weight_r) over scored rounds; effective_weight_r = adjusted_weight_r / sum(adjusted_weight of scored rounds)",
+    "adjustments": [],
+    "contributions": [
+      {
+        "round_name": "ats",
+        "status": "scored",
+        "score": 82.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.1,
+        "effective_weight": 0.1,
+        "contribution": 8.2,
+        "note": ""
+      },
+      {
+        "round_name": "screening",
+        "status": "scored",
+        "score": 78.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.1,
+        "effective_weight": 0.1,
+        "contribution": 7.8,
+        "note": ""
+      },
+      {
+        "round_name": "hr_interview",
+        "status": "scored",
+        "score": 80.0,
+        "base_weight": 0.2,
+        "adjusted_weight": 0.2,
+        "effective_weight": 0.2,
+        "contribution": 16.0,
+        "note": ""
+      },
+      {
+        "round_name": "technical_interview",
+        "status": "scored",
+        "score": 85.0,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3,
+        "effective_weight": 0.3,
+        "contribution": 25.5,
+        "note": ""
+      },
+      {
+        "round_name": "machine_test",
+        "status": "scored",
+        "score": 92.0,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3,
+        "effective_weight": 0.3,
+        "contribution": 27.6,
+        "note": ""
+      }
+    ],
+    "missing_rounds": [],
+    "not_applicable_rounds": [],
+    "sensitivity": {
+      "ats": 85.44,
+      "screening": 85.89,
+      "hr_interview": 86.37,
+      "technical_interview": 85.14,
+      "machine_test": 82.14
+    },
+    "flags": [],
+    "not_implemented": {
+      "cohort_percentile_normalization": "Needs real cohort data, and would make a candidate's score depend on who else applied.",
+      "calibration_against_hiring_outcomes": "No labelled hiring-outcome data exists; weights and thresholds are reasoned, not fitted.",
+      "aggregate_fairness_analysis": "No disparate-impact analysis of the final score by group has been done.",
+      "live_service_wiring": "Not connected to a database or API; scores are computed from result objects handed in."
+    },
+    "caveats": [
+      "Weights and the 70/50 thresholds are reasoned, not calibrated; no labelled hiring-outcome data exists.",
+      "The recommendation is advice for a person. Nothing here selects or rejects anyone automatically.",
+      "An average can hide disagreement between rounds: read the per-round contributions and the sensitivity, not just the headline.",
+      "A score is only as trustworthy as its weakest round (for example, machine-test results still depend on a sandbox that has not been built).",
+      "The fresher adjustment is a judgement call: it is listed in every score and can be overridden with custom weights.",
+      "Provisional scores (missing rounds) are not comparable with complete ones."
+    ]
+  },
+  "cand-B": {
+    "title": "Fresher: weak resume, strong skills",
+    "candidate_id": "cand-B",
+    "role_type": "technical",
+    "experience_level": "fresher",
+    "weight_profile_id": "technical/fresher/v1",
+    "hiring_fit_percentage": 83.42,
+    "recommendation": "selected",
+    "provisional": false,
+    "coverage": 1.0,
+    "automated_decision": "none",
+    "human_review_required": false,
+    "human_review_reasons": [],
+    "integrity_risk_tag": null,
+    "formula": "hiring_fit = sum(score_r x effective_weight_r) over scored rounds; effective_weight_r = adjusted_weight_r / sum(adjusted_weight of scored rounds)",
+    "adjustments": [
+      "Fresher profile: ats weight x0.5 (limited work history makes resume/experience matching less informative).",
+      "Fresher profile: technical_interview weight x1.15 (skill evidence matters more when there is little work history).",
+      "Fresher profile: machine_test weight x1.15 (skill evidence matters more when there is little work history).",
+      "Weights renormalised to sum to 1."
+    ],
+    "contributions": [
+      {
+        "round_name": "ats",
+        "status": "scored",
+        "score": 35.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.0481,
+        "effective_weight": 0.0481,
+        "contribution": 1.68,
+        "note": ""
+      },
+      {
+        "round_name": "screening",
+        "status": "scored",
+        "score": 80.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.0962,
+        "effective_weight": 0.0962,
+        "contribution": 7.69,
+        "note": ""
+      },
+      {
+        "round_name": "hr_interview",
+        "status": "scored",
+        "score": 78.0,
+        "base_weight": 0.2,
+        "adjusted_weight": 0.1923,
+        "effective_weight": 0.1923,
+        "contribution": 15.0,
+        "note": ""
+      },
+      {
+        "round_name": "technical_interview",
+        "status": "scored",
+        "score": 88.0,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3317,
+        "effective_weight": 0.3317,
+        "contribution": 29.19,
+        "note": ""
+      },
+      {
+        "round_name": "machine_test",
+        "status": "scored",
+        "score": 90.0,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3317,
+        "effective_weight": 0.3317,
+        "contribution": 29.86,
+        "note": ""
+      }
+    ],
+    "missing_rounds": [],
+    "not_applicable_rounds": [],
+    "sensitivity": {
+      "ats": 85.87,
+      "screening": 83.79,
+      "hr_interview": 84.71,
+      "technical_interview": 81.15,
+      "machine_test": 80.16
+    },
+    "flags": [],
+    "not_implemented": {
+      "cohort_percentile_normalization": "Needs real cohort data, and would make a candidate's score depend on who else applied.",
+      "calibration_against_hiring_outcomes": "No labelled hiring-outcome data exists; weights and thresholds are reasoned, not fitted.",
+      "aggregate_fairness_analysis": "No disparate-impact analysis of the final score by group has been done.",
+      "live_service_wiring": "Not connected to a database or API; scores are computed from result objects handed in."
+    },
+    "caveats": [
+      "Weights and the 70/50 thresholds are reasoned, not calibrated; no labelled hiring-outcome data exists.",
+      "The recommendation is advice for a person. Nothing here selects or rejects anyone automatically.",
+      "An average can hide disagreement between rounds: read the per-round contributions and the sensitivity, not just the headline.",
+      "A score is only as trustworthy as its weakest round (for example, machine-test results still depend on a sandbox that has not been built).",
+      "The fresher adjustment is a judgement call: it is listed in every score and can be overridden with custom weights.",
+      "Provisional scores (missing rounds) are not comparable with complete ones."
+    ]
+  },
+  "cand-C": {
+    "title": "Experienced, machine test not taken yet",
+    "candidate_id": "cand-C",
+    "role_type": "technical",
+    "experience_level": "experienced",
+    "weight_profile_id": "technical/experienced/v1",
+    "hiring_fit_percentage": 80.0,
+    "recommendation": "incomplete",
+    "provisional": true,
+    "coverage": 0.7,
+    "automated_decision": "none",
+    "human_review_required": false,
+    "human_review_reasons": [],
+    "integrity_risk_tag": null,
+    "formula": "hiring_fit = sum(score_r x effective_weight_r) over scored rounds; effective_weight_r = adjusted_weight_r / sum(adjusted_weight of scored rounds)",
+    "adjustments": [],
+    "contributions": [
+      {
+        "round_name": "ats",
+        "status": "scored",
+        "score": 80.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.1,
+        "effective_weight": 0.1429,
+        "contribution": 11.43,
+        "note": ""
+      },
+      {
+        "round_name": "screening",
+        "status": "scored",
+        "score": 80.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.1,
+        "effective_weight": 0.1429,
+        "contribution": 11.43,
+        "note": ""
+      },
+      {
+        "round_name": "hr_interview",
+        "status": "scored",
+        "score": 80.0,
+        "base_weight": 0.2,
+        "adjusted_weight": 0.2,
+        "effective_weight": 0.2857,
+        "contribution": 22.86,
+        "note": ""
+      },
+      {
+        "round_name": "technical_interview",
+        "status": "scored",
+        "score": 80.0,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3,
+        "effective_weight": 0.4286,
+        "contribution": 34.29,
+        "note": ""
+      },
+      {
+        "round_name": "machine_test",
+        "status": "missing",
+        "score": null,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3,
+        "effective_weight": 0.0,
+        "contribution": 0.0,
+        "note": ""
+      }
+    ],
+    "missing_rounds": [
+      "machine_test"
+    ],
+    "not_applicable_rounds": [],
+    "sensitivity": {
+      "ats": 80.0,
+      "screening": 80.0,
+      "hr_interview": 80.0,
+      "technical_interview": 80.0
+    },
+    "flags": [
+      {
+        "code": "MISSING_ROUNDS",
+        "message": "Waiting on: machine_test. The fit shown is provisional."
+      }
+    ],
+    "not_implemented": {
+      "cohort_percentile_normalization": "Needs real cohort data, and would make a candidate's score depend on who else applied.",
+      "calibration_against_hiring_outcomes": "No labelled hiring-outcome data exists; weights and thresholds are reasoned, not fitted.",
+      "aggregate_fairness_analysis": "No disparate-impact analysis of the final score by group has been done.",
+      "live_service_wiring": "Not connected to a database or API; scores are computed from result objects handed in."
+    },
+    "caveats": [
+      "Weights and the 70/50 thresholds are reasoned, not calibrated; no labelled hiring-outcome data exists.",
+      "The recommendation is advice for a person. Nothing here selects or rejects anyone automatically.",
+      "An average can hide disagreement between rounds: read the per-round contributions and the sensitivity, not just the headline.",
+      "A score is only as trustworthy as its weakest round (for example, machine-test results still depend on a sandbox that has not been built).",
+      "The fresher adjustment is a judgement call: it is listed in every score and can be overridden with custom weights.",
+      "Provisional scores (missing rounds) are not comparable with complete ones."
+    ]
+  },
+  "cand-D": {
+    "title": "Strong except one round (technical 40)",
+    "candidate_id": "cand-D",
+    "role_type": "technical",
+    "experience_level": "experienced",
+    "weight_profile_id": "technical/experienced/v1",
+    "hiring_fit_percentage": 73.3,
+    "recommendation": "selected",
+    "provisional": false,
+    "coverage": 1.0,
+    "automated_decision": "none",
+    "human_review_required": true,
+    "human_review_reasons": [
+      "Rounds disagree strongly (ats 92 vs technical_interview 40); an average hides that."
+    ],
+    "integrity_risk_tag": null,
+    "formula": "hiring_fit = sum(score_r x effective_weight_r) over scored rounds; effective_weight_r = adjusted_weight_r / sum(adjusted_weight of scored rounds)",
+    "adjustments": [],
+    "contributions": [
+      {
+        "round_name": "ats",
+        "status": "scored",
+        "score": 92.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.1,
+        "effective_weight": 0.1,
+        "contribution": 9.2,
+        "note": ""
+      },
+      {
+        "round_name": "screening",
+        "status": "scored",
+        "score": 90.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.1,
+        "effective_weight": 0.1,
+        "contribution": 9.0,
+        "note": ""
+      },
+      {
+        "round_name": "hr_interview",
+        "status": "scored",
+        "score": 88.0,
+        "base_weight": 0.2,
+        "adjusted_weight": 0.2,
+        "effective_weight": 0.2,
+        "contribution": 17.6,
+        "note": ""
+      },
+      {
+        "round_name": "technical_interview",
+        "status": "scored",
+        "score": 40.0,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3,
+        "effective_weight": 0.3,
+        "contribution": 12.0,
+        "note": ""
+      },
+      {
+        "round_name": "machine_test",
+        "status": "scored",
+        "score": 85.0,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3,
+        "effective_weight": 0.3,
+        "contribution": 25.5,
+        "note": ""
+      }
+    ],
+    "missing_rounds": [],
+    "not_applicable_rounds": [],
+    "sensitivity": {
+      "ats": 71.22,
+      "screening": 71.44,
+      "hr_interview": 69.62,
+      "technical_interview": 87.57,
+      "machine_test": 68.29
+    },
+    "flags": [
+      {
+        "code": "ROUND_DISAGREEMENT",
+        "message": "ats (92) and technical_interview (40) differ by 52 points."
+      }
+    ],
+    "not_implemented": {
+      "cohort_percentile_normalization": "Needs real cohort data, and would make a candidate's score depend on who else applied.",
+      "calibration_against_hiring_outcomes": "No labelled hiring-outcome data exists; weights and thresholds are reasoned, not fitted.",
+      "aggregate_fairness_analysis": "No disparate-impact analysis of the final score by group has been done.",
+      "live_service_wiring": "Not connected to a database or API; scores are computed from result objects handed in."
+    },
+    "caveats": [
+      "Weights and the 70/50 thresholds are reasoned, not calibrated; no labelled hiring-outcome data exists.",
+      "The recommendation is advice for a person. Nothing here selects or rejects anyone automatically.",
+      "An average can hide disagreement between rounds: read the per-round contributions and the sensitivity, not just the headline.",
+      "A score is only as trustworthy as its weakest round (for example, machine-test results still depend on a sandbox that has not been built).",
+      "The fresher adjustment is a judgement call: it is listed in every score and can be overridden with custom weights.",
+      "Provisional scores (missing rounds) are not comparable with complete ones."
+    ]
+  },
+  "cand-E": {
+    "title": "Borderline (all rounds about 71)",
+    "candidate_id": "cand-E",
+    "role_type": "technical",
+    "experience_level": "experienced",
+    "weight_profile_id": "technical/experienced/v1",
+    "hiring_fit_percentage": 71.3,
+    "recommendation": "selected",
+    "provisional": false,
+    "coverage": 1.0,
+    "automated_decision": "none",
+    "human_review_required": true,
+    "human_review_reasons": [
+      "Score is borderline: a small change in any round would change the recommendation."
+    ],
+    "integrity_risk_tag": null,
+    "formula": "hiring_fit = sum(score_r x effective_weight_r) over scored rounds; effective_weight_r = adjusted_weight_r / sum(adjusted_weight of scored rounds)",
+    "adjustments": [],
+    "contributions": [
+      {
+        "round_name": "ats",
+        "status": "scored",
+        "score": 72.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.1,
+        "effective_weight": 0.1,
+        "contribution": 7.2,
+        "note": ""
+      },
+      {
+        "round_name": "screening",
+        "status": "scored",
+        "score": 70.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.1,
+        "effective_weight": 0.1,
+        "contribution": 7.0,
+        "note": ""
+      },
+      {
+        "round_name": "hr_interview",
+        "status": "scored",
+        "score": 71.0,
+        "base_weight": 0.2,
+        "adjusted_weight": 0.2,
+        "effective_weight": 0.2,
+        "contribution": 14.2,
+        "note": ""
+      },
+      {
+        "round_name": "technical_interview",
+        "status": "scored",
+        "score": 71.0,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3,
+        "effective_weight": 0.3,
+        "contribution": 21.3,
+        "note": ""
+      },
+      {
+        "round_name": "machine_test",
+        "status": "scored",
+        "score": 72.0,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3,
+        "effective_weight": 0.3,
+        "contribution": 21.6,
+        "note": ""
+      }
+    ],
+    "missing_rounds": [],
+    "not_applicable_rounds": [],
+    "sensitivity": {
+      "ats": 71.22,
+      "screening": 71.44,
+      "hr_interview": 71.37,
+      "technical_interview": 71.43,
+      "machine_test": 71.0
+    },
+    "flags": [
+      {
+        "code": "BORDERLINE",
+        "message": "Hiring fit 71.3 is within 3 points of a recommendation threshold."
+      }
+    ],
+    "not_implemented": {
+      "cohort_percentile_normalization": "Needs real cohort data, and would make a candidate's score depend on who else applied.",
+      "calibration_against_hiring_outcomes": "No labelled hiring-outcome data exists; weights and thresholds are reasoned, not fitted.",
+      "aggregate_fairness_analysis": "No disparate-impact analysis of the final score by group has been done.",
+      "live_service_wiring": "Not connected to a database or API; scores are computed from result objects handed in."
+    },
+    "caveats": [
+      "Weights and the 70/50 thresholds are reasoned, not calibrated; no labelled hiring-outcome data exists.",
+      "The recommendation is advice for a person. Nothing here selects or rejects anyone automatically.",
+      "An average can hide disagreement between rounds: read the per-round contributions and the sensitivity, not just the headline.",
+      "A score is only as trustworthy as its weakest round (for example, machine-test results still depend on a sandbox that has not been built).",
+      "The fresher adjustment is a judgement call: it is listed in every score and can be overridden with custom weights.",
+      "Provisional scores (missing rounds) are not comparable with complete ones."
+    ]
+  },
+  "cand-F": {
+    "title": "Weak across the board",
+    "candidate_id": "cand-F",
+    "role_type": "technical",
+    "experience_level": "experienced",
+    "weight_profile_id": "technical/experienced/v1",
+    "hiring_fit_percentage": 40.0,
+    "recommendation": "rejected",
+    "provisional": false,
+    "coverage": 1.0,
+    "automated_decision": "none",
+    "human_review_required": true,
+    "human_review_reasons": [
+      "Rejection recommendations are always reviewed by a person; nothing is rejected automatically."
+    ],
+    "integrity_risk_tag": null,
+    "formula": "hiring_fit = sum(score_r x effective_weight_r) over scored rounds; effective_weight_r = adjusted_weight_r / sum(adjusted_weight of scored rounds)",
+    "adjustments": [],
+    "contributions": [
+      {
+        "round_name": "ats",
+        "status": "scored",
+        "score": 45.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.1,
+        "effective_weight": 0.1,
+        "contribution": 4.5,
+        "note": ""
+      },
+      {
+        "round_name": "screening",
+        "status": "scored",
+        "score": 40.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.1,
+        "effective_weight": 0.1,
+        "contribution": 4.0,
+        "note": ""
+      },
+      {
+        "round_name": "hr_interview",
+        "status": "scored",
+        "score": 48.0,
+        "base_weight": 0.2,
+        "adjusted_weight": 0.2,
+        "effective_weight": 0.2,
+        "contribution": 9.6,
+        "note": ""
+      },
+      {
+        "round_name": "technical_interview",
+        "status": "scored",
+        "score": 38.0,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3,
+        "effective_weight": 0.3,
+        "contribution": 11.4,
+        "note": ""
+      },
+      {
+        "round_name": "machine_test",
+        "status": "scored",
+        "score": 35.0,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3,
+        "effective_weight": 0.3,
+        "contribution": 10.5,
+        "note": ""
+      }
+    ],
+    "missing_rounds": [],
+    "not_applicable_rounds": [],
+    "sensitivity": {
+      "ats": 39.44,
+      "screening": 40.0,
+      "hr_interview": 38.0,
+      "technical_interview": 40.86,
+      "machine_test": 42.14
+    },
+    "flags": [],
+    "not_implemented": {
+      "cohort_percentile_normalization": "Needs real cohort data, and would make a candidate's score depend on who else applied.",
+      "calibration_against_hiring_outcomes": "No labelled hiring-outcome data exists; weights and thresholds are reasoned, not fitted.",
+      "aggregate_fairness_analysis": "No disparate-impact analysis of the final score by group has been done.",
+      "live_service_wiring": "Not connected to a database or API; scores are computed from result objects handed in."
+    },
+    "caveats": [
+      "Weights and the 70/50 thresholds are reasoned, not calibrated; no labelled hiring-outcome data exists.",
+      "The recommendation is advice for a person. Nothing here selects or rejects anyone automatically.",
+      "An average can hide disagreement between rounds: read the per-round contributions and the sensitivity, not just the headline.",
+      "A score is only as trustworthy as its weakest round (for example, machine-test results still depend on a sandbox that has not been built).",
+      "The fresher adjustment is a judgement call: it is listed in every score and can be overridden with custom weights.",
+      "Provisional scores (missing rounds) are not comparable with complete ones."
+    ]
+  },
+  "cand-G": {
+    "title": "Strong scores, Day 49 integrity tag HIGH",
+    "candidate_id": "cand-G",
+    "role_type": "technical",
+    "experience_level": "experienced",
+    "weight_profile_id": "technical/experienced/v1",
+    "hiring_fit_percentage": 86.6,
+    "recommendation": "selected",
+    "provisional": false,
+    "coverage": 1.0,
+    "automated_decision": "none",
+    "human_review_required": true,
+    "human_review_reasons": [
+      "Interview integrity tag is HIGH (Day 49): review the session before relying on this score."
+    ],
+    "integrity_risk_tag": "high",
+    "formula": "hiring_fit = sum(score_r x effective_weight_r) over scored rounds; effective_weight_r = adjusted_weight_r / sum(adjusted_weight of scored rounds)",
+    "adjustments": [],
+    "contributions": [
+      {
+        "round_name": "ats",
+        "status": "scored",
+        "score": 85.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.1,
+        "effective_weight": 0.1,
+        "contribution": 8.5,
+        "note": ""
+      },
+      {
+        "round_name": "screening",
+        "status": "scored",
+        "score": 84.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.1,
+        "effective_weight": 0.1,
+        "contribution": 8.4,
+        "note": ""
+      },
+      {
+        "round_name": "hr_interview",
+        "status": "scored",
+        "score": 86.0,
+        "base_weight": 0.2,
+        "adjusted_weight": 0.2,
+        "effective_weight": 0.2,
+        "contribution": 17.2,
+        "note": ""
+      },
+      {
+        "round_name": "technical_interview",
+        "status": "scored",
+        "score": 87.0,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3,
+        "effective_weight": 0.3,
+        "contribution": 26.1,
+        "note": ""
+      },
+      {
+        "round_name": "machine_test",
+        "status": "scored",
+        "score": 88.0,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3,
+        "effective_weight": 0.3,
+        "contribution": 26.4,
+        "note": ""
+      }
+    ],
+    "missing_rounds": [],
+    "not_applicable_rounds": [],
+    "sensitivity": {
+      "ats": 86.78,
+      "screening": 86.89,
+      "hr_interview": 86.75,
+      "technical_interview": 86.43,
+      "machine_test": 86.0
+    },
+    "flags": [
+      {
+        "code": "INTEGRITY_REVIEW",
+        "message": "Interview integrity tag is HIGH (Day 49)."
+      }
+    ],
+    "not_implemented": {
+      "cohort_percentile_normalization": "Needs real cohort data, and would make a candidate's score depend on who else applied.",
+      "calibration_against_hiring_outcomes": "No labelled hiring-outcome data exists; weights and thresholds are reasoned, not fitted.",
+      "aggregate_fairness_analysis": "No disparate-impact analysis of the final score by group has been done.",
+      "live_service_wiring": "Not connected to a database or API; scores are computed from result objects handed in."
+    },
+    "caveats": [
+      "Weights and the 70/50 thresholds are reasoned, not calibrated; no labelled hiring-outcome data exists.",
+      "The recommendation is advice for a person. Nothing here selects or rejects anyone automatically.",
+      "An average can hide disagreement between rounds: read the per-round contributions and the sensitivity, not just the headline.",
+      "A score is only as trustworthy as its weakest round (for example, machine-test results still depend on a sandbox that has not been built).",
+      "The fresher adjustment is a judgement call: it is listed in every score and can be overridden with custom weights.",
+      "Provisional scores (missing rounds) are not comparable with complete ones."
+    ]
+  },
+  "cand-B_profile_comparison": {
+    "fresher_profile": 83.42,
+    "experienced_profile": 80.5
+  },
+  "non_technical_vs_day41": {
+    "day51": 75.35,
+    "day41": 75.35
+  },
+  "cand-H": {
+    "title": "Real earlier-engine result objects via adapters",
+    "candidate_id": "cand-H",
+    "role_type": "technical",
+    "experience_level": "experienced",
+    "weight_profile_id": "technical/experienced/v1",
+    "hiring_fit_percentage": 89.5,
+    "recommendation": "incomplete",
+    "provisional": true,
+    "coverage": 0.5,
+    "automated_decision": "none",
+    "human_review_required": true,
+    "human_review_reasons": [
+      "Interview integrity tag is MEDIUM (Day 49): review the session before relying on this score."
+    ],
+    "integrity_risk_tag": "medium",
+    "formula": "hiring_fit = sum(score_r x effective_weight_r) over scored rounds; effective_weight_r = adjusted_weight_r / sum(adjusted_weight of scored rounds)",
+    "adjustments": [],
+    "contributions": [
+      {
+        "round_name": "ats",
+        "status": "scored",
+        "score": 78.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.1,
+        "effective_weight": 0.2,
+        "contribution": 15.6,
+        "note": "ATS role category: tech"
+      },
+      {
+        "round_name": "screening",
+        "status": "scored",
+        "score": 74.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.1,
+        "effective_weight": 0.2,
+        "contribution": 14.8,
+        "note": "3 screening answer(s) scored"
+      },
+      {
+        "round_name": "hr_interview",
+        "status": "missing",
+        "score": null,
+        "base_weight": 0.2,
+        "adjusted_weight": 0.2,
+        "effective_weight": 0.0,
+        "contribution": 0.0,
+        "note": "HR interview had no answered questions (its 0.0 is not a real score)."
+      },
+      {
+        "round_name": "technical_interview",
+        "status": "missing",
+        "score": null,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3,
+        "effective_weight": 0.0,
+        "contribution": 0.0,
+        "note": "Technical interview had no scoreable answers (its 0.0 is not a real score)."
+      },
+      {
+        "round_name": "machine_test",
+        "status": "scored",
+        "score": 98.5,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3,
+        "effective_weight": 0.6,
+        "contribution": 59.1,
+        "note": "difficulty-weighted over 1 task(s)"
+      }
+    ],
+    "missing_rounds": [
+      "hr_interview",
+      "technical_interview"
+    ],
+    "not_applicable_rounds": [],
+    "sensitivity": {
+      "ats": 92.37,
+      "screening": 93.37,
+      "machine_test": 76.0
+    },
+    "flags": [
+      {
+        "code": "MISSING_ROUNDS",
+        "message": "Waiting on: hr_interview, technical_interview. The fit shown is provisional."
+      },
+      {
+        "code": "INTEGRITY_REVIEW",
+        "message": "Interview integrity tag is MEDIUM (Day 49)."
+      }
+    ],
+    "not_implemented": {
+      "cohort_percentile_normalization": "Needs real cohort data, and would make a candidate's score depend on who else applied.",
+      "calibration_against_hiring_outcomes": "No labelled hiring-outcome data exists; weights and thresholds are reasoned, not fitted.",
+      "aggregate_fairness_analysis": "No disparate-impact analysis of the final score by group has been done.",
+      "live_service_wiring": "Not connected to a database or API; scores are computed from result objects handed in."
+    },
+    "caveats": [
+      "Weights and the 70/50 thresholds are reasoned, not calibrated; no labelled hiring-outcome data exists.",
+      "The recommendation is advice for a person. Nothing here selects or rejects anyone automatically.",
+      "An average can hide disagreement between rounds: read the per-round contributions and the sensitivity, not just the headline.",
+      "A score is only as trustworthy as its weakest round (for example, machine-test results still depend on a sandbox that has not been built).",
+      "The fresher adjustment is a judgement call: it is listed in every score and can be overridden with custom weights.",
+      "Provisional scores (missing rounds) are not comparable with complete ones."
+    ]
+  },
+  "ranking": {
+    "ranked": [
+      {
+        "rank": 1,
+        "candidate_id": "cand-G",
+        "hiring_fit_percentage": 86.6,
+        "recommendation": "selected",
+        "experience_level": "experienced",
+        "human_review_required": true,
+        "integrity_risk_tag": "high"
+      },
+      {
+        "rank": 2,
+        "candidate_id": "cand-A",
+        "hiring_fit_percentage": 85.1,
+        "recommendation": "selected",
+        "experience_level": "experienced",
+        "human_review_required": false,
+        "integrity_risk_tag": null
+      },
+      {
+        "rank": 3,
+        "candidate_id": "cand-B",
+        "hiring_fit_percentage": 83.42,
+        "recommendation": "selected",
+        "experience_level": "fresher",
+        "human_review_required": false,
+        "integrity_risk_tag": null
+      },
+      {
+        "rank": 4,
+        "candidate_id": "cand-D",
+        "hiring_fit_percentage": 73.3,
+        "recommendation": "selected",
+        "experience_level": "experienced",
+        "human_review_required": true,
+        "integrity_risk_tag": null
+      },
+      {
+        "rank": 5,
+        "candidate_id": "cand-E",
+        "hiring_fit_percentage": 71.3,
+        "recommendation": "selected",
+        "experience_level": "experienced",
+        "human_review_required": true,
+        "integrity_risk_tag": null
+      },
+      {
+        "rank": 6,
+        "candidate_id": "cand-F",
+        "hiring_fit_percentage": 40.0,
+        "recommendation": "rejected",
+        "experience_level": "experienced",
+        "human_review_required": true,
+        "integrity_risk_tag": null
+      }
+    ],
+    "not_comparable": [
+      {
+        "candidate_id": "cand-C",
+        "reason": "incomplete (waiting on: machine_test)"
+      },
+      {
+        "candidate_id": "cand-H",
+        "reason": "incomplete (waiting on: hr_interview, technical_interview)"
+      }
+    ]
+  }
+}

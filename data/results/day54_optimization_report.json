@@ -1,0 +1,755 @@
+{
+  "intent": {
+    "before": {
+      "n": 52,
+      "correct": 25,
+      "accuracy": 0.4808,
+      "accuracy_ci_95": [
+        0.351,
+        0.613
+      ],
+      "confusion": {
+        "ok": {
+          "ok": 6,
+          "vague": 27,
+          "off_topic": 0,
+          "missing": 0
+        },
+        "vague": {
+          "ok": 0,
+          "vague": 16,
+          "off_topic": 0,
+          "missing": 0
+        },
+        "off_topic": {
+          "ok": 0,
+          "vague": 0,
+          "off_topic": 2,
+          "missing": 0
+        },
+        "missing": {
+          "ok": 0,
+          "vague": 0,
+          "off_topic": 0,
+          "missing": 1
+        }
+      },
+      "per_class": {
+        "ok": {
+          "precision": 1.0,
+          "recall": 0.182,
+          "f1": 0.308,
+          "support": 33,
+          "false_positives": 0,
+          "false_negatives": 27
+        },
+        "vague": {
+          "precision": 0.372,
+          "recall": 1.0,
+          "f1": 0.542,
+          "support": 16,
+          "false_positives": 27,
+          "false_negatives": 0
+        },
+        "off_topic": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "missing": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      },
+      "errors": [
+        {
+          "id": "e01",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "e02",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "e03",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "e04",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "e05",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "e06",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "e07",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "e08",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "e09",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "e10",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "e11",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "e12",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "e13",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "e14",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "e15",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "e16",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "l01",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "l02",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "l03",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "l04",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "l05",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "l06",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "l07",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "l09",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "l10",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "l11",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "l12",
+          "true": "ok",
+          "predicted": "vague"
+        }
+      ]
+    },
+    "after": {
+      "n": 52,
+      "correct": 49,
+      "accuracy": 0.9423,
+      "accuracy_ci_95": [
+        0.844,
+        0.98
+      ],
+      "confusion": {
+        "ok": {
+          "ok": 31,
+          "vague": 2,
+          "off_topic": 0,
+          "missing": 0
+        },
+        "vague": {
+          "ok": 1,
+          "vague": 15,
+          "off_topic": 0,
+          "missing": 0
+        },
+        "off_topic": {
+          "ok": 0,
+          "vague": 0,
+          "off_topic": 2,
+          "missing": 0
+        },
+        "missing": {
+          "ok": 0,
+          "vague": 0,
+          "off_topic": 0,
+          "missing": 1
+        }
+      },
+      "per_class": {
+        "ok": {
+          "precision": 0.969,
+          "recall": 0.939,
+          "f1": 0.954,
+          "support": 33,
+          "false_positives": 1,
+          "false_negatives": 2
+        },
+        "vague": {
+          "precision": 0.882,
+          "recall": 0.938,
+          "f1": 0.909,
+          "support": 16,
+          "false_positives": 2,
+          "false_negatives": 1
+        },
+        "off_topic": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "missing": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      },
+      "errors": [
+        {
+          "id": "e15",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "e16",
+          "true": "ok",
+          "predicted": "vague"
+        },
+        {
+          "id": "l25",
+          "true": "vague",
+          "predicted": "ok"
+        }
+      ]
+    },
+    "comparison": {
+      "fixed": [
+        "e01",
+        "e02",
+        "e03",
+        "e04",
+        "e05",
+        "e06",
+        "e07",
+        "e08",
+        "e09",
+        "e10",
+        "e11",
+        "e12",
+        "e13",
+        "e14",
+        "l01",
+        "l02",
+        "l03",
+        "l04",
+        "l05",
+        "l06",
+        "l07",
+        "l09",
+        "l10",
+        "l11",
+        "l12"
+      ],
+      "newly_broken": [
+        "l25"
+      ],
+      "still_wrong": [
+        "e15",
+        "e16"
+      ],
+      "still_right": 24,
+      "net_change": 24
+    },
+    "by_group": {
+      "gap_education_abbreviation": {
+        "n": 14,
+        "before_correct": 0,
+        "after_correct": 14
+      },
+      "hard_known_remaining": {
+        "n": 2,
+        "before_correct": 0,
+        "after_correct": 0
+      },
+      "control_already_ok": {
+        "n": 7,
+        "before_correct": 7,
+        "after_correct": 7
+      },
+      "negative_hedge": {
+        "n": 6,
+        "before_correct": 6,
+        "after_correct": 6
+      },
+      "negative_non_answer": {
+        "n": 9,
+        "before_correct": 9,
+        "after_correct": 9
+      },
+      "negative_wrong_category": {
+        "n": 2,
+        "before_correct": 2,
+        "after_correct": 2
+      },
+      "gap_location_bare_place": {
+        "n": 11,
+        "before_correct": 0,
+        "after_correct": 11
+      },
+      "known_tradeoff": {
+        "n": 1,
+        "before_correct": 1,
+        "after_correct": 0
+      }
+    },
+    "residual_errors": [
+      {
+        "id": "e15",
+        "text": "BE Mechanical",
+        "category": "education",
+        "group": "hard_known_remaining",
+        "expected": "ok",
+        "got": "vague"
+      },
+      {
+        "id": "e16",
+        "text": "B.A English",
+        "category": "education",
+        "group": "hard_known_remaining",
+        "expected": "ok",
+        "got": "vague"
+      },
+      {
+        "id": "l25",
+        "text": "Banana",
+        "category": "location",
+        "group": "known_tradeoff",
+        "expected": "vague",
+        "got": "ok"
+      }
+    ]
+  },
+  "ats_thresholds": {
+    "tech": {
+      "n": 7,
+      "current": {
+        "shortlist": 47.0,
+        "review": 25.0
+      },
+      "current_correct": 5,
+      "best_correct": 5,
+      "plateau_size": 78,
+      "grid_size": 895,
+      "shortlist_window": [
+        47.0,
+        49.0
+      ],
+      "current_inside_window": true,
+      "leave_one_out": {
+        "n": 7,
+        "in_sample_accuracy": 0.7143,
+        "leave_one_out_accuracy": 0.4286,
+        "optimism": 0.2857,
+        "leave_one_out_ci_95": [
+          0.158,
+          0.75
+        ]
+      },
+      "recommendation": "no change: the current cutoff already achieves the best attainable accuracy; but it is supported only inside a narrow window and leave-one-out accuracy is much lower than in-sample, so treat it as PROVISIONAL until more labelled pairs exist"
+    },
+    "business": {
+      "n": 5,
+      "current": {
+        "shortlist": 55.0,
+        "review": 25.0
+      },
+      "current_correct": 5,
+      "best_correct": 5,
+      "plateau_size": 771,
+      "grid_size": 895,
+      "shortlist_window": [
+        35.0,
+        61.0
+      ],
+      "current_inside_window": true,
+      "leave_one_out": {
+        "n": 5,
+        "in_sample_accuracy": 1.0,
+        "leave_one_out_accuracy": 1.0,
+        "optimism": 0.0,
+        "leave_one_out_ci_95": [
+          0.566,
+          1.0
+        ]
+      },
+      "recommendation": "no change: any cutoff in a wide range is equally supported (the five pairs separate trivially), so the data cannot refine it"
+    }
+  },
+  "consistency": {
+    "properties": [
+      {
+        "name": "monotone_in_each_round",
+        "description": "Raising any single round's score never lowers the Hiring Fit.",
+        "passed": true,
+        "cases_checked": 4860,
+        "counterexample": null
+      },
+      {
+        "name": "equal_scores_give_that_score",
+        "description": "If every round scores v, the Hiring Fit is v (profile weights must not invent or lose points).",
+        "passed": true,
+        "cases_checked": 44,
+        "counterexample": null
+      },
+      {
+        "name": "round_order_does_not_matter",
+        "description": "The order in which round results are supplied does not change the result.",
+        "passed": true,
+        "cases_checked": 60,
+        "counterexample": null
+      },
+      {
+        "name": "scale_conversion_is_exact",
+        "description": "A score given on a 0-10 or 0-1 scale gives the same Hiring Fit as the equivalent 0-100 score.",
+        "passed": true,
+        "cases_checked": 22,
+        "counterexample": null
+      },
+      {
+        "name": "fit_between_lowest_and_highest_round",
+        "description": "The Hiring Fit lies between the lowest and the highest scored round.",
+        "passed": true,
+        "cases_checked": 972,
+        "counterexample": null
+      },
+      {
+        "name": "day51_and_day52_bands_agree",
+        "description": "Day 52's score band always equals Day 51's recommendation for a complete candidate.",
+        "passed": true,
+        "cases_checked": 972,
+        "counterexample": null
+      },
+      {
+        "name": "selected_never_carries_a_review_reason",
+        "description": "A SELECTED decision never coexists with an unresolved review reason or a MEDIUM/HIGH integrity tag.",
+        "passed": true,
+        "cases_checked": 3888,
+        "counterexample": null
+      },
+      {
+        "name": "ats_alignment_is_monotone_bounded_zone_preserving",
+        "description": "The ATS alignment never reorders candidates, stays within 0-100, and keeps every ATS zone in the matching aggregate band.",
+        "passed": true,
+        "cases_checked": 1604,
+        "counterexample": null
+      }
+    ],
+    "cases_checked": 12422,
+    "threshold_registry": [
+      {
+        "name": "selected_threshold",
+        "value": 70.0,
+        "location": "cross_round_aggregation_engine",
+        "meaning": "Hiring Fit at/above this is recommended for selection"
+      },
+      {
+        "name": "hold_threshold",
+        "value": 50.0,
+        "location": "cross_round_aggregation_engine",
+        "meaning": "Hiring Fit below this is recommended for rejection"
+      },
+      {
+        "name": "borderline_margin",
+        "value": 3.0,
+        "location": "cross_round_aggregation_engine",
+        "meaning": "Within this of a threshold -> human review"
+      },
+      {
+        "name": "disagreement_spread",
+        "value": 35.0,
+        "location": "cross_round_aggregation_engine",
+        "meaning": "Round scores this far apart -> human review"
+      },
+      {
+        "name": "critical_floor_technical_round",
+        "value": 40.0,
+        "location": "final_recommendation_engine",
+        "meaning": "A skill round below this blocks selection"
+      },
+      {
+        "name": "critical_floor_hr_round_nontech",
+        "value": 40.0,
+        "location": "final_recommendation_engine",
+        "meaning": "HR round below this blocks selection (non-technical)"
+      },
+      {
+        "name": "min_select_confidence",
+        "value": 55.0,
+        "location": "final_recommendation_engine",
+        "meaning": "Confidence below this blocks selection"
+      },
+      {
+        "name": "min_reject_confidence",
+        "value": 50.0,
+        "location": "final_recommendation_engine",
+        "meaning": "Confidence below this turns a rejection into a review"
+      },
+      {
+        "name": "auto_min_confidence",
+        "value": 75.0,
+        "location": "final_recommendation_engine",
+        "meaning": "Confidence needed for auto-advance"
+      },
+      {
+        "name": "strength_min",
+        "value": 75.0,
+        "location": "hiring_report_generator",
+        "meaning": "A score at/above this is reported as a strength"
+      },
+      {
+        "name": "weakness_max",
+        "value": 50.0,
+        "location": "hiring_report_generator",
+        "meaning": "A score below this is reported as a weakness"
+      },
+      {
+        "name": "ats_shortlist_tech",
+        "value": 47.0,
+        "location": "ranking_engine",
+        "meaning": "RAW ATS score for SHORTLIST (tech)"
+      },
+      {
+        "name": "ats_shortlist_business",
+        "value": 55.0,
+        "location": "ranking_engine",
+        "meaning": "RAW ATS score for SHORTLIST (business)"
+      },
+      {
+        "name": "ats_review",
+        "value": 25.0,
+        "location": "ranking_engine",
+        "meaning": "RAW ATS score for REVIEW"
+      },
+      {
+        "name": "ats_skill_floor",
+        "value": 10.0,
+        "location": "ranking_engine",
+        "meaning": "ATS skill match below this is an automatic REJECT"
+      }
+    ],
+    "relationships": [
+      {
+        "statement": "hold threshold is below the selection threshold",
+        "holds": true,
+        "detail": "50 < 70",
+        "finding": ""
+      },
+      {
+        "statement": "Day 52 policy defaults equal Day 51's thresholds",
+        "holds": true,
+        "detail": "(70, 50) vs (70, 50)",
+        "finding": ""
+      },
+      {
+        "statement": "a reported 'strength' scores at least as high as a selection",
+        "holds": true,
+        "detail": "75 >= 70",
+        "finding": ""
+      },
+      {
+        "statement": "a reported 'weakness' is exactly a below-hold score",
+        "holds": true,
+        "detail": "50 == 50",
+        "finding": ""
+      },
+      {
+        "statement": "every critical-round floor sits below the hold threshold",
+        "holds": true,
+        "detail": "floors [40.0] < 50",
+        "finding": ""
+      },
+      {
+        "statement": "borderline margins around the two thresholds do not overlap",
+        "holds": true,
+        "detail": "2 x 3 < 20",
+        "finding": ""
+      },
+      {
+        "statement": "the ATS review cutoff is below its shortlist cutoff (every category)",
+        "holds": true,
+        "detail": "review < shortlist for each category",
+        "finding": ""
+      },
+      {
+        "statement": "the ATS shortlist cutoff is on the SAME scale as the selection threshold",
+        "holds": false,
+        "detail": "raw ATS shortlist 47 vs aggregate selection 70",
+        "finding": "FINDING (fixed, opt-in): the raw ATS score is on a compressed scale, so an ATS shortlist never reaches the aggregate's selection bar. Use ats_scale='zone_aligned' (scoring_calibration.align_ats_score)."
+      },
+      {
+        "statement": "rejecting needs at least as much confidence as selecting (Day 52's own stated rationale)",
+        "holds": false,
+        "detail": "min_reject_confidence 50 vs min_select_confidence 55",
+        "finding": "FINDING (not changed; existing tests pin it): Day 52 says shaky evidence must never be enough to recommend rejection because a wrong rejection costs more, yet the rejection floor (50) is BELOW the selection floor (55). Recommended: DecisionPolicy(min_reject_confidence=60)."
+      }
+    ],
+    "ats_scale": {
+      "pairs": 12,
+      "raw_agreement": 6,
+      "aligned_agreement": 10,
+      "human_shortlisted": 4,
+      "raw_reach_70": 0,
+      "aligned_reach_70": 4,
+      "aggregate_effect": [
+        {
+          "raw_ats": 50.2,
+          "fit_raw_scale": 77.02,
+          "fit_aligned_scale": 79.18,
+          "disagreement_flag_raw": false,
+          "disagreement_flag_aligned": false
+        },
+        {
+          "raw_ats": 53.1,
+          "fit_raw_scale": 77.31,
+          "fit_aligned_scale": 79.34,
+          "disagreement_flag_raw": false,
+          "disagreement_flag_aligned": false
+        },
+        {
+          "raw_ats": 49.5,
+          "fit_raw_scale": 76.95,
+          "fit_aligned_scale": 79.14,
+          "disagreement_flag_raw": false,
+          "disagreement_flag_aligned": false
+        },
+        {
+          "raw_ats": 61.5,
+          "fit_raw_scale": 78.15,
+          "fit_aligned_scale": 79.43,
+          "disagreement_flag_raw": false,
+          "disagreement_flag_aligned": false
+        }
+      ]
+    },
+    "reject_confidence_floor_50_to_60": {
+      "original_day52_candidates": 9,
+      "original_changed": [],
+      "extra_constructed_candidates": 1,
+      "extra_changed": [
+        {
+          "candidate": "K",
+          "from": "rejected",
+          "to": "hold_review",
+          "confidence": 53.2
+        }
+      ]
+    }
+  },
+  "speed": {
+    "ats_batch": {
+      "pairs": 64,
+      "legacy_ms_median": 420.8,
+      "optimised_ms_median": 109.7,
+      "speedup": 3.84,
+      "bit_identical_results": true,
+      "per_pair_ms_before": 6.58,
+      "per_pair_ms_after": 1.71
+    },
+    "day51_53_pipeline_ms_per_candidate": 1.32,
+    "note": "Timings are machine-dependent; the speed-up ratio and the bit-identical check are what matter."
+  },
+  "summary": {
+    "intent_accuracy": {
+      "before": "25/52",
+      "after": "49/52"
+    },
+    "ats_thresholds": "no change (best attainable already achieved); tech cutoff provisional",
+    "ats_scale_agreement_with_human_zones": {
+      "raw": "6/12",
+      "zone_aligned": "10/12"
+    },
+    "properties": "8 hold over 12422 cases",
+    "speedup_ats_batch": 3.84,
+    "files_changed": [
+      "parsers/answer_intent_engine.py",
+      "parsers/semantic_matcher.py",
+      "parsers/cross_round_aggregation_engine.py",
+      "tests/test_day30_false_rejection_fix.py"
+    ],
+    "files_added": [
+      "parsers/evaluation_harness.py",
+      "parsers/scoring_calibration.py",
+      "parsers/consistency_audit.py"
+    ]
+  }
+}

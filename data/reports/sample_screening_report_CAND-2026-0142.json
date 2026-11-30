@@ -1,0 +1,80 @@
+{
+  "candidate_id": "CAND-2026-0142",
+  "job_role": "MERN Stack Developer",
+  "generated_at": "2026-09-07T05:13:13+00:00",
+  "total_score": 70.7,
+  "communication_strength_score": 78.6,
+  "key_answers": [
+    {
+      "turn_id": "t000",
+      "category": "introduction",
+      "quality": "ok",
+      "weighted_total": 47.3,
+      "raw_text_preview": "Hi, I'm a developer with three years of experience, mostly working on React and Node.js. I really enjoy building things."
+    },
+    {
+      "turn_id": "t001",
+      "category": "experience",
+      "quality": "ok",
+      "weighted_total": 91.0,
+      "raw_text_preview": "Um, I think I've been working for around eight years now, probably, you know."
+    },
+    {
+      "turn_id": "t002",
+      "category": "skills",
+      "quality": "ok",
+      "weighted_total": 100.0,
+      "raw_text_preview": "I've used Docker quite a bit for containerizing our services."
+    },
+    {
+      "turn_id": "t003",
+      "category": "salary",
+      "quality": "ok",
+      "weighted_total": 76.0,
+      "raw_text_preview": "I'm expecting a good package, it's negotiable."
+    },
+    {
+      "turn_id": "t004",
+      "category": "availability",
+      "quality": "ok",
+      "weighted_total": 100.0,
+      "raw_text_preview": "My notice period is immediate."
+    },
+    {
+      "turn_id": "t005",
+      "category": "education",
+      "quality": "missing",
+      "weighted_total": 10.0,
+      "raw_text_preview": ""
+    }
+  ],
+  "strengths": [
+    "Strong, complete answer on 'experience' (score 91.0/100).",
+    "Strong, complete answer on 'skills' (score 100.0/100).",
+    "Strong, complete answer on 'availability' (score 100.0/100).",
+    "Positive overall sentiment expressed during screening (avg score 16.1)."
+  ],
+  "risks": [
+    "Weak answer on 'introduction' (score 47.3/100, quality=ok).",
+    "Experience-years mismatch across answers ['t000', 't001']: values [3.0, 8.0] disagree by more than 1.0 year(s)."
+  ],
+  "missing_data": [
+    "'salary' (t003): Salary-relevant answer, but amount/unit could not be confidently parsed (e.g. no lakh/LPA/k unit stated) -- documented gap, not a guess.",
+    "No answer given for 'education' (t005)."
+  ],
+  "highlights": {
+    "salary_expectation": [],
+    "availability": [
+      {
+        "amount": 0,
+        "unit": "days",
+        "immediate": true
+      }
+    ],
+    "confirmed_skills": [
+      "Node.js",
+      "React.js",
+      "Docker"
+    ]
+  }
+}

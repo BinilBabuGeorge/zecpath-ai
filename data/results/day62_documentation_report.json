@@ -1,0 +1,18 @@
+{
+  "as_of": "2026-11-20",
+  "python_files": 82,
+  "catalogued_modules": 82,
+  "uncatalogued": [],
+  "stale_entries": [],
+  "test_files": 73,
+  "test_functions": 1693,
+  "docs_in_repo": 75,
+  "prd_groups": 21,
+  "handbook_words": 9569,
+  "diagrams": [
+    "day62_architecture.png",
+    "day62_candidate_workflow.png",
+    "day62_scoring_flow.png",
+    "day62_request_lifecycle.png"
+  ]
+}

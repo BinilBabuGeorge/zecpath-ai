@@ -1,0 +1,29 @@
+Job Title: MERN Stack Developer
+Department: Engineering
+Location: Bengaluru (Hybrid)
+Experience Required: 2-4 years
+Employment Type: Full-time
+
+About the Role:
+We are looking for a MERN Stack Developer to build and scale our core product APIs and frontend.
+
+Required Skills:
+- Strong proficiency in React.js and Node.js
+- Experience with MongoDB and Express.js
+- Familiarity with REST API design
+- Working knowledge of Git and CI/CD pipelines
+
+Good to Have:
+- TypeScript experience
+- Docker/Kubernetes exposure
+
+Education:
+- B.Tech/B.E. in Computer Science or related field
+
+Responsibilities:
+- Design and implement REST APIs
+- Build reusable React components
+- Collaborate with product and design teams
+- Participate in code reviews
+
+Salary Range: Rs 8,00,000 - Rs 14,00,000 per annum

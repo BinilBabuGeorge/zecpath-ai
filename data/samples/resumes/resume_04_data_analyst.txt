@@ -1,0 +1,22 @@
+Name: Karthik Iyer
+Designation: Data Analyst
+Location: Chennai, India
+Email: karthik.iyer@example.com
+Phone: +91-90000-00004
+
+Summary:
+2.5 years analyzing business data to drive product decisions.
+
+Skills: SQL, Python, Power BI, Excel, Statistics, Data Visualization, Pandas
+
+Experience:
+- Data Analyst, Finlytics Corp (Feb 2023 - Present)
+  Built dashboards tracking KPIs for 5 business units.
+- Business Analyst Intern, Quantify Analytics (Jan 2022 - Dec 2022)
+  Automated monthly reporting, saving 10 hours/week.
+
+Education:
+- B.Sc in Statistics, Loyola College Chennai, 2022
+
+Certifications:
+- Google Data Analytics Certificate (2022)

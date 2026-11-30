@@ -1,0 +1,25 @@
+{
+  "description": "Day 30 manual review set. Each item is a (category, text, human_expected_quality) triple, human-labeled by reading the answer as a recruiter would -- not generated to match any particular engine output. Categories use Day 22's canonical CATEGORIES names. Quality values match Day 25's AnswerQuality: ok, vague, off_topic, missing.",
+  "cases": [
+    {"id": "c01", "category": "experience", "text": "5 years", "human_expected_quality": "ok", "note": "Short but complete factual answer -- a real screening call is full of these."},
+    {"id": "c02", "category": "experience", "text": "Two years", "human_expected_quality": "ok", "note": "Same as c01, word-form number."},
+    {"id": "c03", "category": "notice_period", "text": "Immediately", "human_expected_quality": "ok", "note": "Single-word but unambiguous, complete answer."},
+    {"id": "c04", "category": "salary", "text": "Ten lakhs", "human_expected_quality": "ok", "note": "Complete salary figure, just short."},
+    {"id": "c05", "category": "education", "text": "B.Tech CSE", "human_expected_quality": "ok", "note": "Complete, standard abbreviation for a real qualification."},
+    {"id": "c06", "category": "notice_period", "text": "Thirty days", "human_expected_quality": "ok", "note": "Complete duration answer."},
+    {"id": "c07", "category": "location", "text": "Bengaluru", "human_expected_quality": "ok", "note": "A bare city name is a complete, correct answer to a location question -- known engine gap, no gazetteer available."},
+    {"id": "c08", "category": "skills", "text": "React and Node", "human_expected_quality": "ok", "note": "Sanity check -- already correctly OK before Day 30."},
+    {"id": "c09", "category": "notice_period", "text": "No notice period", "human_expected_quality": "ok", "note": "Sanity check -- already correctly OK before Day 30."},
+    {"id": "c10", "category": "salary", "text": "maybe", "human_expected_quality": "vague", "note": "Genuine hedge -- must remain vague after the fix."},
+    {"id": "c11", "category": "experience", "text": "not sure", "human_expected_quality": "vague", "note": "Genuine hedge -- must remain vague after the fix."},
+    {"id": "c12", "category": "salary", "text": "dunno", "human_expected_quality": "vague", "note": "Genuine hedge -- must remain vague after the fix."},
+    {"id": "c13", "category": "salary", "text": "I'm not really sure, maybe around that range I guess.", "human_expected_quality": "vague", "note": "Longer hedge, sanity check."},
+    {"id": "c14", "category": "location", "text": "My current CTC is around twelve lakhs.", "human_expected_quality": "off_topic", "note": "Sanity check -- salary content when location was asked."},
+    {"id": "c15", "category": "experience", "text": "", "human_expected_quality": "missing", "note": "Silence -- sanity check."},
+    {"id": "c16", "category": "introduction", "text": "Hi, I'm a full stack developer with about three years of experience, mostly working on React and Node.js.", "human_expected_quality": "ok", "note": "Substantial answer, sanity check."},
+    {"id": "c17", "category": "education", "text": "I completed my B.Tech in Computer Science from a college in Pune.", "human_expected_quality": "ok", "note": "Substantial answer, sanity check."},
+    {"id": "c18", "category": "skills", "text": "Docker", "human_expected_quality": "ok", "note": "Single recognized skill term -- should be OK via category-signal path."},
+    {"id": "c19", "category": "notice_period", "text": "Remote", "human_expected_quality": "vague", "note": "A single confident-sounding word that is NOT actually a valid answer to a notice-period question -- tests that the fix doesn't overcorrect into accepting ANY short word."},
+    {"id": "c20", "category": "salary", "text": "8", "human_expected_quality": "ok", "note": "Bare digit -- still a real (if minimal) answer to a salary question."}
+  ]
+}

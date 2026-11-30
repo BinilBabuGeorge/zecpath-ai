@@ -1,0 +1,208 @@
+{
+  "sweep": {
+    "before": {
+      "cases": 80,
+      "passed": 49,
+      "failed": 31,
+      "by_status": {
+        "ok": 38,
+        "rejected_cleanly": 11,
+        "bad_output": 21,
+        "crash": 7,
+        "silently_accepted": 3
+      },
+      "by_area": {
+        "ats": {
+          "cases": 12,
+          "failed": 0
+        },
+        "experience": {
+          "cases": 8,
+          "failed": 4
+        },
+        "upload": {
+          "cases": 5,
+          "failed": 3
+        },
+        "screening": {
+          "cases": 14,
+          "failed": 4
+        },
+        "hr": {
+          "cases": 8,
+          "failed": 2
+        },
+        "technical": {
+          "cases": 9,
+          "failed": 2
+        },
+        "aggregation": {
+          "cases": 8,
+          "failed": 0
+        },
+        "service": {
+          "cases": 16,
+          "failed": 16
+        }
+      }
+    },
+    "after": {
+      "cases": 80,
+      "passed": 80,
+      "failed": 0,
+      "by_status": {
+        "ok": 62,
+        "rejected_cleanly": 18
+      },
+      "by_area": {
+        "ats": {
+          "cases": 12,
+          "failed": 0
+        },
+        "experience": {
+          "cases": 8,
+          "failed": 0
+        },
+        "upload": {
+          "cases": 5,
+          "failed": 0
+        },
+        "screening": {
+          "cases": 14,
+          "failed": 0
+        },
+        "hr": {
+          "cases": 8,
+          "failed": 0
+        },
+        "technical": {
+          "cases": 9,
+          "failed": 0
+        },
+        "aggregation": {
+          "cases": 8,
+          "failed": 0
+        },
+        "service": {
+          "cases": 16,
+          "failed": 0
+        }
+      }
+    }
+  },
+  "fixes": {
+    "before": {
+      "years_for_2019_to_2022": 0.0,
+      "years_end_before_start": -1.1,
+      "years_job_starting_2031": -4.2,
+      "years_career_from_1900": 126.8,
+      "hr_score_six_yes_answers": 73.3,
+      "hr_score_six_good_answers": 76.3,
+      "screening_score_digit_strings": 60.7,
+      "silent_call_ended_early": false,
+      "silent_call_turns_before_it_stopped": 21,
+      "rich_introductions_flagged_off_topic_of_3": 2,
+      "technical_phrasing": {
+        "rubric_phrases": 56.8,
+        "correct_paraphrase": 43.5,
+        "keyword_salad": 53.0,
+        "wrong_but_confident": 42.5
+      },
+      "ats_score_heading_Skills": 50.8,
+      "ats_score_heading_Technical_Skills": 15.0,
+      "zone_when_job_description_has_no_requirements": "reject",
+      "ats_rejected_candidate_fit_raw_and_aligned": [
+        69.0,
+        74.5
+      ],
+      "ats_rejected_candidate_outcome_raw_and_aligned": [
+        "hold_review",
+        "selected"
+      ]
+    },
+    "after": {
+      "years_for_2019_to_2022": 3.0,
+      "years_end_before_start": 0.0,
+      "years_job_starting_2031": 0.0,
+      "years_career_from_1900": 0.0,
+      "hr_score_six_yes_answers": 33.8,
+      "hr_score_six_good_answers": 76.3,
+      "screening_score_digit_strings": 44.8,
+      "silent_call_ended_early": true,
+      "silent_call_turns_before_it_stopped": 6,
+      "rich_introductions_flagged_off_topic_of_3": 0,
+      "technical_phrasing": {
+        "rubric_phrases": 56.8,
+        "correct_paraphrase": 43.5,
+        "keyword_salad": 40.8,
+        "wrong_but_confident": 42.5
+      },
+      "ats_score_heading_Skills": 50.8,
+      "ats_score_heading_Technical_Skills": 50.8,
+      "zone_when_job_description_has_no_requirements": "review",
+      "ats_rejected_candidate_fit_raw_and_aligned": [
+        69.0,
+        74.5
+      ],
+      "ats_rejected_candidate_outcome_raw_and_aligned": [
+        "hold_review",
+        "hold_review"
+      ]
+    }
+  },
+  "api": {
+    "fuzz_payloads": 60,
+    "well_formed": 60,
+    "deterministic": true
+  },
+  "journeys": [
+    {
+      "id": "S1",
+      "outcome": "hold_review",
+      "outcome_aligned": "hold_review",
+      "turns": 8
+    },
+    {
+      "id": "S2",
+      "outcome": "hold_review",
+      "outcome_aligned": "hold_review",
+      "turns": 8
+    },
+    {
+      "id": "S3",
+      "outcome": "hold_review",
+      "outcome_aligned": "hold_review",
+      "turns": 12
+    },
+    {
+      "id": "S4",
+      "outcome": "hold_review",
+      "outcome_aligned": "hold_review",
+      "turns": 8
+    },
+    {
+      "id": "S5",
+      "outcome": "hold_review",
+      "outcome_aligned": "hold_review",
+      "turns": 12
+    },
+    {
+      "id": "S6",
+      "outcome": "hold_review",
+      "outcome_aligned": "hold_review",
+      "turns": 9
+    },
+    {
+      "id": "S7",
+      "outcome": "selected",
+      "outcome_aligned": "selected",
+      "turns": 9
+    },
+    {
+      "id": "S8",
+      "outcome": "hold_review",
+      "outcome_aligned": "hold_review",
+      "turns": 11
+    }
+  ]
+}

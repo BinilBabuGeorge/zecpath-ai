@@ -1,0 +1,47 @@
+{
+  "jobId": "JOB-0002",
+  "jobTitle": "Sales Executive",
+  "jobTitleOriginal": "Sales Executive",
+  "department": "Sales",
+  "location": "Delhi (On-site)",
+  "employmentType": "full-time",
+  "experienceRequired": {
+    "minYears": 1.0,
+    "maxYears": 3.0
+  },
+  "requiredSkills": [
+    {
+      "name": "Strong communication and negotiation skills",
+      "category": "domain"
+    },
+    {
+      "name": "Experience with CRM tools (Salesforce preferred)",
+      "category": "domain"
+    },
+    {
+      "name": "Cold calling and lead generation experience",
+      "category": "domain"
+    }
+  ],
+  "niceToHaveSkills": [
+    {
+      "name": "Prior experience in retail/distribution sales",
+      "category": "domain"
+    }
+  ],
+  "educationRequired": {
+    "degree": "Bachelor's degree in any discipline (BBA preferred)",
+    "mandatory": false
+  },
+  "responsibilities": [
+    "Identify and pursue new business opportunities",
+    "Maintain and grow existing client relationships",
+    "Meet monthly and quarterly sales targets",
+    "Maintain accurate CRM records"
+  ],
+  "salaryRange": {
+    "min": 400000,
+    "max": 700000,
+    "currency": "INR"
+  }
+}

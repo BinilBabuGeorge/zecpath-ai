@@ -1,0 +1,258 @@
+{
+  "overall_accuracy_pct": 50.0,
+  "total_pairs": 12,
+  "correct": 6,
+  "confusion_matrix": {
+    "SHORTLIST": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 3
+    },
+    "REVIEW": {
+      "tp": 4,
+      "fp": 6,
+      "fn": 0
+    },
+    "REJECT": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 3
+    }
+  },
+  "metrics_by_zone": {
+    "SHORTLIST": {
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4
+    },
+    "REVIEW": {
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.571
+    },
+    "REJECT": {
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4
+    }
+  },
+  "accuracy_by_category": {
+    "tech": {
+      "correct": 3,
+      "total": 7,
+      "pct": 42.9
+    },
+    "non-tech": {
+      "correct": 3,
+      "total": 5,
+      "pct": 60.0
+    }
+  },
+  "accuracy_by_experience_level": {
+    "mid": {
+      "correct": 5,
+      "total": 9,
+      "pct": 55.6
+    },
+    "fresher": {
+      "correct": 1,
+      "total": 1,
+      "pct": 100.0
+    },
+    "senior": {
+      "correct": 0,
+      "total": 2,
+      "pct": 0.0
+    }
+  },
+  "mismatches": [
+    {
+      "resume_id": "resume_01_mern_developer",
+      "jd_id": "jd_01_mern_developer",
+      "category": "tech",
+      "experience_level": "mid",
+      "expected_zone": "SHORTLIST",
+      "ai_zone": "REVIEW",
+      "overall_score": 50.1,
+      "manual_reasoning": "8/10 required skills present incl. MongoDB via certification, 3y experience sits inside the 2-4y band, CS degree matches. Clear, direct match.",
+      "ai_explanation": "Role category: 'tech'. Strongest contributor: skill_match (80.0/100, contributing 28.0 points)."
+    },
+    {
+      "resume_id": "resume_11_python_backend_dev",
+      "jd_id": "jd_01_mern_developer",
+      "category": "tech",
+      "experience_level": "mid",
+      "expected_zone": "REJECT",
+      "ai_zone": "REVIEW",
+      "overall_score": 34.9,
+      "manual_reasoning": "Entirely different stack (Python/Django/PostgreSQL vs Node/React/MongoDB) -- zero of the core required skills present.",
+      "ai_explanation": "Role category: 'tech'. Strongest contributor: experience (47.0/100, contributing 14.1 points)."
+    },
+    {
+      "resume_id": "resume_16_senior_backend_lead",
+      "jd_id": "jd_03_frontend_engineer_mern",
+      "category": "tech",
+      "experience_level": "senior",
+      "expected_zone": "SHORTLIST",
+      "ai_zone": "REVIEW",
+      "overall_score": 53.1,
+      "manual_reasoning": "6.5y, all required MERN skills plus TypeScript/Docker as bonus items, well within the 3-5y band. Strong senior match.",
+      "ai_explanation": "Role category: 'tech'. Strongest contributor: skill_match (77.8/100, contributing 27.2 points)."
+    },
+    {
+      "resume_id": "resume_16_senior_backend_lead",
+      "jd_id": "jd_01_mern_developer",
+      "category": "tech",
+      "experience_level": "senior",
+      "expected_zone": "SHORTLIST",
+      "ai_zone": "REVIEW",
+      "overall_score": 49.5,
+      "manual_reasoning": "Role-adaptability check: candidate is overqualified in years (6.5y vs a 2-4y band) but has every required skill. More experience should not disqualify a candidate -- this tests whether the engine unfairly penalizes seniority against a junior-scoped JD.",
+      "ai_explanation": "Role category: 'tech'. Strongest contributor: skill_match (70.0/100, contributing 24.5 points)."
+    },
+    {
+      "resume_id": "resume_05_hr_executive",
+      "jd_id": "jd_02_sales_executive",
+      "category": "non-tech",
+      "experience_level": "mid",
+      "expected_zone": "REJECT",
+      "ai_zone": "REVIEW",
+      "overall_score": 27.7,
+      "manual_reasoning": "Different business function entirely -- recruitment/onboarding/payroll skills don't transfer to a sales quota-carrying role.",
+      "ai_explanation": "Role category: 'business'. Strongest contributor: experience (40.7/100, contributing 14.2 points)."
+    },
+    {
+      "resume_id": "resume_08_digital_marketer",
+      "jd_id": "jd_04_business_development_executive",
+      "category": "non-tech",
+      "experience_level": "mid",
+      "expected_zone": "REJECT",
+      "ai_zone": "REVIEW",
+      "overall_score": 25.5,
+      "manual_reasoning": "Marketing/campaign skillset (SEO, paid ads, analytics) doesn't map to direct B2B sales negotiation and cold-outreach requirements.",
+      "ai_explanation": "Role category: 'business'. Strongest contributor: education (86.5/100, contributing 13.0 points)."
+    }
+  ],
+  "all_rows": [
+    {
+      "resume_id": "resume_01_mern_developer",
+      "jd_id": "jd_01_mern_developer",
+      "category": "tech",
+      "experience_level": "mid",
+      "expected_zone": "SHORTLIST",
+      "ai_zone": "REVIEW",
+      "match": false,
+      "overall_score": 50.1
+    },
+    {
+      "resume_id": "resume_11_python_backend_dev",
+      "jd_id": "jd_01_mern_developer",
+      "category": "tech",
+      "experience_level": "mid",
+      "expected_zone": "REJECT",
+      "ai_zone": "REVIEW",
+      "match": false,
+      "overall_score": 34.9
+    },
+    {
+      "resume_id": "resume_12_partial_mern_match",
+      "jd_id": "jd_01_mern_developer",
+      "category": "tech",
+      "experience_level": "mid",
+      "expected_zone": "REVIEW",
+      "ai_zone": "REVIEW",
+      "match": true,
+      "overall_score": 46.6
+    },
+    {
+      "resume_id": "resume_13_fresher_no_experience",
+      "jd_id": "jd_01_mern_developer",
+      "category": "tech",
+      "experience_level": "fresher",
+      "expected_zone": "REVIEW",
+      "ai_zone": "REVIEW",
+      "match": true,
+      "overall_score": 29.5
+    },
+    {
+      "resume_id": "resume_16_senior_backend_lead",
+      "jd_id": "jd_03_frontend_engineer_mern",
+      "category": "tech",
+      "experience_level": "senior",
+      "expected_zone": "SHORTLIST",
+      "ai_zone": "REVIEW",
+      "match": false,
+      "overall_score": 53.1
+    },
+    {
+      "resume_id": "resume_01_mern_developer",
+      "jd_id": "jd_03_frontend_engineer_mern",
+      "category": "tech",
+      "experience_level": "mid",
+      "expected_zone": "REVIEW",
+      "ai_zone": "REVIEW",
+      "match": true,
+      "overall_score": 54.9
+    },
+    {
+      "resume_id": "resume_16_senior_backend_lead",
+      "jd_id": "jd_01_mern_developer",
+      "category": "tech",
+      "experience_level": "senior",
+      "expected_zone": "SHORTLIST",
+      "ai_zone": "REVIEW",
+      "match": false,
+      "overall_score": 49.5
+    },
+    {
+      "resume_id": "resume_03_sales_executive",
+      "jd_id": "jd_02_sales_executive",
+      "category": "non-tech",
+      "experience_level": "mid",
+      "expected_zone": "SHORTLIST",
+      "ai_zone": "SHORTLIST",
+      "match": true,
+      "overall_score": 61.5
+    },
+    {
+      "resume_id": "resume_05_hr_executive",
+      "jd_id": "jd_02_sales_executive",
+      "category": "non-tech",
+      "experience_level": "mid",
+      "expected_zone": "REJECT",
+      "ai_zone": "REVIEW",
+      "match": false,
+      "overall_score": 27.7
+    },
+    {
+      "resume_id": "resume_09_accountant",
+      "jd_id": "jd_02_sales_executive",
+      "category": "non-tech",
+      "experience_level": "mid",
+      "expected_zone": "REJECT",
+      "ai_zone": "REJECT",
+      "match": true,
+      "overall_score": 20.6
+    },
+    {
+      "resume_id": "resume_10_customer_support",
+      "jd_id": "jd_04_business_development_executive",
+      "category": "non-tech",
+      "experience_level": "mid",
+      "expected_zone": "REVIEW",
+      "ai_zone": "REVIEW",
+      "match": true,
+      "overall_score": 25.3
+    },
+    {
+      "resume_id": "resume_08_digital_marketer",
+      "jd_id": "jd_04_business_development_executive",
+      "category": "non-tech",
+      "experience_level": "mid",
+      "expected_zone": "REJECT",
+      "ai_zone": "REVIEW",
+      "match": false,
+      "overall_score": 25.5
+    }
+  ]
+}

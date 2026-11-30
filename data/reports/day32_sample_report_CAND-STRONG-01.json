@@ -1,0 +1,91 @@
+{
+  "candidate_id": "CAND-STRONG-01",
+  "job_role": "MERN Stack Developer",
+  "generated_at": "2026-09-14T06:14:07+00:00",
+  "total_score": 89.9,
+  "communication_strength_score": 100.0,
+  "key_answers": [
+    {
+      "turn_id": null,
+      "category": "introduction",
+      "quality": "ok",
+      "weighted_total": 100.0,
+      "raw_text_preview": "Hi, I'm a developer based in Pune with three years of experience."
+    },
+    {
+      "turn_id": null,
+      "category": "education",
+      "quality": "ok",
+      "weighted_total": 100.0,
+      "raw_text_preview": "I completed my B.Tech in Computer Science from a college in Pune."
+    },
+    {
+      "turn_id": null,
+      "category": "experience",
+      "quality": "ok",
+      "weighted_total": 100.0,
+      "raw_text_preview": "I have three years of experience with React and Node.js."
+    },
+    {
+      "turn_id": null,
+      "category": "skills",
+      "quality": "ok",
+      "weighted_total": 100.0,
+      "raw_text_preview": "I have used Docker and Kubernetes quite a bit."
+    },
+    {
+      "turn_id": null,
+      "category": "location",
+      "quality": "ok",
+      "weighted_total": 100.0,
+      "raw_text_preview": "I'm currently based in Bengaluru and open to relocating."
+    },
+    {
+      "turn_id": null,
+      "category": "salary",
+      "quality": "ok",
+      "weighted_total": 100.0,
+      "raw_text_preview": "My current CTC is around eight lakhs and I am expecting more."
+    },
+    {
+      "turn_id": null,
+      "category": "availability",
+      "quality": "ok",
+      "weighted_total": 100.0,
+      "raw_text_preview": "My notice period is immediate, I can join within a few days."
+    }
+  ],
+  "strengths": [
+    "Strong, complete answer on 'education' (score 100.0/100).",
+    "Strong, complete answer on 'skills' (score 100.0/100).",
+    "Strong, complete answer on 'location' (score 100.0/100).",
+    "Strong, complete answer on 'salary' (score 100.0/100).",
+    "Strong, complete answer on 'availability' (score 100.0/100).",
+    "No hesitation or uncertainty markers detected across the call.",
+    "No consistency conflicts detected across the candidate's answers."
+  ],
+  "risks": [],
+  "missing_data": [],
+  "highlights": {
+    "salary_expectation": [
+      {
+        "amount": 8,
+        "unit": "lakhs_per_annum",
+        "raw": "eight lakhs"
+      }
+    ],
+    "availability": [
+      {
+        "amount": 0,
+        "unit": "days",
+        "immediate": true
+      }
+    ],
+    "confirmed_skills": [
+      "Node.js",
+      "React.js",
+      "Docker",
+      "Kubernetes"
+    ]
+  }
+}

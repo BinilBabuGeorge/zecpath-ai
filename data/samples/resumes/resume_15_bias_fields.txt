@@ -1,0 +1,26 @@
+Name: Rohan Malhotra
+Gender: Male
+Date of Birth: 14 March 1997
+Marital Status: Single
+Religion: Hindu
+Nationality: Indian
+Father's Name: Suresh Malhotra
+Photo: attached
+Designation: MERN Stack Developer
+Location: Pune, India
+Email: rohan.malhotra@example.com
+Phone: +91-90000-00099
+
+Summary:
+2.8 years building full-stack web applications using MongoDB, Express, React and Node.js.
+
+Skills: React.js, Node.js, Express.js, MongoDB, REST APIs, Git, JavaScript (ES6+)
+
+Experience:
+- Full Stack Developer, Skyline Softtech (Feb 2023 - Present)
+  Built REST APIs and React front-ends for an internal logistics dashboard.
+- Software Engineer Intern, Skyline Softtech (Aug 2022 - Jan 2023)
+  Assisted with MongoDB schema design and Express route handlers.
+
+Education:
+- B.Tech in Computer Science, Pune Institute of Computer Technology, 2022

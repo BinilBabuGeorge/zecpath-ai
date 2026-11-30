@@ -1,0 +1,101 @@
+{
+  "strong_candidate": {
+    "combined_overall_score": 77.4,
+    "performance_band": "Good",
+    "hr_score": 85.2,
+    "aptitude_score": 59.3,
+    "strengths": [
+      {
+        "component": "relevance",
+        "score": 80.0,
+        "note": "Demonstrated strong answer relevance (80.0/100)."
+      },
+      {
+        "component": "confidence",
+        "score": 100.0,
+        "note": "Demonstrated strong confidence (100.0/100)."
+      }
+    ],
+    "weaknesses": [],
+    "cultural_fit": {
+      "score": 94.5,
+      "band": "positive indicator",
+      "note": "Teamwork/culture-fit response scored 94.5/100 -- a positive signal, though based on a single question and not a full culture-fit assessment."
+    },
+    "risk_flags": []
+  },
+  "weak_candidate": {
+    "combined_overall_score": 43.2,
+    "performance_band": "Weak",
+    "hr_score": 58.3,
+    "aptitude_score": 8.0,
+    "strengths": [
+      {
+        "component": "confidence",
+        "score": 80.3,
+        "note": "Demonstrated strong confidence (80.3/100)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "component": "aptitude",
+        "score": 8.0,
+        "note": "Showed weak aptitude / logical reasoning (8.0/100) -- worth probing further."
+      }
+    ],
+    "cultural_fit": {
+      "score": 66.3,
+      "band": "neutral",
+      "note": "Teamwork/culture-fit response scored 66.3/100 -- no strong signal either way."
+    },
+    "risk_flags": [
+      {
+        "label": "Vague or missing answer content",
+        "detail": "1 answer(s) rated vague/missing on relevance: hr-q02."
+      },
+      {
+        "label": "Possible response inconsistency",
+        "detail": "3 finding(s) flagged (not confirmed contradictions): hr-q01 -> hr-q02: -100.0 (possible inconsistency, not confirmed); hr-q02 -> hr-q03: -100.0 (possible inconsistency, not confirmed); hr-q03 -> hr-q04: +100.0 (possible inconsistency, not confirmed)"
+      },
+      {
+        "label": "Weak logical reasoning performance",
+        "detail": "Overall aptitude score: 8.0/100 (reasoning avg 8.0, situational avg 8.0)."
+      }
+    ]
+  },
+  "mixed_candidate": {
+    "combined_overall_score": 61.6,
+    "performance_band": "Moderate",
+    "hr_score": 71.9,
+    "aptitude_score": 37.7,
+    "strengths": [
+      {
+        "component": "confidence",
+        "score": 85.3,
+        "note": "Demonstrated strong confidence (85.3/100)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "component": "aptitude",
+        "score": 37.7,
+        "note": "Showed weak aptitude / logical reasoning (37.7/100) -- worth probing further."
+      }
+    ],
+    "cultural_fit": {
+      "score": 94.1,
+      "band": "positive indicator",
+      "note": "Teamwork/culture-fit response scored 94.1/100 -- a positive signal, though based on a single question and not a full culture-fit assessment."
+    },
+    "risk_flags": [
+      {
+        "label": "Possible response inconsistency",
+        "detail": "1 finding(s) flagged (not confirmed contradictions): hr-q01 -> hr-q02: -45.5 (possible inconsistency, not confirmed)"
+      },
+      {
+        "label": "Weak logical reasoning performance",
+        "detail": "Overall aptitude score: 37.7/100 (reasoning avg 31.2, situational avg 44.2)."
+      }
+    ]
+  }
+}

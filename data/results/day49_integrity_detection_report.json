@@ -1,0 +1,229 @@
+{
+  "scenario_a_clean": {
+    "title": "A. Clean candidate (one 0.9s notification blip)",
+    "risk_tag": "clear",
+    "risk_points": 0,
+    "risk_meaning": "No integrity indicators observed in the signals this system can see (not proof none exist).",
+    "human_review_required": false,
+    "automated_action": "none",
+    "scoring_impact": "none",
+    "signals": {
+      "away_event_count": 0,
+      "tab_switch_count": 0,
+      "window_blur_count": 0,
+      "ignored_blips": 1,
+      "total_away_seconds": 0,
+      "longest_away_seconds": 0.0,
+      "session_duration_seconds": 313.0,
+      "away_fraction": 0.0,
+      "away_events_per_question": {}
+    },
+    "flags": [],
+    "alerts": [],
+    "not_implemented": {
+      "external_voice_detection": "Requires audio analysis; no audio pipeline exists, and it would also capture bystanders' voices.",
+      "repeated_looking_away": "Requires camera / computer vision; same biometric, consent and fairness blockers as Day 48's camera signals.",
+      "secondary_device_or_mobile_usage": "Not observable from browser events; a second device is invisible to this system."
+    },
+    "caveats": [
+      "Focus loss is not proof of cheating: notifications, OS dialogs, assistive technology, second monitors, and browser or network problems can all cause it.",
+      "Browser events can be blocked or spoofed, and a second device is invisible here: a CLEAR tag is not an integrity guarantee.",
+      "Thresholds are reasoned, not calibrated -- no labelled malpractice data exists in this project.",
+      "Candidates must be told monitoring is active before the interview starts; consent capture does not exist yet (Day 43 finding).",
+      "This tag must be reviewed by a person and must not be used as an automatic rejection or score adjustment."
+    ]
+  },
+  "scenario_b_distracted": {
+    "title": "B. Honest but distracted (two short mid-question switches)",
+    "risk_tag": "low",
+    "risk_points": 1,
+    "risk_meaning": "Minor indicators, consistent with ordinary distraction. No action suggested.",
+    "human_review_required": false,
+    "automated_action": "none",
+    "scoring_impact": "none",
+    "signals": {
+      "away_event_count": 2,
+      "tab_switch_count": 2,
+      "window_blur_count": 0,
+      "ignored_blips": 0,
+      "total_away_seconds": 10.0,
+      "longest_away_seconds": 6.0,
+      "session_duration_seconds": 313.0,
+      "away_fraction": 0.032,
+      "away_events_per_question": {
+        "hr-q02": 1,
+        "hr-q05": 1
+      }
+    },
+    "flags": [
+      {
+        "code": "FREQUENT_FOCUS_LOSS",
+        "category": "threshold",
+        "points": 1,
+        "explanation": "The interview window lost focus 2 times (2 tab switch(es), 0 window-focus loss(es)).",
+        "evidence": {
+          "away_event_count": 2,
+          "tab_switch_count": 2,
+          "window_blur_count": 0
+        }
+      }
+    ],
+    "alerts": [],
+    "not_implemented": {
+      "external_voice_detection": "Requires audio analysis; no audio pipeline exists, and it would also capture bystanders' voices.",
+      "repeated_looking_away": "Requires camera / computer vision; same biometric, consent and fairness blockers as Day 48's camera signals.",
+      "secondary_device_or_mobile_usage": "Not observable from browser events; a second device is invisible to this system."
+    },
+    "caveats": [
+      "Focus loss is not proof of cheating: notifications, OS dialogs, assistive technology, second monitors, and browser or network problems can all cause it.",
+      "Browser events can be blocked or spoofed, and a second device is invisible here: a CLEAR tag is not an integrity guarantee.",
+      "Thresholds are reasoned, not calibrated -- no labelled malpractice data exists in this project.",
+      "Candidates must be told monitoring is active before the interview starts; consent capture does not exist yet (Day 43 finding).",
+      "This tag must be reviewed by a person and must not be used as an automatic rejection or score adjustment."
+    ]
+  },
+  "scenario_c_lookup": {
+    "title": "C. Lookup behaviour (leaves right after two questions, returns just before answering)",
+    "risk_tag": "high",
+    "risk_points": 10,
+    "risk_meaning": "Human review required before any decision relies on this interview.",
+    "human_review_required": true,
+    "automated_action": "none",
+    "scoring_impact": "none",
+    "signals": {
+      "away_event_count": 2,
+      "tab_switch_count": 2,
+      "window_blur_count": 0,
+      "ignored_blips": 0,
+      "total_away_seconds": 255.2,
+      "longest_away_seconds": 133.1,
+      "session_duration_seconds": 480.0,
+      "away_fraction": 0.532,
+      "away_events_per_question": {
+        "hr-q03": 1,
+        "hr-q05": 1
+      }
+    },
+    "flags": [
+      {
+        "code": "FREQUENT_FOCUS_LOSS",
+        "category": "threshold",
+        "points": 1,
+        "explanation": "The interview window lost focus 2 times (2 tab switch(es), 0 window-focus loss(es)).",
+        "evidence": {
+          "away_event_count": 2,
+          "tab_switch_count": 2,
+          "window_blur_count": 0
+        }
+      },
+      {
+        "code": "SIGNIFICANT_AWAY_TIME",
+        "category": "threshold",
+        "points": 2,
+        "explanation": "The candidate was away from the interview window for 53% of the session.",
+        "evidence": {
+          "total_away_seconds": 255.2,
+          "away_fraction": 0.532
+        }
+      },
+      {
+        "code": "LONG_SINGLE_ABSENCE",
+        "category": "threshold",
+        "points": 2,
+        "explanation": "One absence from the interview window lasted 133s.",
+        "evidence": {
+          "longest_away_seconds": 133.1
+        }
+      },
+      {
+        "code": "QUESTION_LOOKUP_PATTERN",
+        "category": "pattern",
+        "points": 3,
+        "explanation": "On 2 questions the candidate left the window right after the question appeared and returned just before answering.",
+        "evidence": {
+          "question_ids": [
+            "hr-q03",
+            "hr-q05"
+          ]
+        }
+      },
+      {
+        "code": "LATENCY_CORROBORATION",
+        "category": "corroboration",
+        "points": 2,
+        "explanation": "Unusually long response time coincided with a focus loss on 2 question(s).",
+        "evidence": {
+          "question_ids": [
+            "hr-q03",
+            "hr-q05"
+          ]
+        }
+      }
+    ],
+    "alerts": [],
+    "not_implemented": {
+      "external_voice_detection": "Requires audio analysis; no audio pipeline exists, and it would also capture bystanders' voices.",
+      "repeated_looking_away": "Requires camera / computer vision; same biometric, consent and fairness blockers as Day 48's camera signals.",
+      "secondary_device_or_mobile_usage": "Not observable from browser events; a second device is invisible to this system."
+    },
+    "caveats": [
+      "Focus loss is not proof of cheating: notifications, OS dialogs, assistive technology, second monitors, and browser or network problems can all cause it.",
+      "Browser events can be blocked or spoofed, and a second device is invisible here: a CLEAR tag is not an integrity guarantee.",
+      "Thresholds are reasoned, not calibrated -- no labelled malpractice data exists in this project.",
+      "Candidates must be told monitoring is active before the interview starts; consent capture does not exist yet (Day 43 finding).",
+      "This tag must be reviewed by a person and must not be used as an automatic rejection or score adjustment."
+    ]
+  },
+  "scenario_d_slow_only": {
+    "title": "D. Slow answer only (huge latency spike, no browser events)",
+    "risk_tag": "clear",
+    "risk_points": 0,
+    "risk_meaning": "No integrity indicators observed in the signals this system can see (not proof none exist).",
+    "human_review_required": false,
+    "automated_action": "none",
+    "scoring_impact": "none",
+    "signals": {
+      "away_event_count": 0,
+      "tab_switch_count": 0,
+      "window_blur_count": 0,
+      "ignored_blips": 0,
+      "total_away_seconds": 0,
+      "longest_away_seconds": 0.0,
+      "session_duration_seconds": 515.0,
+      "away_fraction": 0.0,
+      "away_events_per_question": {}
+    },
+    "flags": [],
+    "alerts": [],
+    "not_implemented": {
+      "external_voice_detection": "Requires audio analysis; no audio pipeline exists, and it would also capture bystanders' voices.",
+      "repeated_looking_away": "Requires camera / computer vision; same biometric, consent and fairness blockers as Day 48's camera signals.",
+      "secondary_device_or_mobile_usage": "Not observable from browser events; a second device is invisible to this system."
+    },
+    "caveats": [
+      "Focus loss is not proof of cheating: notifications, OS dialogs, assistive technology, second monitors, and browser or network problems can all cause it.",
+      "Browser events can be blocked or spoofed, and a second device is invisible here: a CLEAR tag is not an integrity guarantee.",
+      "Thresholds are reasoned, not calibrated -- no labelled malpractice data exists in this project.",
+      "Candidates must be told monitoring is active before the interview starts; consent capture does not exist yet (Day 43 finding).",
+      "This tag must be reviewed by a person and must not be used as an automatic rejection or score adjustment."
+    ]
+  },
+  "scenario_c_realtime_alerts": [
+    {
+      "level": "notice",
+      "trigger": "away_event_count",
+      "timestamp": 236.1,
+      "candidate_message": "We noticed this interview window lost focus. Please keep this window in the foreground for the rest of the interview.",
+      "internal_note": "Notice shown to candidate after focus loss #1.",
+      "away_event_count": 1
+    },
+    {
+      "level": "warning",
+      "trigger": "away_event_count",
+      "timestamp": 436.1,
+      "candidate_message": "Reminder: leaving the interview window may be recorded and reviewed by the hiring team. Please stay on this window until the interview is finished.",
+      "internal_note": "Warning shown to candidate after focus loss #2.",
+      "away_event_count": 2
+    }
+  ]
+}

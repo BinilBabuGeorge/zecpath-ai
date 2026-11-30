@@ -1,0 +1,82 @@
+[
+  {
+    "line": "Name: Aditya Verma",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Designation: Machine Learning Engineer",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Location: Hyderabad, India",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Email: aditya.verma@example.com",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Phone: +91-90000-00013",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Summary:",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "ML engineer with 3 years building recommendation and NLP systems.",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Python, PyTorch, scikit-learn, SQL, Docker, MLflow",
+    "predicted": "Skills",
+    "method": "heading"
+  },
+  {
+    "line": "- ML Engineer, VectorSpace AI (Mar 2022 - Present)",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "Built a product recommendation model improving click-through rate by 14%.",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "- Data Science Intern, Insight Analytica (Jun 2021 - Feb 2022)",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "Trained a churn prediction model for a subscription business.",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "- Resume Section Classifier: Built a rule + NLP hybrid classifier to tag resume text blocks (personal project, open source).",
+    "predicted": "Projects",
+    "method": "heading"
+  },
+  {
+    "line": "- Movie Recommender: Collaborative filtering system trained on 1M+ ratings, deployed as a Flask API.",
+    "predicted": "Projects",
+    "method": "heading"
+  },
+  {
+    "line": "- M.Tech in Artificial Intelligence, IIIT Hyderabad, 2021",
+    "predicted": "Education",
+    "method": "heading"
+  },
+  {
+    "line": "- TensorFlow Developer Certificate (2022)",
+    "predicted": "Certifications",
+    "method": "heading"
+  }
+]

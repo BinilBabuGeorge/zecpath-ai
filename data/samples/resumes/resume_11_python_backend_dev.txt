@@ -1,0 +1,22 @@
+Name: Nikhil Bhat
+Designation: Backend Developer
+Location: Pune, India
+Email: nikhil.bhat@example.com
+Phone: +91-90000-00050
+
+Summary:
+3 years building backend services in Python.
+
+Skills: Python, Django, PostgreSQL, Celery, Redis, REST APIs, Docker
+
+Experience:
+- Backend Developer, ServerStack Solutions (Feb 2022 - Present)
+  Built REST APIs serving internal dashboards using Django REST Framework.
+- Junior Developer, CodeWorks (Jan 2021 - Jan 2022)
+  Maintained Django admin tooling for internal operations teams.
+
+Education:
+- B.Tech in Computer Science, PES University, 2021
+
+Certifications:
+- Django Developer Certificate (2022)

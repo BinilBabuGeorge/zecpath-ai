@@ -1,0 +1,17 @@
+Rahul Mehta
+Designation: UI/UX Designer
+Location: Pune, India
+Email: rahul.mehta@example.com
+Phone: +91-90000-00002
+Summary:
+4+ years designing mobile and web interfaces for consumer apps.
+Skills: Figma, Adobe XD, Sketch, Wireframing, User Research, Prototyping, Design Systems
+Experience:
+Senior UI/UX Designer, PixelCraft Studio (Jan 2022 - Present)
+Redesigned onboarding flow, improving activation rate by 18%.
+UI Designer, AppNest Labs (Aug 2019 - Dec 2021)
+Created design system used across 6 product teams.
+Education:
+B.Des in Communication Design, NID Ahmedabad, 2019
+Certifications:
+Google UX Design Professional Certificate (2021)

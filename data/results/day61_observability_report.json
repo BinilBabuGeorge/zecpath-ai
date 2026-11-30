@@ -1,0 +1,238 @@
+{
+  "events": {
+    "total": 478,
+    "api_request": 239,
+    "model_output": 229,
+    "error": 10
+  },
+  "privacy": {
+    "input_strings": 120,
+    "slices_checked": 360,
+    "slices_found_in_logs": 0,
+    "schema_valid": 478,
+    "schema_total": 478,
+    "guard_refusals": [
+      [
+        "forbidden key",
+        true
+      ],
+      [
+        "unlisted field",
+        true
+      ],
+      [
+        "free text in an allowed field",
+        true
+      ]
+    ]
+  },
+  "metrics": {
+    "series_overflowed": {},
+    "p95_hist_ms": 24.651,
+    "p95_exact_ms": 21.178
+  },
+  "overhead": {
+    "direct_ms": 8.912,
+    "observed_ms": 9.701,
+    "overhead_ms": 0.79
+  },
+  "dashboards": {
+    "dashboards": 5,
+    "panels": 27
+  },
+  "alerts": {
+    "baseline": {
+      "shortlist_share": 0.156,
+      "human_review_share": 0.675,
+      "bad_call_share": 0.3
+    },
+    "normal_days": [
+      {
+        "seed": 1,
+        "requests": 34579,
+        "false_positives": []
+      },
+      {
+        "seed": 2,
+        "requests": 34564,
+        "false_positives": []
+      },
+      {
+        "seed": 3,
+        "requests": 34650,
+        "false_positives": []
+      }
+    ],
+    "incidents": [
+      {
+        "incident": "latency_regression (ATS 15x slower for 30 min)",
+        "expected": [
+          "A03"
+        ],
+        "fired": [
+          "A03"
+        ],
+        "detected": true,
+        "delay_minutes": 11.0,
+        "unexpected": [],
+        "unexpected_pages": []
+      },
+      {
+        "incident": "server_error_burst (15% server errors for 10 min)",
+        "expected": [
+          "A01"
+        ],
+        "fired": [
+          "A01"
+        ],
+        "detected": true,
+        "delay_minutes": 8.0,
+        "unexpected": [],
+        "unexpected_pages": []
+      },
+      {
+        "incident": "client_error_spike (50% bad requests for 30 min)",
+        "expected": [
+          "A04"
+        ],
+        "fired": [
+          "A04"
+        ],
+        "detected": true,
+        "delay_minutes": 12.0,
+        "unexpected": [],
+        "unexpected_pages": []
+      },
+      {
+        "incident": "score_drift (ATS scores +18 points from hour 4)",
+        "expected": [
+          "A06"
+        ],
+        "fired": [
+          "A06"
+        ],
+        "detected": true,
+        "delay_minutes": 61.0,
+        "unexpected": [],
+        "unexpected_pages": []
+      },
+      {
+        "incident": "outage (no traffic for 20 min)",
+        "expected": [
+          "A11"
+        ],
+        "fired": [
+          "A11"
+        ],
+        "detected": true,
+        "delay_minutes": 14.0,
+        "unexpected": [],
+        "unexpected_pages": []
+      },
+      {
+        "incident": "automated_rejection (rule broken for 10 min)",
+        "expected": [
+          "A08"
+        ],
+        "fired": [
+          "A08"
+        ],
+        "detected": true,
+        "delay_minutes": 1.0,
+        "unexpected": [],
+        "unexpected_pages": []
+      },
+      {
+        "incident": "silent_call_surge (80% of calls end early for 4 h)",
+        "expected": [
+          "A10"
+        ],
+        "fired": [
+          "A10"
+        ],
+        "detected": true,
+        "delay_minutes": 41.0,
+        "unexpected": [],
+        "unexpected_pages": []
+      },
+      {
+        "incident": "resume_parse_failures (40% unreadable for 4 h)",
+        "expected": [
+          "A05"
+        ],
+        "fired": [
+          "A05"
+        ],
+        "detected": true,
+        "delay_minutes": 16.0,
+        "unexpected": [],
+        "unexpected_pages": []
+      },
+      {
+        "incident": "audit_gap (a decision without an audit entry)",
+        "expected": [
+          "A12"
+        ],
+        "fired": [
+          "A12"
+        ],
+        "detected": true,
+        "delay_minutes": 1.0,
+        "unexpected": [],
+        "unexpected_pages": []
+      },
+      {
+        "incident": "log_policy_violation (logger refused an event)",
+        "expected": [
+          "A13"
+        ],
+        "fired": [
+          "A13"
+        ],
+        "detected": true,
+        "delay_minutes": 1.0,
+        "unexpected": [],
+        "unexpected_pages": []
+      }
+    ]
+  },
+  "audit": {
+    "day55_gap": {
+      "outcomes": {
+        "shortlist": [
+          "selected",
+          null
+        ],
+        "reject": [
+          "hold_review",
+          "selection_blocked"
+        ]
+      },
+      "score_entries_identical": true,
+      "rules_fired": {
+        "shortlist": [],
+        "reject": [
+          "R4_REVIEW_FLAGS"
+        ]
+      }
+    },
+    "decisions_recorded": 38,
+    "audit_entries": 80,
+    "chain_valid": true,
+    "replay_matched": 38,
+    "replay_total": 38,
+    "decisions_without_audit_found": [
+      "req-000197",
+      "req-000213"
+    ],
+    "decisions_without_audit_expected": [
+      "req-000197",
+      "req-000213"
+    ],
+    "rejections_total": 5,
+    "rejections_pending_human": [
+      "req-000212"
+    ],
+    "tamper_detected": true
+  }
+}

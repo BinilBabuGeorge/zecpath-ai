@@ -1,0 +1,81 @@
+{
+  "candidate_id": "CAND-WEAK-01",
+  "job_role": "Sales Executive",
+  "generated_at": "2026-09-14T06:14:07+00:00",
+  "total_score": 23.2,
+  "communication_strength_score": 78.6,
+  "key_answers": [
+    {
+      "turn_id": null,
+      "category": "introduction",
+      "quality": "vague",
+      "weighted_total": 25.0,
+      "raw_text_preview": "Not sure."
+    },
+    {
+      "turn_id": null,
+      "category": "education",
+      "quality": "vague",
+      "weighted_total": 25.0,
+      "raw_text_preview": "Maybe a few things."
+    },
+    {
+      "turn_id": null,
+      "category": "experience",
+      "quality": "vague",
+      "weighted_total": 25.0,
+      "raw_text_preview": "I dont know, whatever is standard."
+    },
+    {
+      "turn_id": null,
+      "category": "skills",
+      "quality": "vague",
+      "weighted_total": 25.0,
+      "raw_text_preview": "Depends."
+    },
+    {
+      "turn_id": null,
+      "category": "location",
+      "quality": "missing",
+      "weighted_total": 25.0,
+      "raw_text_preview": ""
+    },
+    {
+      "turn_id": null,
+      "category": "salary",
+      "quality": "missing",
+      "weighted_total": 25.0,
+      "raw_text_preview": ""
+    },
+    {
+      "turn_id": null,
+      "category": "notice_period",
+      "quality": "missing",
+      "weighted_total": 25.0,
+      "raw_text_preview": ""
+    }
+  ],
+  "strengths": [
+    "No consistency conflicts detected across the candidate's answers."
+  ],
+  "risks": [
+    "Weak answer on 'introduction' (score 27.8/100, quality=vague).",
+    "Weak answer on 'education' (score 27.8/100, quality=vague).",
+    "Weak answer on 'experience' (score 28.8/100, quality=vague).",
+    "Weak answer on 'skills' (score 27.8/100, quality=vague).",
+    "Elevated uncertainty language detected (avg rate 10.7/100 words)."
+  ],
+  "missing_data": [
+    "No answer given for 'location' (None).",
+    "'location' (None): The call ended before this question was reached.",
+    "No answer given for 'salary' (None).",
+    "'salary' (None): The call ended before this question was reached.",
+    "No answer given for 'notice_period' (None).",
+    "'notice_period' (None): The call ended before this question was reached."
+  ],
+  "highlights": {
+    "salary_expectation": [],
+    "availability": [],
+    "confirmed_skills": []
+  }
+}

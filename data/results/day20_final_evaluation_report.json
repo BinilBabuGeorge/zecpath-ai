@@ -1,0 +1,165 @@
+{
+  "day17_baseline": {
+    "correct": 5,
+    "total": 12,
+    "accuracy_pct": 41.7
+  },
+  "day20_result": {
+    "correct": 10,
+    "total": 12,
+    "accuracy_pct": 83.3
+  },
+  "improvement_percentage_points": 41.6,
+  "confusion_matrix": {
+    "SHORTLIST": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 0
+    },
+    "REVIEW": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 1
+    },
+    "REJECT": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  "metrics_by_zone": {
+    "SHORTLIST": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.889
+    },
+    "REVIEW": {
+      "precision": 0.667,
+      "recall": 0.667,
+      "f1": 0.667
+    },
+    "REJECT": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.889
+    }
+  },
+  "remaining_mismatches": [
+    {
+      "resume_id": "resume_11_python_backend_dev",
+      "jd_id": "jd_01_mern_developer",
+      "expected_zone": "REJECT",
+      "ai_zone": "REVIEW",
+      "overall_score": 34.9,
+      "manual_reasoning": "Entirely different stack (Python/Django/PostgreSQL vs Node/React/MongoDB) -- zero of the core required skills present.",
+      "ai_explanation": "Role category: 'tech'. Strongest contributor: experience (47.0/100, contributing 14.1 points)."
+    },
+    {
+      "resume_id": "resume_01_mern_developer",
+      "jd_id": "jd_03_frontend_engineer_mern",
+      "expected_zone": "REVIEW",
+      "ai_zone": "SHORTLIST",
+      "overall_score": 55.1,
+      "manual_reasoning": "Skills overlap closely and 3y just meets the 3-5y minimum, but jd_03 is explicitly frontend-focused while this candidate's most substantial recent work is backend API/migration work. Worth a human confirming frontend depth before shortlisting outright.",
+      "ai_explanation": "Role category: 'tech'. Strongest contributor: skill_match (88.9/100, contributing 31.1 points)."
+    }
+  ],
+  "all_rows": [
+    {
+      "resume_id": "resume_01_mern_developer",
+      "jd_id": "jd_01_mern_developer",
+      "expected_zone": "SHORTLIST",
+      "ai_zone": "SHORTLIST",
+      "match": true,
+      "overall_score": 50.3
+    },
+    {
+      "resume_id": "resume_11_python_backend_dev",
+      "jd_id": "jd_01_mern_developer",
+      "expected_zone": "REJECT",
+      "ai_zone": "REVIEW",
+      "match": false,
+      "overall_score": 34.9
+    },
+    {
+      "resume_id": "resume_12_partial_mern_match",
+      "jd_id": "jd_01_mern_developer",
+      "expected_zone": "REVIEW",
+      "ai_zone": "REVIEW",
+      "match": true,
+      "overall_score": 46.3
+    },
+    {
+      "resume_id": "resume_13_fresher_no_experience",
+      "jd_id": "jd_01_mern_developer",
+      "expected_zone": "REVIEW",
+      "ai_zone": "REVIEW",
+      "match": true,
+      "overall_score": 29.5
+    },
+    {
+      "resume_id": "resume_16_senior_backend_lead",
+      "jd_id": "jd_03_frontend_engineer_mern",
+      "expected_zone": "SHORTLIST",
+      "ai_zone": "SHORTLIST",
+      "match": true,
+      "overall_score": 53.1
+    },
+    {
+      "resume_id": "resume_01_mern_developer",
+      "jd_id": "jd_03_frontend_engineer_mern",
+      "expected_zone": "REVIEW",
+      "ai_zone": "SHORTLIST",
+      "match": false,
+      "overall_score": 55.1
+    },
+    {
+      "resume_id": "resume_16_senior_backend_lead",
+      "jd_id": "jd_01_mern_developer",
+      "expected_zone": "SHORTLIST",
+      "ai_zone": "SHORTLIST",
+      "match": true,
+      "overall_score": 49.5
+    },
+    {
+      "resume_id": "resume_03_sales_executive",
+      "jd_id": "jd_02_sales_executive",
+      "expected_zone": "SHORTLIST",
+      "ai_zone": "SHORTLIST",
+      "match": true,
+      "overall_score": 61.3
+    },
+    {
+      "resume_id": "resume_05_hr_executive",
+      "jd_id": "jd_02_sales_executive",
+      "expected_zone": "REJECT",
+      "ai_zone": "REJECT",
+      "match": true,
+      "overall_score": 27.6
+    },
+    {
+      "resume_id": "resume_09_accountant",
+      "jd_id": "jd_02_sales_executive",
+      "expected_zone": "REJECT",
+      "ai_zone": "REJECT",
+      "match": true,
+      "overall_score": 20.6
+    },
+    {
+      "resume_id": "resume_10_customer_support",
+      "jd_id": "jd_04_business_development_executive",
+      "expected_zone": "REJECT",
+      "ai_zone": "REJECT",
+      "match": true,
+      "overall_score": 25.2
+    },
+    {
+      "resume_id": "resume_08_digital_marketer",
+      "jd_id": "jd_04_business_development_executive",
+      "expected_zone": "REJECT",
+      "ai_zone": "REJECT",
+      "match": true,
+      "overall_score": 25.4
+    }
+  ]
+}

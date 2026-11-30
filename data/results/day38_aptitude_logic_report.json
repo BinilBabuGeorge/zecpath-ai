@@ -1,0 +1,151 @@
+{
+  "overall_aptitude_score": 43.5,
+  "logical_reasoning_avg": 49.7,
+  "situational_judgment_avg": 37.3,
+  "answer_evaluations": [
+    {
+      "question_id": "apt-lr01",
+      "question_type": "logical_reasoning",
+      "overall_aptitude_score": 78.0,
+      "logical_reasoning": {
+        "score": 90.0,
+        "coverage_ratio": 1.0,
+        "matched_elements": [
+          "identifies the mixed-labeled box as the one to pick from",
+          "recognizes every label is wrong (the key constraint)",
+          "describes drawing one fruit as the deciding action",
+          "states the resulting deduction for the other two boxes"
+        ],
+        "missing_elements": [],
+        "connector_hits": [
+          "since",
+          "then"
+        ]
+      },
+      "problem_solving_clarity": {
+        "score": 60.0,
+        "has_concrete_grounding": false,
+        "is_vague": false
+      }
+    },
+    {
+      "question_id": "apt-lr02",
+      "question_type": "logical_reasoning",
+      "overall_aptitude_score": 63.0,
+      "logical_reasoning": {
+        "score": 65.0,
+        "coverage_ratio": 0.5,
+        "matched_elements": [
+          "recognizes fox and grain are safe together",
+          "brings the chicken back at some point (the key trick)"
+        ],
+        "missing_elements": [
+          "takes the chicken across first",
+          "returns alone for the next item"
+        ],
+        "connector_hits": [
+          "because",
+          "since",
+          "then"
+        ]
+      },
+      "problem_solving_clarity": {
+        "score": 60.0,
+        "has_concrete_grounding": false,
+        "is_vague": false
+      }
+    },
+    {
+      "question_id": "apt-lr03",
+      "question_type": "logical_reasoning",
+      "overall_aptitude_score": 8.0,
+      "logical_reasoning": {
+        "score": 0.0,
+        "coverage_ratio": 0.0,
+        "matched_elements": [],
+        "missing_elements": [
+          "concludes it cannot be determined",
+          "notes the Trons might be a different subset of Blips than the Zorgs",
+          "references the overlap/subset relationship explicitly",
+          "offers or implies a counterexample style justification"
+        ],
+        "connector_hits": []
+      },
+      "problem_solving_clarity": {
+        "score": 20.0,
+        "has_concrete_grounding": false,
+        "is_vague": true
+      }
+    },
+    {
+      "question_id": "apt-sj01",
+      "question_type": "situational_judgment",
+      "overall_aptitude_score": 69.5,
+      "logical_reasoning": {
+        "score": 62.5,
+        "coverage_ratio": 0.75,
+        "matched_elements": [
+          "talks to the teammate directly/privately",
+          "tries to understand the underlying cause",
+          "considers escalation only if it continues"
+        ],
+        "missing_elements": [
+          "offers support or help"
+        ],
+        "connector_hits": [
+          "if"
+        ]
+      },
+      "problem_solving_clarity": {
+        "score": 80.0,
+        "has_concrete_grounding": true,
+        "is_vague": false
+      }
+    },
+    {
+      "question_id": "apt-sj02",
+      "question_type": "situational_judgment",
+      "overall_aptitude_score": 34.5,
+      "logical_reasoning": {
+        "score": 17.5,
+        "coverage_ratio": 0.25,
+        "matched_elements": [
+          "raises the concern rather than staying silent"
+        ],
+        "missing_elements": [
+          "backs the concern with reasoning/evidence",
+          "ultimately respects the manager's final call",
+          "documents the disagreement for the record"
+        ],
+        "connector_hits": []
+      },
+      "problem_solving_clarity": {
+        "score": 60.0,
+        "has_concrete_grounding": false,
+        "is_vague": false
+      }
+    },
+    {
+      "question_id": "apt-sj03",
+      "question_type": "situational_judgment",
+      "overall_aptitude_score": 8.0,
+      "logical_reasoning": {
+        "score": 0.0,
+        "coverage_ratio": 0.0,
+        "matched_elements": [],
+        "missing_elements": [
+          "assesses relative priority/impact first",
+          "communicates proactively with both stakeholders",
+          "negotiates timeline where possible",
+          "weighs business impact of each task"
+        ],
+        "connector_hits": []
+      },
+      "problem_solving_clarity": {
+        "score": 20.0,
+        "has_concrete_grounding": false,
+        "is_vague": true
+      }
+    }
+  ]
+}

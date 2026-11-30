@@ -1,0 +1,87 @@
+{
+  "candidate_id": "CAND-MIXED-01",
+  "job_role": "QA Tester",
+  "generated_at": "2026-09-14T06:14:07+00:00",
+  "total_score": 69.4,
+  "communication_strength_score": 100.0,
+  "key_answers": [
+    {
+      "turn_id": null,
+      "category": "introduction",
+      "quality": "ok",
+      "weighted_total": 100.0,
+      "raw_text_preview": "Hi, I am a tester with about one year of experience in manual testing."
+    },
+    {
+      "turn_id": null,
+      "category": "education",
+      "quality": "vague",
+      "weighted_total": 100.0,
+      "raw_text_preview": "B.Sc IT."
+    },
+    {
+      "turn_id": null,
+      "category": "experience",
+      "quality": "ok",
+      "weighted_total": 100.0,
+      "raw_text_preview": "About one year of experience, mostly manual testing work."
+    },
+    {
+      "turn_id": null,
+      "category": "skills",
+      "quality": "ok",
+      "weighted_total": 100.0,
+      "raw_text_preview": "I have used Selenium and Postman for automation and API testing."
+    },
+    {
+      "turn_id": null,
+      "category": "location",
+      "quality": "vague",
+      "weighted_total": 100.0,
+      "raw_text_preview": "Chennai."
+    },
+    {
+      "turn_id": null,
+      "category": "salary",
+      "quality": "ok",
+      "weighted_total": 100.0,
+      "raw_text_preview": "Around four lakhs, negotiable depending on the role."
+    },
+    {
+      "turn_id": null,
+      "category": "availability",
+      "quality": "ok",
+      "weighted_total": 100.0,
+      "raw_text_preview": "My notice period is about one month from acceptance."
+    }
+  ],
+  "strengths": [
+    "Strong, complete answer on 'experience' (score 100.0/100).",
+    "Strong, complete answer on 'salary' (score 100.0/100).",
+    "Strong, complete answer on 'availability' (score 100.0/100).",
+    "No hesitation or uncertainty markers detected across the call.",
+    "No consistency conflicts detected across the candidate's answers."
+  ],
+  "risks": [
+    "Weak answer on 'education' (score 27.8/100, quality=vague).",
+    "Weak answer on 'location' (score 27.8/100, quality=vague)."
+  ],
+  "missing_data": [],
+  "highlights": {
+    "salary_expectation": [
+      {
+        "amount": 4,
+        "unit": "lakhs_per_annum",
+        "raw": "four lakhs"
+      }
+    ],
+    "availability": [
+      {
+        "amount": 1,
+        "unit": "months",
+        "immediate": false
+      }
+    ],
+    "confirmed_skills": []
+  }
+}

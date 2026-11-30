@@ -1,0 +1,17 @@
+Name: Anjali Menon
+Designation: Data Scientist
+Location: Bengaluru, India
+Email: anjali.menon@example.com
+Phone: +91-90000-00041
+
+Experience:
+- Data Scientist, Insight Analytica (Jul 2022 - Present)
+Builds ML models for demand forecasting using Python and TensorFlow.
+
+Education:
+- B.Sc in Statistics, Christ University, 2018
+- M.Tech in Data Science, IIIT Bangalore, 2022
+
+Certifications:
+- AWS Certified Machine Learning - Specialty, Amazon Web Services (2023)
+- Tableau Desktop Specialist (2021)

@@ -1,0 +1,403 @@
+{
+  "schema_version": "1.0",
+  "report_id": "HIR-c93d7c9b34dc",
+  "generated_at": "2026-10-23T09:30:00+00:00",
+  "confidentiality": "CONFIDENTIAL -- RECRUITER USE ONLY. Not for sharing with the candidate.",
+  "candidate": {
+    "id": "cand-B",
+    "label": "cand-B",
+    "role_title": "Backend Developer",
+    "role_type": "technical",
+    "experience_level": "experienced"
+  },
+  "recommendation": {
+    "outcome": "hold_review",
+    "outcome_label": "HOLD / REVIEW",
+    "hold_kind": "selection_blocked",
+    "hold_explanation": "score would select, but a flagged item needs review first",
+    "score_band": "selected",
+    "hiring_fit_percentage": 85.9,
+    "confidence_score": 68.5,
+    "confidence_band": "medium",
+    "evidence_coverage": 1.0,
+    "requires_human_confirmation": true,
+    "reasons": [
+      "The score (85.9%) would select this candidate, but selection is held for review because the interview integrity tag is MEDIUM.",
+      "Behavioral timing signals (3 response-time spikes) lowered confidence; they never change the category by themselves."
+    ],
+    "next_steps": [
+      "Review the flagged items under Risk indicators before advancing this candidate.",
+      "A reviewer clears the integrity concern after looking at the session."
+    ],
+    "automated_action": "none"
+  },
+  "executive_summary": [
+    "cand-B -- Backend Developer: HOLD / REVIEW (score would select, but a flagged item needs review first). Hiring Fit 85.9%, confidence 68.5/100 (medium).",
+    "Why: The score (85.9%) would select this candidate, but selection is held for review because the interview integrity tag is MEDIUM.",
+    "Strongest areas: coding-two-sum: code_quality (100, Machine test); communication (90, HR interview); skill_match (88, ATS resume match)",
+    "Main concerns: docker (35, Technical interview); salary (40, Screening call); confidence (45, HR interview); Interview integrity tag MEDIUM (flags: FREQUENT_FOCUS_LOSS, BURST_SWITCHING)",
+    "Evidence: 5 of 5 applicable rounds scored (coverage 100%).",
+    "Next step: Review the flagged items under Risk indicators before advancing this candidate."
+  ],
+  "strengths": [
+    {
+      "kind": "strength",
+      "source": "machine_test",
+      "area": "coding-two-sum: code_quality",
+      "score": 100.0,
+      "evidence": "code_quality on 'coding-two-sum' scored 100/100"
+    },
+    {
+      "kind": "strength",
+      "source": "machine_test",
+      "area": "coding-two-sum: correctness",
+      "score": 100.0,
+      "evidence": "correctness on 'coding-two-sum' scored 100/100"
+    },
+    {
+      "kind": "strength",
+      "source": "machine_test",
+      "area": "coding-two-sum: efficiency",
+      "score": 100.0,
+      "evidence": "efficiency on 'coding-two-sum' scored 100/100"
+    },
+    {
+      "kind": "strength",
+      "source": "hr_interview",
+      "area": "communication",
+      "score": 90,
+      "evidence": "Average communication across HR answers: 90/100"
+    },
+    {
+      "kind": "strength",
+      "source": "ats",
+      "area": "skill_match",
+      "score": 88,
+      "evidence": "Matched 4 of 5 required skills; missing: docker"
+    },
+    {
+      "kind": "strength",
+      "source": "screening",
+      "area": "skills",
+      "score": 88.0,
+      "evidence": "Screening answer on 'skills' scored 88/100"
+    },
+    {
+      "kind": "strength",
+      "source": "technical_interview",
+      "area": "react",
+      "score": 88.0,
+      "evidence": "Skill 'react' scored 88/100 across the technical answers"
+    },
+    {
+      "kind": "strength",
+      "source": "hr_interview",
+      "area": "relevance",
+      "score": 82,
+      "evidence": "Average relevance across HR answers: 82/100"
+    },
+    {
+      "kind": "strength",
+      "source": "ats",
+      "area": "experience",
+      "score": 80,
+      "evidence": "experience component scored 80/100"
+    }
+  ],
+  "weaknesses": [
+    {
+      "kind": "weakness",
+      "source": "technical_interview",
+      "area": "docker",
+      "score": 35.0,
+      "evidence": "Skill 'docker' scored 35/100 across the technical answers"
+    },
+    {
+      "kind": "weakness",
+      "source": "screening",
+      "area": "salary",
+      "score": 40.0,
+      "evidence": "Screening answer on 'salary' scored 40/100"
+    },
+    {
+      "kind": "weakness",
+      "source": "hr_interview",
+      "area": "confidence",
+      "score": 45,
+      "evidence": "Average confidence across HR answers: 45/100"
+    }
+  ],
+  "risk_indicators": [
+    {
+      "severity": "medium",
+      "category": "integrity",
+      "message": "Interview integrity tag MEDIUM (flags: FREQUENT_FOCUS_LOSS, BURST_SWITCHING); a reviewer should look at the session.",
+      "source": "integrity"
+    },
+    {
+      "severity": "low",
+      "category": "behavior",
+      "message": "Behavioral timing signals (medium): 3 response-time spikes. Weak evidence; lowers confidence only.",
+      "source": "behavior"
+    },
+    {
+      "severity": "low",
+      "category": "consistency",
+      "message": "HR answers: Confidence swings between answers",
+      "source": "hr_interview"
+    },
+    {
+      "severity": "low",
+      "category": "consistency",
+      "message": "Screening consistency: Stated 2 years vs 5 in resume",
+      "source": "screening"
+    }
+  ],
+  "rounds": [
+    {
+      "round_name": "ats",
+      "title": "ATS resume match",
+      "status": "scored",
+      "score": 82.0,
+      "effective_weight": 0.1,
+      "contribution": 8.2,
+      "headline": "82/100 (counts for 10% of the Hiring Fit, 8.2 points).",
+      "key_facts": [
+        "Role category used for weighting: tech.",
+        "skill_match: 88/100 (effective weight 25%).",
+        "Matched skills: python, sql, flask, git.",
+        "Missing skills: docker.",
+        "experience: 80/100 (effective weight 25%).",
+        "semantic: 70/100 (effective weight 25%).",
+        "education: not available (no degree stated)."
+      ],
+      "notes": [
+        "ATS role category: tech"
+      ]
+    },
+    {
+      "round_name": "screening",
+      "title": "Screening call",
+      "status": "scored",
+      "score": 80.0,
+      "effective_weight": 0.1,
+      "contribution": 8.0,
+      "headline": "80/100 (counts for 10% of the Hiring Fit, 8 points).",
+      "key_facts": [
+        "2 screening answer(s) scored; overall 80/100.",
+        "salary: 40/100.",
+        "skills: 88/100."
+      ],
+      "notes": [
+        "2 screening answer(s) scored"
+      ]
+    },
+    {
+      "round_name": "hr_interview",
+      "title": "HR interview",
+      "status": "scored",
+      "score": 80.0,
+      "effective_weight": 0.2,
+      "contribution": 16.0,
+      "headline": "80/100 (counts for 20% of the Hiring Fit, 16 points).",
+      "key_facts": [
+        "5 HR answer(s) scored; overall 80/100.",
+        "Average relevance 82, communication 90, confidence 45 (each /100).",
+        "Answer-consistency issue rate: 20%."
+      ],
+      "notes": [
+        "5 HR answer(s) scored"
+      ]
+    },
+    {
+      "round_name": "technical_interview",
+      "title": "Technical interview",
+      "status": "scored",
+      "score": 82.0,
+      "effective_weight": 0.3,
+      "contribution": 24.6,
+      "headline": "82/100 (counts for 30% of the Hiring Fit, 24.6 points).",
+      "key_facts": [
+        "4 technical answer(s) scored; overall 82/100.",
+        "docker: 35/100.",
+        "react: 88/100.",
+        "Answer depth: 3 deep, 1 shallow."
+      ],
+      "notes": [
+        "4 technical answer(s) scored"
+      ]
+    },
+    {
+      "round_name": "machine_test",
+      "title": "Machine test",
+      "status": "scored",
+      "score": 97.0,
+      "effective_weight": 0.3,
+      "contribution": 29.1,
+      "headline": "97/100 (counts for 30% of the Hiring Fit, 29.1 points).",
+      "key_facts": [
+        "1 task(s); overall 97/100 (strong band, difficulty-weighted).",
+        "coding-two-sum (coding, intermediate): 97/100."
+      ],
+      "notes": [
+        "Execution results come from a sandbox runner that does not exist yet; treat machine-test scores as provisional in a real deployment.",
+        "difficulty-weighted over 1 task(s)"
+      ]
+    }
+  ],
+  "behavioral_flags": [
+    "Response-time spikes: 3 (pacing consistency 30/100).",
+    "Verbal hesitation: 25 per 100 words -- shown for information only and NOT used in the recommendation (it penalises nervous and non-native speakers).",
+    "Interview integrity tag: MEDIUM (browser-event flags: FREQUENT_FOCUS_LOSS, BURST_SWITCHING).",
+    "Behavioral timing signals are weak evidence: they can lower confidence but never change a recommendation by themselves."
+  ],
+  "score_breakdown": {
+    "weight_profile_id": "technical/experienced/v1",
+    "formula": "hiring_fit = sum(score_r x effective_weight_r) over scored rounds; effective_weight_r = adjusted_weight_r / sum(adjusted_weight of scored rounds)",
+    "adjustments": [],
+    "contributions": [
+      {
+        "round_name": "ats",
+        "status": "scored",
+        "score": 82.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.1,
+        "effective_weight": 0.1,
+        "contribution": 8.2,
+        "note": "ATS role category: tech"
+      },
+      {
+        "round_name": "screening",
+        "status": "scored",
+        "score": 80.0,
+        "base_weight": 0.1,
+        "adjusted_weight": 0.1,
+        "effective_weight": 0.1,
+        "contribution": 8.0,
+        "note": "2 screening answer(s) scored"
+      },
+      {
+        "round_name": "hr_interview",
+        "status": "scored",
+        "score": 80.0,
+        "base_weight": 0.2,
+        "adjusted_weight": 0.2,
+        "effective_weight": 0.2,
+        "contribution": 16.0,
+        "note": "5 HR answer(s) scored"
+      },
+      {
+        "round_name": "technical_interview",
+        "status": "scored",
+        "score": 82.0,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3,
+        "effective_weight": 0.3,
+        "contribution": 24.6,
+        "note": "4 technical answer(s) scored"
+      },
+      {
+        "round_name": "machine_test",
+        "status": "scored",
+        "score": 97.0,
+        "base_weight": 0.3,
+        "adjusted_weight": 0.3,
+        "effective_weight": 0.3,
+        "contribution": 29.1,
+        "note": "difficulty-weighted over 1 task(s)"
+      }
+    ],
+    "sensitivity": {
+      "ats": 86.33,
+      "screening": 86.56,
+      "hr_interview": 87.37,
+      "technical_interview": 87.57,
+      "machine_test": 81.14
+    },
+    "coverage": 1.0
+  },
+  "screening_highlights": {},
+  "rule_trace": [
+    {
+      "rule_id": "R1_EVIDENCE_COMPLETE",
+      "description": "Every applicable round has evidence",
+      "fired": false,
+      "effect": "none",
+      "detail": ""
+    },
+    {
+      "rule_id": "R2_CRITICAL_ROUND_FLOORS",
+      "description": "No critical round below its floor (applies when the score would select)",
+      "fired": false,
+      "effect": "none",
+      "detail": ""
+    },
+    {
+      "rule_id": "R3_INTEGRITY_GATE",
+      "description": "No unresolved integrity concern (Day 49)",
+      "fired": true,
+      "effect": "blocks SELECTED",
+      "detail": "integrity tag MEDIUM"
+    },
+    {
+      "rule_id": "R4_REVIEW_FLAGS",
+      "description": "No unresolved review flag from the aggregate score (Day 51)",
+      "fired": false,
+      "effect": "none",
+      "detail": ""
+    },
+    {
+      "rule_id": "R5_SELECT_CONFIDENCE_FLOOR",
+      "description": "Confidence >= 55 to select",
+      "fired": false,
+      "effect": "none",
+      "detail": ""
+    },
+    {
+      "rule_id": "R6_REJECT_CONFIDENCE_FLOOR",
+      "description": "Confidence >= 50 to recommend rejection",
+      "fired": false,
+      "effect": "none",
+      "detail": ""
+    },
+    {
+      "rule_id": "R7_REJECTION_NEEDS_HUMAN",
+      "description": "A rejection is never applied without a named person",
+      "fired": false,
+      "effect": "none",
+      "detail": ""
+    }
+  ],
+  "about": {
+    "how_to_read": "Start with the executive summary; the sections below give the evidence behind each statement.",
+    "text_generation": "Template-based and rule-driven; no language model is used.",
+    "thresholds": {
+      "strength_min": 75.0,
+      "weakness_max": 50.0,
+      "max_findings_per_source": 3
+    },
+    "limitations": [
+      "This is decision support. The recommendation is advice for a recruiter; nothing is rejected without a named person confirming it.",
+      "Strengths, weaknesses and risk indicators are rule-based (score thresholds), not written by a language model.",
+      "Thresholds and weights are reasoned, not calibrated; no hiring-outcome data exists to validate them.",
+      "A confidence value measures how robust the evidence is, not how likely the candidate is to succeed.",
+      "The report is only as trustworthy as its weakest round (for example, machine-test results still depend on a sandbox that has not been built).",
+      "Behavioral timing signals are weak evidence and never change a recommendation by themselves.",
+      "No bias audit of these recommendations by group has been done."
+    ],
+    "not_implemented": {
+      "native_pdf_export": "Print the HTML export to PDF from a browser; native PDF generation is not built.",
+      "access_control_and_payment": "The preview view exists, but enforcing pay-to-unlock access (PRD Phases 23/48/73/100) is not built.",
+      "recruiter_usability_testing": "The layout has not been tested with real recruiters.",
+      "report_delivery_and_storage": "Reports are generated as data and files; delivery, storage and audit logging are not built.",
+      "bias_audit": "No disparate-impact analysis of the recommendations has been done."
+    },
+    "caveats": [
+      "Thresholds, floors and multipliers are reasoned, not calibrated.",
+      "The outcome is a recommendation: nothing is rejected without a named person confirming it.",
+      "Confidence measures how robust the evidence is, not how likely the candidate is to succeed.",
+      "Risk factors can only move a decision toward human review, never toward rejection.",
+      "The decision inherits every upstream limit (for example, the machine-test round rests on a sandbox that does not exist yet)."
+    ]
+  }
+}

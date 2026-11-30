@@ -1,0 +1,17 @@
+Vikram Desai
+Designation: Digital Marketing Executive
+Location: Ahmedabad, India
+Email: vikram.desai@example.com
+Phone: +91-90000-00008
+Summary:
+3 years running paid and organic campaigns for D2C brands.
+Skills: Google Ads, Meta Ads, SEO, Google Analytics, Email Marketing, A/B Testing
+Experience:
+Digital Marketing Executive, GrowthLoop Media (Mar 2022 - Present)
+Managed ₹15L/month ad spend across Google & Meta; improved ROAS by 22%.
+Marketing Associate, ClickWave Agency (Jan 2021 - Feb 2022)
+Ran email campaigns with 28% average open rate.
+Education:
+BBA in Marketing, Gujarat University, 2020
+Certifications:
+Google Ads Certification (2023)

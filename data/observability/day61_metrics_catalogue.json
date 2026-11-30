@@ -1,0 +1,262 @@
+[
+  {
+    "name": "ai_requests_total",
+    "kind": "counter",
+    "labels": [
+      "op",
+      "status",
+      "error_class"
+    ],
+    "category": "volume",
+    "description": "AI API requests by operation, outcome and error class",
+    "source": "service",
+    "status": "prototype"
+  },
+  {
+    "name": "ai_errors_total",
+    "kind": "counter",
+    "labels": [
+      "op",
+      "code"
+    ],
+    "category": "failure",
+    "description": "AI API errors by operation and error code",
+    "source": "service",
+    "status": "prototype"
+  },
+  {
+    "name": "ai_request_duration_seconds",
+    "kind": "histogram",
+    "labels": [
+      "op"
+    ],
+    "category": "response_time",
+    "description": "Compute time of one AI call",
+    "source": "service",
+    "status": "prototype"
+  },
+  {
+    "name": "ai_score_value",
+    "kind": "histogram",
+    "labels": [
+      "op",
+      "score"
+    ],
+    "category": "accuracy",
+    "description": "Distribution of produced scores (drift input)",
+    "source": "service",
+    "status": "prototype"
+  },
+  {
+    "name": "ai_zone_total",
+    "kind": "counter",
+    "labels": [
+      "zone"
+    ],
+    "category": "accuracy",
+    "description": "ATS results by zone (drift input)",
+    "source": "service",
+    "status": "prototype"
+  },
+  {
+    "name": "ai_decision_total",
+    "kind": "counter",
+    "labels": [
+      "decision",
+      "hold_kind"
+    ],
+    "category": "quality",
+    "description": "Hiring recommendations by outcome",
+    "source": "service",
+    "status": "prototype"
+  },
+  {
+    "name": "ai_human_review_required_total",
+    "kind": "counter",
+    "labels": [
+      "op"
+    ],
+    "category": "quality",
+    "description": "Results asking a person to review",
+    "source": "service",
+    "status": "prototype"
+  },
+  {
+    "name": "ai_screening_calls_total",
+    "kind": "counter",
+    "labels": [
+      "call_status"
+    ],
+    "category": "quality",
+    "description": "Screening conversations by how they ended",
+    "source": "service",
+    "status": "prototype"
+  },
+  {
+    "name": "ai_interviews_total",
+    "kind": "counter",
+    "labels": [
+      "interview_type",
+      "interview_status"
+    ],
+    "category": "quality",
+    "description": "Interview scoring requests by type and status",
+    "source": "service",
+    "status": "prototype"
+  },
+  {
+    "name": "ai_resume_parses_total",
+    "kind": "counter",
+    "labels": [
+      "file_type",
+      "outcome"
+    ],
+    "category": "failure",
+    "description": "Resume parses by file type and outcome",
+    "source": "service",
+    "status": "prototype"
+  },
+  {
+    "name": "ai_invariant_violations_total",
+    "kind": "counter",
+    "labels": [
+      "invariant"
+    ],
+    "category": "audit",
+    "description": "Rules that must never be broken",
+    "source": "service",
+    "status": "prototype"
+  },
+  {
+    "name": "ai_log_dropped_total",
+    "kind": "counter",
+    "labels": [
+      "reason"
+    ],
+    "category": "failure",
+    "description": "Log events refused or lost, by reason",
+    "source": "service",
+    "status": "prototype"
+  },
+  {
+    "name": "ai_gateway_request_duration_seconds",
+    "kind": "histogram",
+    "labels": [
+      "op"
+    ],
+    "category": "response_time",
+    "description": "End-to-end latency seen at the gateway, including queueing and network",
+    "source": "gateway",
+    "status": "planned"
+  },
+  {
+    "name": "ai_job_queue_wait_seconds",
+    "kind": "histogram",
+    "labels": [
+      "op"
+    ],
+    "category": "response_time",
+    "description": "Time from job submission to the start of work",
+    "source": "queue",
+    "status": "planned"
+  },
+  {
+    "name": "ai_job_queue_oldest_age_seconds",
+    "kind": "gauge",
+    "labels": [
+      "op"
+    ],
+    "category": "saturation",
+    "description": "Age of the oldest waiting job (autoscaling and alert signal)",
+    "source": "queue",
+    "status": "planned"
+  },
+  {
+    "name": "ai_jobs_total",
+    "kind": "counter",
+    "labels": [
+      "op",
+      "state"
+    ],
+    "category": "failure",
+    "description": "Jobs by final state (completed, failed, cancelled)",
+    "source": "queue",
+    "status": "planned"
+  },
+  {
+    "name": "ai_job_attempts_total",
+    "kind": "counter",
+    "labels": [
+      "op"
+    ],
+    "category": "failure",
+    "description": "Job attempts, so retries and dead-lettered jobs are visible",
+    "source": "queue",
+    "status": "planned"
+  },
+  {
+    "name": "ai_worker_resident_memory_bytes",
+    "kind": "gauge",
+    "labels": [
+      "tier"
+    ],
+    "category": "saturation",
+    "description": "Resident memory per worker (Day 60: 19 MB to 154 MB by profile)",
+    "source": "backend",
+    "status": "planned"
+  },
+  {
+    "name": "ai_cache_hit_ratio",
+    "kind": "gauge",
+    "labels": [
+      "cache"
+    ],
+    "category": "saturation",
+    "description": "Hit rate of each Day 60 cache (utils.perf.all_cache_stats)",
+    "source": "service",
+    "status": "planned"
+  },
+  {
+    "name": "ai_human_override_total",
+    "kind": "counter",
+    "labels": [
+      "recommended",
+      "final"
+    ],
+    "category": "accuracy",
+    "description": "Recruiter changes to the AI recommendation (the online accuracy proxy)",
+    "source": "backend",
+    "status": "planned"
+  },
+  {
+    "name": "ai_agreement_with_human_ratio",
+    "kind": "gauge",
+    "labels": [
+      "op"
+    ],
+    "category": "accuracy",
+    "description": "Agreement with human ratings on a labelled sample (needs the Day 58 F3 ratings)",
+    "source": "evaluation",
+    "status": "planned"
+  },
+  {
+    "name": "ai_decision_audit_missing_total",
+    "kind": "counter",
+    "labels": [
+      "op"
+    ],
+    "category": "audit",
+    "description": "Decisions with no matching audit entry (must stay zero)",
+    "source": "audit",
+    "status": "planned"
+  },
+  {
+    "name": "ai_audit_chain_verified",
+    "kind": "gauge",
+    "labels": [],
+    "category": "audit",
+    "description": "1 when the latest audit-chain verification passed, 0 when it failed",
+    "source": "audit",
+    "status": "planned"
+  }
+]

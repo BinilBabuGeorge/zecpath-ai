@@ -1,0 +1,385 @@
+{
+  "parse_resume": {
+    "request": {
+      "candidate_id": "cref_example",
+      "file_ref": "tenant_a/resume_01.docx",
+      "file_type": "docx",
+      "as_of_date": "2026-11-01"
+    },
+    "job_accepted": {
+      "job_id": "job_a1b2c3d4e5",
+      "operation": "parse_resume",
+      "status": "queued",
+      "created_at": "2026-11-07T09:00:00Z",
+      "retry_after_seconds": 1
+    },
+    "job_result": {
+      "service": "resume_parsing_service",
+      "model_version": "v0.1.0",
+      "api_version": "1.0",
+      "status": "success",
+      "candidate_id": "C01",
+      "file_type": "docx",
+      "as_of_date": "2026-11-01",
+      "has_text": true,
+      "line_count": 17,
+      "detected_sections": [
+        "Summary",
+        "Skills",
+        "Experience",
+        "Education",
+        "Certifications"
+      ],
+      "cleaned_text": "Ananya Rao\nDesignation: MERN Stack Developer\nLocation: Bengaluru, India\nEmail: ananya.rao@example.com\nPhone: +91-90000-00001\nSummary:\n3 years of experience building full-stack web applications using MongoDB, Express, React and Node.js.\nSkills: React.js, Node.js, Express.js, MongoDB, REST APIs, Git, Docker, JavaScript (ES6+), TypeScript\nExperience:\nSoftware Engineer, Brightwave Technologies (Jun 2022 - Present)\nBuilt and maintained REST APIs serving 50k+ daily active users; led migration from JS to TypeScript.\nJunior Developer, CodeNest Pvt Ltd (Jul 2021 - May 2022)\nDeveloped React components for an internal admin dashboard.\nEducation:\nB.Tech in Computer Science, VIT Vellore, 2021\nCertifications:\nMongoDB Certified Developer Associate (2023)",
+      "skills": [
+        {
+          "name": "Docker",
+          "group": "tech",
+          "category": "tool",
+          "confidence": 1.0,
+          "method": "exact",
+          "mentions": [
+            "docker"
+          ]
+        },
+        {
+          "name": "Express.js",
+          "group": "tech",
+          "category": "technical",
+          "confidence": 1.0,
+          "method": "exact",
+          "mentions": [
+            "express",
+            "express.js",
+            "(via 'MERN' stack)"
+          ]
+        },
+        {
+          "name": "Git",
+          "group": "tech",
+          "category": "tool",
+          "confidence": 1.0,
+          "method": "exact",
+          "mentions": [
+            "git"
+          ]
+        },
+        {
+          "name": "JavaScript",
+          "group": "tech",
+          "category": "technical",
+          "confidence": 1.0,
+          "method": "exact",
+          "mentions": [
+            "javascript",
+            "js"
+          ]
+        },
+        {
+          "name": "MongoDB",
+          "group": "tech",
+          "category": "technical",
+          "confidence": 1.0,
+          "method": "exact",
+          "mentions": [
+            "mongodb",
+            "mongodb",
+            "mongodb",
+            "(via 'MERN' stack)"
+          ]
+        },
+        {
+          "name": "Node.js",
+          "group": "tech",
+          "category": "technical",
+          "confidence": 1.0,
+          "method": "exact",
+          "mentions": [
+            "node.js",
+            "node.js",
+            "(via 'MERN' stack)"
+          ]
+        },
+        {
+          "name": "REST APIs",
+          "group": "tech",
+          "category": "technical",
+          "confidence": 1.0,
+          "method": "exact",
+          "mentions": [
+            "rest apis",
+            "rest apis"
+          ]
+        },
+        {
+          "name": "React.js",
+          "group": "tech",
+          "category": "technical",
+          "confidence": 1.0,
+          "method": "exact",
+          "mentions": [
+            "react",
+            "react.js",
+            "react",
+            "(via 'MERN' stack)"
+          ]
+        },
+        {
+          "name": "TypeScript",
+          "group": "tech",
+          "category": "technical",
+          "confidence": 1.0,
+          "method": "exact",
+          "mentions": [
+            "typescript",
+            "typescript"
+          ]
+        }
+      ],
+      "experience": {
+        "total_years": 5.4,
+        "total_months": 65,
+        "entries": [
+          {
+            "title": "Junior Developer",
+            "company": "CodeNest Pvt Ltd",
+            "start_year": 2021,
+            "start_month": 7,
+            "end_year": 2022,
+            "end_month": 5,
+            "is_current": false,
+            "description": "Developed React components for an internal admin dashboard."
+          },
+          {
+            "title": "Software Engineer",
+            "company": "Brightwave Technologies",
+            "start_year": 2022,
+            "start_month": 6,
+            "end_year": null,
+            "end_month": null,
+            "is_current": true,
+            "description": "Built and maintained REST APIs serving 50k+ daily active users; led migration from JS to TypeScript."
+          }
+        ],
+        "gaps": [],
+        "overlap_count": 0
+      },
+      "education": [
+        {
+          "raw_degree": "B.Tech",
+          "degree": "B.Tech",
+          "level": "Bachelor's",
+          "field_of_study": "Computer Science",
+          "institution": "VIT Vellore",
+          "year": 2021
+        }
+      ],
+      "certifications": [
+        {
+          "name": "MongoDB Certified Developer Associate",
+          "issuer": null,
+          "year": 2023,
+          "category": "Software Development"
+        }
+      ],
+      "warnings": []
+    }
+  },
+  "score_ats": {
+    "request": {
+      "resume_text": "Name: Ananya Rao\nDesignation: MERN Stack Developer\nLocation: Bengaluru, India\nEmail: ananya.rao@example.com\nPhone: +91-90000-00001\n\nSummary:\n3 years of experience building full-stack web applications  ...",
+      "job_description": "Job Title: MERN Stack Developer\nDepartment: Engineering\nLocation: Bengaluru (Hybrid)\nExperience Required: 2-4 years\nEmployment Type: Full-time\n\nAbout the Role:\nWe are looking for a MERN Stack Develope ..."
+    },
+    "response": {
+      "service": "ats_ai_service",
+      "model_version": "v0.1.0",
+      "api_version": "1.0",
+      "status": "success",
+      "scoring_mode": "ats_engine",
+      "ats_score": 50.2,
+      "zone": "shortlist",
+      "role_category": "tech",
+      "components": [
+        {
+          "name": "skill_match",
+          "score": 80.0,
+          "available": true
+        },
+        {
+          "name": "experience",
+          "score": 21.1,
+          "available": true
+        },
+        {
+          "name": "education",
+          "score": 86.5,
+          "available": true
+        },
+        {
+          "name": "semantic",
+          "score": 14.7,
+          "available": true
+        }
+      ],
+      "warnings": []
+    }
+  },
+  "score_ats_batch": {
+    "request_shape": {
+      "job_description": "...",
+      "candidates": [
+        {
+          "candidate_id": "cref_a",
+          "resume_text": "..."
+        }
+      ]
+    },
+    "response_summary": {
+      "total": 16,
+      "succeeded": 16,
+      "failed": 0,
+      "scoring_basis": "per_pair"
+    }
+  },
+  "score_screening": {
+    "request": {
+      "candidate_id": "cref_example",
+      "job_role": "MERN Stack Developer",
+      "turns": [
+        {
+          "text": "Hello, I am a MERN developer with three years of experience at a product company.",
+          "confidence": 0.9
+        },
+        {
+          "text": "I did my B.Tech in Computer Science in 2021.",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "response": {
+      "service": "screening_ai_service",
+      "model_version": "v0.1.0",
+      "api_version": "1.0",
+      "status": "success",
+      "candidate_id": "C01",
+      "call_status": "completed",
+      "screening_score": 90.6,
+      "categories_answered": [
+        "introduction",
+        "education",
+        "experience",
+        "skills",
+        "location",
+        "salary",
+        "notice_period"
+      ],
+      "categories_missing": [],
+      "turns_used": 7,
+      "warnings": []
+    }
+  },
+  "score_interview_hr": {
+    "request": {
+      "interview_type": "hr",
+      "role_type": "technical",
+      "experience_level": "experienced",
+      "answers": [
+        "..."
+      ]
+    },
+    "response": {
+      "service": "interview_intelligence_service",
+      "model_version": "v0.1.0",
+      "api_version": "1.0",
+      "status": "success",
+      "interview_type": "hr",
+      "interview_status": "scored",
+      "hr_score": 80.2,
+      "communication_score": 74.5,
+      "technical_score": null,
+      "relevance_score": 70.0,
+      "confidence_score": 100.0,
+      "answers_scored": 4,
+      "answers_ignored": 0,
+      "non_substantive_answers": 0,
+      "warnings": []
+    }
+  },
+  "score_interview_technical": {
+    "request": {
+      "interview_type": "technical",
+      "domain": "mern",
+      "experience_years": 3,
+      "answers": [
+        "..."
+      ]
+    },
+    "response": {
+      "service": "interview_intelligence_service",
+      "model_version": "v0.1.0",
+      "api_version": "1.0",
+      "status": "success",
+      "interview_type": "technical",
+      "tier": "intermediate",
+      "interview_status": "scored",
+      "technical_score": 0.0,
+      "communication_score": null,
+      "answers_scored": 2,
+      "answers_ignored": 0,
+      "warnings": []
+    }
+  },
+  "recommend_decision": {
+    "request": {
+      "candidate_id": "cref_example",
+      "ats_score": 70,
+      "hr_interview_score": 80
+    },
+    "response": {
+      "service": "decision_scoring_service",
+      "model_version": "v0.1.0",
+      "api_version": "1.0",
+      "status": "success",
+      "candidate_id": "C01",
+      "hiring_fit_score": 43.03,
+      "decision": "hold_review",
+      "hold_kind": "pending_evidence",
+      "confidence": 48.8,
+      "provisional": true,
+      "missing_rounds": [
+        "machine_test"
+      ],
+      "human_review_required": true,
+      "human_review_reasons": [
+        "Rounds disagree strongly (screening 90.6 vs technical_interview 0); an average hides that."
+      ],
+      "human_confirmation_required": false,
+      "automation_eligible": false,
+      "automated_action": "none",
+      "reasons": [
+        "The decision is pending: still waiting on machine_test. A provisional score is not comparable with a complete one."
+      ],
+      "warnings": []
+    }
+  },
+  "error_example": {
+    "http_status": 422,
+    "body": {
+      "service": "ats_ai_service",
+      "model_version": "v0.1.0",
+      "api_version": "1.0",
+      "status": "error",
+      "error": {
+        "code": "missing_field",
+        "message": "Provide 'job_description' (real ATS scoring) or 'job_requirements' (deprecated keyword coverage).",
+        "field": "job_description"
+      },
+      "request_id": "req-0001",
+      "retryable": false,
+      "retry_after_seconds": null
+    },
+    "headers": {
+      "X-Request-Id": "req-0001"
+    }
+  }
+}

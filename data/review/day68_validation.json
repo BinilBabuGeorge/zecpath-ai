@@ -1,0 +1,53 @@
+{
+  "note": "Run by run_day68_validation.py",
+  "checks": [
+    {
+      "id": "V1",
+      "what": "Every module imports",
+      "passed": true,
+      "detail": "82 of 82 modules import"
+    },
+    {
+      "id": "V2",
+      "what": "All 30 demo candidates finish the pipeline with no stage error",
+      "passed": true,
+      "detail": "30 candidates, 0 with errors; outcomes {'hold_review': 25, 'rejected': 2, 'selected': 3}"
+    },
+    {
+      "id": "V3",
+      "what": "Every score is between 0 and 100 and every outcome is a known one",
+      "passed": true,
+      "detail": "152 scores checked"
+    },
+    {
+      "id": "V4",
+      "what": "Scores agree across the per-round files and the final pipeline file",
+      "passed": true,
+      "detail": "0 mismatches"
+    },
+    {
+      "id": "V5",
+      "what": "The same ATS request gives the same result twice",
+      "passed": true,
+      "detail": "identical"
+    },
+    {
+      "id": "V6",
+      "what": "Resumes written without headings keep their years and get skill credit",
+      "passed": true,
+      "detail": "DC-13: 3.7 years, ATS 42.5 (review); DC-25: 3.2 years, ATS 34.1 (review)"
+    },
+    {
+      "id": "V7",
+      "what": "Keyboard mashing and 'I do not know' no longer score like answers",
+      "passed": true,
+      "detail": "asdf: 13.6; I do not know: 13.6; a real one-word answer ('Pune') is still kept"
+    },
+    {
+      "id": "V8",
+      "what": "The whole demo (30 candidates, all rounds, reports) runs in under 15 seconds",
+      "passed": true,
+      "detail": "2346 ms on this machine"
+    }
+  ]
+}

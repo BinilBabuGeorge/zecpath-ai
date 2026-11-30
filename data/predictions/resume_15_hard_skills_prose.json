@@ -1,0 +1,62 @@
+[
+  {
+    "line": "Name: Vivek Chandran",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Designation: Full Stack Developer",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Location: Kochi, India",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Email: vivek.chandran@example.com",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Phone: +91-90000-00015",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Comfortable working across the stack, mainly using React and Node on the frontend and backend, with some exposure to Docker for containerization.",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Full Stack Developer, Coastline Software (Jan 2023 - Present)",
+    "predicted": "Work Experience",
+    "method": "fallback"
+  },
+  {
+    "line": "Rebuilt the checkout flow reducing cart abandonment by 8%.",
+    "predicted": "Work Experience",
+    "method": "fallback"
+  },
+  {
+    "line": "Intern, Coastline Software (Jul 2022 - Dec 2022)",
+    "predicted": "Work Experience",
+    "method": "fallback"
+  },
+  {
+    "line": "Fixed cross-browser rendering bugs across the marketing site.",
+    "predicted": "Work Experience",
+    "method": "fallback"
+  },
+  {
+    "line": "BCA, Cochin University of Science and Technology, 2022",
+    "predicted": "Education",
+    "method": "fallback"
+  },
+  {
+    "line": "Certified Kubernetes Application Developer (2023)",
+    "predicted": "Certifications",
+    "method": "fallback"
+  }
+]

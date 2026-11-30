@@ -1,0 +1,25 @@
+{
+  "focus_level": {
+    "score": 0.0,
+    "mean_latency_seconds": 0.177,
+    "coefficient_of_variation": 1.2
+  },
+  "distraction_frequency": {
+    "score": 83.3,
+    "spike_count": 1,
+    "spike_question_ids": [
+      "hr-q04"
+    ],
+    "median_latency_seconds": 0.086
+  },
+  "verbal_hesitation": {
+    "average_rate_per_100_words": 3.33,
+    "note": "Speech disfluency signal, reused from Day 27 -- NOT a substitute for physical nervous gestures, which this project cannot observe without a camera."
+  },
+  "not_implemented": [
+    "eye_movement_gaze_stability",
+    "head_movement",
+    "facial_engagement",
+    "nervous_gestures_physical"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "overall_score": 42.7,
+  "skill_breakdown": {
+    "java": 42.4,
+    "concurrency": 74.4,
+    "jvm": 43.2,
+    "performance": 43.2,
+    "architecture": 10.4
+  },
+  "answer_evaluations": [
+    {
+      "question_id": "tech-java-advanced-c01",
+      "domain": "java",
+      "tier": "advanced",
+      "skill_tags": [
+        "java",
+        "concurrency"
+      ],
+      "overall_technical_score": 74.4,
+      "classification": "deep",
+      "accuracy": {
+        "score": 100.0,
+        "coverage_ratio": 1.0,
+        "matched_concepts": [
+          "double-checked locking",
+          "synchronized keyword",
+          "enum singleton",
+          "eager vs lazy trade-off"
+        ],
+        "missing_concepts": []
+      },
+      "depth": {
+        "score": 92.0,
+        "word_count": 46,
+        "word_target": 50
+      },
+      "logical_reasoning": {
+        "score": 50.0,
+        "connector_hits": [
+          "because",
+          "since"
+        ]
+      },
+      "real_world_applicability": {
+        "score": 30.0,
+        "has_concrete_grounding": false
+      }
+    },
+    {
+      "question_id": "tech-java-advanced-c02",
+      "domain": "java",
+      "tier": "advanced",
+      "skill_tags": [
+        "jvm",
+        "performance"
+      ],
+      "overall_technical_score": 43.2,
+      "classification": "moderate",
+      "accuracy": {
+        "score": 75.0,
+        "coverage_ratio": 0.75,
+        "matched_concepts": [
+          "heap for objects",
+          "stack for method frames/locals",
+          "metaspace for class metadata"
+        ],
+        "missing_concepts": [
+          "mentions tuning implications"
+        ]
+      },
+      "depth": {
+        "score": 36.0,
+        "word_count": 18,
+        "word_target": 50
+      },
+      "logical_reasoning": {
+        "score": 0.0,
+        "connector_hits": []
+      },
+      "real_world_applicability": {
+        "score": 30.0,
+        "has_concrete_grounding": false
+      }
+    },
+    {
+      "question_id": "tech-java-advanced-s01",
+      "domain": "java",
+      "tier": "advanced",
+      "skill_tags": [
+        "java",
+        "architecture"
+      ],
+      "overall_technical_score": 10.4,
+      "classification": "shallow",
+      "accuracy": {
+        "score": 0.0,
+        "coverage_ratio": 0.0,
+        "matched_concepts": [],
+        "missing_concepts": [
+          "partitioning for ordering",
+          "idempotency",
+          "backpressure handling",
+          "observability/monitoring"
+        ]
+      },
+      "depth": {
+        "score": 22.0,
+        "word_count": 11,
+        "word_target": 50
+      },
+      "logical_reasoning": {
+        "score": 0.0,
+        "connector_hits": []
+      },
+      "real_world_applicability": {
+        "score": 30.0,
+        "has_concrete_grounding": false
+      }
+    }
+  ]
+}

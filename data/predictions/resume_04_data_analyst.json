@@ -1,0 +1,72 @@
+[
+  {
+    "line": "Name: Karthik Iyer",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Designation: Data Analyst",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Location: Chennai, India",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Email: karthik.iyer@example.com",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Phone: +91-90000-00004",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Summary:",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "2.5 years analyzing business data to drive product decisions.",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Skills: SQL, Python, Power BI, Excel, Statistics, Data Visualization, Pandas",
+    "predicted": "Skills",
+    "method": "fallback"
+  },
+  {
+    "line": "- Data Analyst, Finlytics Corp (Feb 2023 - Present)",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "Built dashboards tracking KPIs for 5 business units.",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "- Business Analyst Intern, Quantify Analytics (Jan 2022 - Dec 2022)",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "Automated monthly reporting, saving 10 hours/week.",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "- B.Sc in Statistics, Loyola College Chennai, 2022",
+    "predicted": "Education",
+    "method": "heading"
+  },
+  {
+    "line": "- Google Data Analytics Certificate (2022)",
+    "predicted": "Certifications",
+    "method": "heading"
+  }
+]

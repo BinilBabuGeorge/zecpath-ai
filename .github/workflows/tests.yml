@@ -4,6 +4,7 @@ jobs:
   pytest:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false          # one Python version failing must not cancel the other
       matrix:
         python-version: ["3.11", "3.12"]
     steps:

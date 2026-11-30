@@ -1,0 +1,124 @@
+[
+  {
+    "config": "jd_01_mern_developer.json",
+    "candidate_id": "resume_01_mern_developer",
+    "job_id": "jd_01_mern_developer",
+    "tag": "ELIGIBLE",
+    "overall_score": 50.3,
+    "score_zone": "shortlist",
+    "reasons": [
+      "Passed all configured gates; score-based zone: shortlist"
+    ],
+    "gates_applied": {
+      "mandatory_skills": true,
+      "experience_range": true
+    }
+  },
+  {
+    "config": "jd_01_mern_developer.json",
+    "candidate_id": "resume_13_fresher_no_experience",
+    "job_id": "jd_01_mern_developer",
+    "tag": "REJECTED",
+    "overall_score": 29.5,
+    "score_zone": "n/a (hard gate failed before scoring was consulted)",
+    "reasons": [
+      "Missing mandatory skill(s): Node.js",
+      "Experience (0.0y) below minimum (1.0y)"
+    ],
+    "gates_applied": {
+      "mandatory_skills": false,
+      "experience_range": false
+    }
+  },
+  {
+    "config": "jd_01_mern_developer.json",
+    "candidate_id": "resume_16_senior_backend_lead",
+    "job_id": "jd_01_mern_developer",
+    "tag": "ELIGIBLE",
+    "overall_score": 49.5,
+    "score_zone": "shortlist",
+    "reasons": [
+      "Passed all configured gates; score-based zone: shortlist"
+    ],
+    "gates_applied": {
+      "mandatory_skills": true,
+      "experience_range": true
+    }
+  },
+  {
+    "config": "jd_01_mern_developer.json",
+    "candidate_id": "resume_11_python_backend_dev",
+    "job_id": "jd_01_mern_developer",
+    "tag": "REJECTED",
+    "overall_score": 34.9,
+    "score_zone": "n/a (hard gate failed before scoring was consulted)",
+    "reasons": [
+      "Missing mandatory skill(s): React.js, Node.js"
+    ],
+    "gates_applied": {
+      "mandatory_skills": false,
+      "experience_range": true
+    }
+  },
+  {
+    "config": "jd_01_junior_track.json",
+    "candidate_id": "resume_01_mern_developer",
+    "job_id": "jd_01_mern_developer",
+    "tag": "ELIGIBLE",
+    "overall_score": 50.3,
+    "score_zone": "shortlist",
+    "reasons": [
+      "Passed all configured gates; score-based zone: shortlist"
+    ],
+    "gates_applied": {
+      "mandatory_skills": true
+    }
+  },
+  {
+    "config": "jd_01_junior_track.json",
+    "candidate_id": "resume_13_fresher_no_experience",
+    "job_id": "jd_01_mern_developer",
+    "tag": "REVIEW",
+    "overall_score": 29.5,
+    "score_zone": "review",
+    "reasons": [
+      "Passed all configured gates; score-based zone: review"
+    ],
+    "gates_applied": {
+      "mandatory_skills": true
+    }
+  },
+  {
+    "config": "jd_02_sales_executive.json",
+    "candidate_id": "resume_03_sales_executive",
+    "job_id": "jd_02_sales_executive",
+    "tag": "ELIGIBLE",
+    "overall_score": 61.4,
+    "score_zone": "shortlist",
+    "reasons": [
+      "Availability/notice-period NOT evaluated -- not captured on resumes by this system's design; ask on the AI screening call instead."
+    ],
+    "gates_applied": {
+      "mandatory_skills": true,
+      "experience_range": true,
+      "location": true
+    }
+  },
+  {
+    "config": "jd_02_sales_executive.json",
+    "candidate_id": "resume_05_hr_executive",
+    "job_id": "jd_02_sales_executive",
+    "tag": "REJECTED",
+    "overall_score": 27.6,
+    "score_zone": "n/a (hard gate failed before scoring was consulted)",
+    "reasons": [
+      "Missing mandatory skill(s): Salesforce",
+      "Availability/notice-period NOT evaluated -- not captured on resumes by this system's design; ask on the AI screening call instead."
+    ],
+    "gates_applied": {
+      "mandatory_skills": false,
+      "experience_range": true,
+      "location": true
+    }
+  }
+]

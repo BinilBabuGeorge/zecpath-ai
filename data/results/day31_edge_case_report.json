@@ -1,0 +1,146 @@
+{
+  "main_call": {
+    "call_complete": true,
+    "outcome_log": [
+      {
+        "action": "passthrough",
+        "message": "Thanks, that's helpful.",
+        "edge_case_type": "none",
+        "call_ended": false,
+        "underlying_action": {
+          "action_type": "advance",
+          "message": "Thanks, that's helpful.",
+          "category": "introduction",
+          "attempt_number": 1,
+          "reason": "Answer was complete and on-topic.",
+          "quality": "ok"
+        },
+        "notes": []
+      },
+      {
+        "action": "retry_audio",
+        "message": "Sorry, I couldn't hear that clearly -- could you say that again, a little closer to the mic?",
+        "edge_case_type": "poor_audio",
+        "call_ended": false,
+        "underlying_action": null,
+        "notes": [
+          "Audio confidence 0.3 classified 'poor' (attempt 1)."
+        ]
+      },
+      {
+        "action": "passthrough",
+        "message": "Thanks, that's helpful.",
+        "edge_case_type": "none",
+        "call_ended": false,
+        "underlying_action": {
+          "action_type": "advance",
+          "message": "Thanks, that's helpful.",
+          "category": "education",
+          "attempt_number": 1,
+          "reason": "Answer was complete and on-topic.",
+          "quality": "ok"
+        },
+        "notes": []
+      },
+      {
+        "action": "clarify_language",
+        "message": "I want to make sure I get this right -- could you answer that in English?",
+        "edge_case_type": "language_mismatch",
+        "call_ended": false,
+        "underlying_action": null,
+        "notes": [
+          "Detected language 'hi', expected 'en' (attempt 1)."
+        ]
+      },
+      {
+        "action": "passthrough",
+        "message": "Thanks, that's helpful.",
+        "edge_case_type": "none",
+        "call_ended": false,
+        "underlying_action": {
+          "action_type": "advance",
+          "message": "Thanks, that's helpful.",
+          "category": "experience",
+          "attempt_number": 1,
+          "reason": "Answer was complete and on-topic.",
+          "quality": "ok"
+        },
+        "notes": []
+      },
+      {
+        "action": "crash_guard_skip",
+        "message": "Let's move on to the next question.",
+        "edge_case_type": "none",
+        "call_ended": false,
+        "underlying_action": {
+          "action_type": "polite_skip",
+          "message": "That's alright, let's move on to the next question.",
+          "category": "skills",
+          "attempt_number": 0,
+          "reason": "Unexpected error while processing this turn, safely skipped: AttributeError: 'NoneType' object has no attribute 'strip'",
+          "quality": null
+        },
+        "notes": [
+          "Unexpected error while processing this turn, safely skipped: AttributeError: 'NoneType' object has no attribute 'strip'"
+        ]
+      },
+      {
+        "action": "passthrough",
+        "message": "Thanks, that's helpful.",
+        "edge_case_type": "none",
+        "call_ended": true,
+        "underlying_action": {
+          "action_type": "advance",
+          "message": "Thanks, that's helpful.",
+          "category": "location",
+          "attempt_number": 1,
+          "reason": "Answer was complete and on-topic.",
+          "quality": "ok"
+        },
+        "notes": []
+      }
+    ]
+  },
+  "consecutive_failure_call": {
+    "call_ended_early": true,
+    "outcome_log": [
+      {
+        "action": "retry_audio",
+        "message": "Sorry, I couldn't hear that clearly -- could you say that again, a little closer to the mic?",
+        "edge_case_type": "poor_audio",
+        "call_ended": false,
+        "underlying_action": null,
+        "notes": [
+          "Audio confidence 0.3 classified 'poor' (attempt 1)."
+        ]
+      },
+      {
+        "action": "safety_fallback_skip",
+        "message": "No problem, let's move on to the next question.",
+        "edge_case_type": "poor_audio",
+        "call_ended": false,
+        "underlying_action": {
+          "action_type": "polite_skip",
+          "message": "That's alright, let's move on to the next question.",
+          "category": "introduction",
+          "attempt_number": 0,
+          "reason": "Persistent poor audio on this question after 2 attempts.",
+          "quality": null
+        },
+        "notes": [
+          "Skipped this question after repeated poor-audio attempts."
+        ]
+      },
+      {
+        "action": "safety_fallback_end_call",
+        "message": "It looks like we're having trouble with the call quality. Let's stop here -- we'll be in touch to reschedule.",
+        "edge_case_type": "none",
+        "call_ended": true,
+        "underlying_action": null,
+        "notes": [
+          "3 consecutive edge-case turns -- likely a systemic call-quality issue, not per-question bad luck."
+        ]
+      }
+    ]
+  }
+}

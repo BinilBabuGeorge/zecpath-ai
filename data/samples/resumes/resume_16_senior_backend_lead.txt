@@ -1,0 +1,31 @@
+Name: Arjun Nair
+Designation: Senior Full Stack Developer / Tech Lead
+Location: Bengaluru, India
+Email: arjun.nair@example.com
+Phone: +91-90000-00070
+
+Summary:
+6.5 years building and leading full-stack teams on the MERN stack, from
+greenfield product builds to scaling systems past 500k daily users.
+
+Skills: React.js, Node.js, Express.js, MongoDB, REST APIs, Git, Docker,
+Kubernetes, TypeScript, CI/CD, System Design
+
+Experience:
+- Tech Lead, Full Stack, Orbital Systems (Jan 2023 - Present)
+  Lead a 5-engineer team building the core product on React/Node/MongoDB;
+  own architecture decisions and code review standards; set up CI/CD
+  pipelines cutting deploy time from 40 minutes to 6.
+- Senior Software Engineer, Brightwave Technologies (Jun 2020 - Dec 2022)
+  Built and scaled REST APIs serving 500k+ daily active users; migrated
+  monolith to containerized services with Docker and Kubernetes.
+- Software Engineer, Nimbus Labs (Jul 2018 - May 2020)
+  Built React components and Express/MongoDB backends for an internal
+  analytics platform.
+
+Education:
+- B.Tech in Computer Science, IIT Guwahati, 2018
+
+Certifications:
+- MongoDB Certified Developer Associate (2021)
+- Certified Kubernetes Application Developer (2022)

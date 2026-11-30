@@ -1,0 +1,53 @@
+{
+  "note": "Day 64 values are as recorded in docs/day64_improvement_list.md.",
+  "rows": [
+    {
+      "id": "UX-02",
+      "what": "Recruiter report summary lines cut off or unbalanced",
+      "unit": "reports affected",
+      "day64": 15,
+      "day65": 0,
+      "met": true
+    },
+    {
+      "id": "UX-03",
+      "what": "Error messages that do not name a field or say what to send",
+      "unit": "messages",
+      "day64": 4,
+      "day65": 0,
+      "met": true
+    },
+    {
+      "id": "ACC-10",
+      "what": "'Six months' read as years",
+      "unit": "years returned (goal 0.5)",
+      "day64": 6.0,
+      "day65": 0.5,
+      "met": true
+    },
+    {
+      "id": "UX-04",
+      "what": "A screening turn with no text is scored",
+      "unit": "score returned (goal: none)",
+      "day64": 13.6,
+      "day65": null,
+      "met": true
+    },
+    {
+      "id": "ENG-01",
+      "what": "A CI workflow exists",
+      "unit": "1 = present",
+      "day64": 0,
+      "day65": 1,
+      "met": true
+    },
+    {
+      "id": "ENG-04",
+      "what": ".gitattributes exists",
+      "unit": "1 = present",
+      "day64": 0,
+      "day65": 1,
+      "met": true
+    }
+  ]
+}

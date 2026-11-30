@@ -1,0 +1,481 @@
+{
+  "scenario_a_strong": {
+    "title": "A. Strong candidate (iterates, correct, efficient, clean, fast)",
+    "task_id": "coding-two-sum",
+    "task_type": "coding",
+    "difficulty": "intermediate",
+    "task_score": 98.5,
+    "metrics": [
+      {
+        "name": "correctness",
+        "score": 100.0,
+        "base_weight": 0.45,
+        "effective_weight": 0.45,
+        "assessed": true,
+        "explanation": "4/4 cases passed in the final run (hidden cases weigh 1.5x)."
+      },
+      {
+        "name": "efficiency",
+        "score": 100.0,
+        "base_weight": 0.2,
+        "effective_weight": 0.2,
+        "assessed": true,
+        "explanation": "Median passing runtime is 1.1x the reference (0 timeout(s)); raw 100, multiplied by pass fraction 1.00. Measured on the test inputs, not a complexity analysis."
+      },
+      {
+        "name": "code_quality",
+        "score": 100.0,
+        "base_weight": 0.15,
+        "effective_weight": 0.15,
+        "assessed": true,
+        "explanation": "Static analysis of the final snapshot (code never executed): no findings. Raw 100.0, counted at 100% because the solution passes 100%."
+      },
+      {
+        "name": "problem_solving",
+        "score": 85.0,
+        "base_weight": 0.1,
+        "effective_weight": 0.1,
+        "assessed": true,
+        "explanation": "Process proxy from the timeline: Ran the tests 2 times (checked own work while iterating). Improved from 20% to 100% passing across runs. Built the solution incrementally (3 snapshots)."
+      },
+      {
+        "name": "time",
+        "score": 100.0,
+        "base_weight": 0.1,
+        "effective_weight": 0.1,
+        "assessed": true,
+        "explanation": "Finished at 24% of the time limit; raw 100, multiplied by pass fraction 1.00 (fast and wrong earns nothing)."
+      }
+    ],
+    "flags": [],
+    "human_review_required": false,
+    "human_review_reasons": []
+  },
+  "scenario_b_overfit": {
+    "title": "B. Passes the visible samples only (possible special-casing)",
+    "task_id": "coding-two-sum",
+    "task_type": "coding",
+    "difficulty": "intermediate",
+    "task_score": 43.5,
+    "metrics": [
+      {
+        "name": "correctness",
+        "score": 40.0,
+        "base_weight": 0.45,
+        "effective_weight": 0.45,
+        "assessed": true,
+        "explanation": "2/4 cases passed in the final run (hidden cases weigh 1.5x)."
+      },
+      {
+        "name": "efficiency",
+        "score": 40.0,
+        "base_weight": 0.2,
+        "effective_weight": 0.2,
+        "assessed": true,
+        "explanation": "Median passing runtime is 1.0x the reference (0 timeout(s)); raw 100, multiplied by pass fraction 0.40. Measured on the test inputs, not a complexity analysis."
+      },
+      {
+        "name": "code_quality",
+        "score": 70.0,
+        "base_weight": 0.15,
+        "effective_weight": 0.15,
+        "assessed": true,
+        "explanation": "Static analysis of the final snapshot (code never executed): no findings. Raw 100.0, counted at 70% because the solution passes 40%."
+      },
+      {
+        "name": "problem_solving",
+        "score": 30.0,
+        "base_weight": 0.1,
+        "effective_weight": 0.1,
+        "assessed": true,
+        "explanation": "Process proxy from the timeline: Ran the tests once."
+      },
+      {
+        "name": "time",
+        "score": 40.0,
+        "base_weight": 0.1,
+        "effective_weight": 0.1,
+        "assessed": true,
+        "explanation": "Finished at 12% of the time limit; raw 100, multiplied by pass fraction 0.40 (fast and wrong earns nothing)."
+      }
+    ],
+    "flags": [
+      {
+        "code": "PASSES_VISIBLE_FAILS_HIDDEN",
+        "message": "Passes every visible case but fails most hidden ones -- possible special-casing of the samples."
+      }
+    ],
+    "human_review_required": true,
+    "human_review_reasons": [
+      "Passes visible cases but fails hidden ones (possible hard-coding)."
+    ]
+  },
+  "scenario_c_slow_messy": {
+    "title": "C. Correct but slow, messy and late (95% of the time limit)",
+    "task_id": "coding-two-sum",
+    "task_type": "coding",
+    "difficulty": "intermediate",
+    "task_score": 67.9,
+    "metrics": [
+      {
+        "name": "correctness",
+        "score": 100.0,
+        "base_weight": 0.45,
+        "effective_weight": 0.45,
+        "assessed": true,
+        "explanation": "4/4 cases passed in the final run (hidden cases weigh 1.5x)."
+      },
+      {
+        "name": "efficiency",
+        "score": 4.6,
+        "base_weight": 0.2,
+        "effective_weight": 0.2,
+        "assessed": true,
+        "explanation": "Median passing runtime is 9.2x the reference (0 timeout(s)); raw 5, multiplied by pass fraction 1.00. Measured on the test inputs, not a complexity analysis."
+      },
+      {
+        "name": "code_quality",
+        "score": 67.0,
+        "base_weight": 0.15,
+        "effective_weight": 0.15,
+        "assessed": true,
+        "explanation": "Static analysis of the final snapshot (code never executed): DEEP_NESTING@2; BAD_PRACTICE@2; NAMING; MISSING_DOCSTRING; BAD_PRACTICE@10. Raw 67.0, counted at 100% because the solution passes 100%."
+      },
+      {
+        "name": "problem_solving",
+        "score": 55.0,
+        "base_weight": 0.1,
+        "effective_weight": 0.1,
+        "assessed": true,
+        "explanation": "Process proxy from the timeline: Ran the tests once. Passed everything on the first run."
+      },
+      {
+        "name": "time",
+        "score": 64.0,
+        "base_weight": 0.1,
+        "effective_weight": 0.1,
+        "assessed": true,
+        "explanation": "Finished at 95% of the time limit; raw 64, multiplied by pass fraction 1.00 (fast and wrong earns nothing)."
+      }
+    ],
+    "flags": [],
+    "human_review_required": false,
+    "human_review_reasons": []
+  },
+  "scenario_d_fast_wrong": {
+    "title": "D. Fast and wrong (submits at 4% of the limit, nothing passes)",
+    "task_id": "coding-two-sum",
+    "task_type": "coding",
+    "difficulty": "intermediate",
+    "task_score": 10.5,
+    "metrics": [
+      {
+        "name": "correctness",
+        "score": 0.0,
+        "base_weight": 0.45,
+        "effective_weight": 0.45,
+        "assessed": true,
+        "explanation": "0/4 cases passed in the final run (hidden cases weigh 1.5x)."
+      },
+      {
+        "name": "efficiency",
+        "score": 0.0,
+        "base_weight": 0.2,
+        "effective_weight": 0.2,
+        "assessed": true,
+        "explanation": "No passing case to measure, so no efficiency credit (fast and wrong earns nothing)."
+      },
+      {
+        "name": "code_quality",
+        "score": 50.0,
+        "base_weight": 0.15,
+        "effective_weight": 0.15,
+        "assessed": true,
+        "explanation": "Static analysis of the final snapshot (code never executed): no findings. Raw 100.0, counted at 50% because the solution passes 0%."
+      },
+      {
+        "name": "problem_solving",
+        "score": 30.0,
+        "base_weight": 0.1,
+        "effective_weight": 0.1,
+        "assessed": true,
+        "explanation": "Process proxy from the timeline: Ran the tests once."
+      },
+      {
+        "name": "time",
+        "score": 0.0,
+        "base_weight": 0.1,
+        "effective_weight": 0.1,
+        "assessed": true,
+        "explanation": "Finished at 4% of the time limit; raw 100, multiplied by pass fraction 0.00 (fast and wrong earns nothing)."
+      }
+    ],
+    "flags": [],
+    "human_review_required": false,
+    "human_review_reasons": []
+  },
+  "scenario_e_javascript": {
+    "title": "E. JavaScript debugging task (quality not assessable, weight redistributed)",
+    "task_id": "debug-filter",
+    "task_type": "debugging",
+    "difficulty": "basics",
+    "task_score": 96.5,
+    "metrics": [
+      {
+        "name": "correctness",
+        "score": 100.0,
+        "base_weight": 0.55,
+        "effective_weight": 0.6471,
+        "assessed": true,
+        "explanation": "4/4 cases passed in the final run (hidden cases weigh 1.5x)."
+      },
+      {
+        "name": "efficiency",
+        "score": null,
+        "base_weight": 0.0,
+        "effective_weight": 0.0,
+        "assessed": false,
+        "explanation": "Not assessed: no reference runtime for this task."
+      },
+      {
+        "name": "code_quality",
+        "score": null,
+        "base_weight": 0.15,
+        "effective_weight": 0.0,
+        "assessed": false,
+        "explanation": "Not assessed: static quality analysis supports Python only (task language: javascript)."
+      },
+      {
+        "name": "problem_solving",
+        "score": 85.0,
+        "base_weight": 0.2,
+        "effective_weight": 0.2353,
+        "assessed": true,
+        "explanation": "Process proxy from the timeline: Ran the tests 2 times (checked own work while iterating). Improved from 50% to 100% passing across runs. Built the solution incrementally (3 snapshots)."
+      },
+      {
+        "name": "time",
+        "score": 100.0,
+        "base_weight": 0.1,
+        "effective_weight": 0.1176,
+        "assessed": true,
+        "explanation": "Finished at 18% of the time limit; raw 100, multiplied by pass fraction 1.00 (fast and wrong earns nothing)."
+      }
+    ],
+    "flags": [],
+    "human_review_required": false,
+    "human_review_reasons": []
+  },
+  "full_mixed_test": {
+    "overall_score": 98.1,
+    "score_band": "strong",
+    "integrity_risk_tag": "medium",
+    "automated_decision": "none",
+    "human_review_required": true,
+    "human_review_reasons": [
+      "design-url-shortener: System-design scoring is a keyword proxy and can be gamed; a person must read the write-up.",
+      "Interview integrity tag is MEDIUM (Day 49): review the session before relying on this score."
+    ],
+    "tasks": [
+      {
+        "task_id": "coding-two-sum",
+        "task_type": "coding",
+        "difficulty": "intermediate",
+        "task_score": 98.5,
+        "metrics": [
+          {
+            "name": "correctness",
+            "score": 100.0,
+            "base_weight": 0.45,
+            "effective_weight": 0.45,
+            "assessed": true,
+            "explanation": "4/4 cases passed in the final run (hidden cases weigh 1.5x)."
+          },
+          {
+            "name": "efficiency",
+            "score": 100.0,
+            "base_weight": 0.2,
+            "effective_weight": 0.2,
+            "assessed": true,
+            "explanation": "Median passing runtime is 1.1x the reference (0 timeout(s)); raw 100, multiplied by pass fraction 1.00. Measured on the test inputs, not a complexity analysis."
+          },
+          {
+            "name": "code_quality",
+            "score": 100.0,
+            "base_weight": 0.15,
+            "effective_weight": 0.15,
+            "assessed": true,
+            "explanation": "Static analysis of the final snapshot (code never executed): no findings. Raw 100.0, counted at 100% because the solution passes 100%."
+          },
+          {
+            "name": "problem_solving",
+            "score": 85.0,
+            "base_weight": 0.1,
+            "effective_weight": 0.1,
+            "assessed": true,
+            "explanation": "Process proxy from the timeline: Ran the tests 2 times (checked own work while iterating). Improved from 20% to 100% passing across runs. Built the solution incrementally (3 snapshots)."
+          },
+          {
+            "name": "time",
+            "score": 100.0,
+            "base_weight": 0.1,
+            "effective_weight": 0.1,
+            "assessed": true,
+            "explanation": "Finished at 24% of the time limit; raw 100, multiplied by pass fraction 1.00 (fast and wrong earns nothing)."
+          }
+        ],
+        "flags": [],
+        "human_review_required": false,
+        "human_review_reasons": []
+      },
+      {
+        "task_id": "debug-filter",
+        "task_type": "debugging",
+        "difficulty": "basics",
+        "task_score": 96.5,
+        "metrics": [
+          {
+            "name": "correctness",
+            "score": 100.0,
+            "base_weight": 0.55,
+            "effective_weight": 0.6471,
+            "assessed": true,
+            "explanation": "4/4 cases passed in the final run (hidden cases weigh 1.5x)."
+          },
+          {
+            "name": "efficiency",
+            "score": null,
+            "base_weight": 0.0,
+            "effective_weight": 0.0,
+            "assessed": false,
+            "explanation": "Not assessed: no reference runtime for this task."
+          },
+          {
+            "name": "code_quality",
+            "score": null,
+            "base_weight": 0.15,
+            "effective_weight": 0.0,
+            "assessed": false,
+            "explanation": "Not assessed: static quality analysis supports Python only (task language: javascript)."
+          },
+          {
+            "name": "problem_solving",
+            "score": 85.0,
+            "base_weight": 0.2,
+            "effective_weight": 0.2353,
+            "assessed": true,
+            "explanation": "Process proxy from the timeline: Ran the tests 2 times (checked own work while iterating). Improved from 50% to 100% passing across runs. Built the solution incrementally (3 snapshots)."
+          },
+          {
+            "name": "time",
+            "score": 100.0,
+            "base_weight": 0.1,
+            "effective_weight": 0.1176,
+            "assessed": true,
+            "explanation": "Finished at 18% of the time limit; raw 100, multiplied by pass fraction 1.00 (fast and wrong earns nothing)."
+          }
+        ],
+        "flags": [],
+        "human_review_required": false,
+        "human_review_reasons": []
+      },
+      {
+        "task_id": "design-url-shortener",
+        "task_type": "system_design",
+        "difficulty": "advanced",
+        "task_score": 98.7,
+        "metrics": [
+          {
+            "name": "correctness",
+            "score": 100.0,
+            "base_weight": 0.6,
+            "effective_weight": 0.6,
+            "assessed": true,
+            "explanation": "Design coverage proxy: 4/4 required components mentioned (missing: none)."
+          },
+          {
+            "name": "efficiency",
+            "score": null,
+            "base_weight": 0.0,
+            "effective_weight": 0.0,
+            "assessed": false,
+            "explanation": ""
+          },
+          {
+            "name": "code_quality",
+            "score": null,
+            "base_weight": 0.0,
+            "effective_weight": 0.0,
+            "assessed": false,
+            "explanation": ""
+          },
+          {
+            "name": "problem_solving",
+            "score": 100.0,
+            "base_weight": 0.3,
+            "effective_weight": 0.3,
+            "assessed": true,
+            "explanation": "Reasoning-marker proxy: 8 distinct trade-off/reasoning term(s) found."
+          },
+          {
+            "name": "time",
+            "score": 86.7,
+            "base_weight": 0.1,
+            "effective_weight": 0.1,
+            "assessed": true,
+            "explanation": "Finished at 67% of the time limit; raw 87, multiplied by pass fraction 1.00 (fast and wrong earns nothing)."
+          }
+        ],
+        "flags": [
+          {
+            "code": "DESIGN_PROXY_SCORING",
+            "message": "Scored by component keywords and reasoning markers only."
+          }
+        ],
+        "human_review_required": true,
+        "human_review_reasons": [
+          "System-design scoring is a keyword proxy and can be gamed; a person must read the write-up."
+        ]
+      }
+    ],
+    "capture_summary": {
+      "coding-two-sum": {
+        "snapshot_count": 3,
+        "snapshot_total_chars": 598,
+        "run_count": 2,
+        "stdout_stderr_tail_chars": 0,
+        "design_text_chars": 0
+      },
+      "debug-filter": {
+        "snapshot_count": 3,
+        "snapshot_total_chars": 132,
+        "run_count": 2,
+        "stdout_stderr_tail_chars": 0,
+        "design_text_chars": 0
+      },
+      "design-url-shortener": {
+        "snapshot_count": 0,
+        "snapshot_total_chars": 0,
+        "run_count": 0,
+        "stdout_stderr_tail_chars": 0,
+        "design_text_chars": 335
+      }
+    },
+    "not_implemented": {
+      "sandboxed_code_execution": "This engine never runs candidate code. Execution results must come from an isolated sandbox runner (no network, CPU/memory/time limits, ephemeral filesystem) that does not exist yet.",
+      "complexity_analysis": "Efficiency is measured runtime versus a reference on the test inputs; no big-O inference is done.",
+      "plagiarism_or_ai_generated_code_detection": "Not attempted; similarity and authorship detection are separate, unvalidated problems.",
+      "non_python_code_quality": "AST quality analysis supports Python only; other languages are not assessed and their weight is redistributed.",
+      "screen_recording_and_paste_detection": "PRD Phases 67-68 evidence (screen capture, copy-paste events) is not built; it would extend Day 49's event model."
+    },
+    "caveats": [
+      "Scores are only as good as the test cases: weak or leaky tests produce misleading correctness scores.",
+      "Time is a weak signal of skill; it carries low weight, is gated by correctness, and scales with approved accommodations.",
+      "The problem-solving score is a process proxy from run/snapshot behaviour, not a measure of reasoning.",
+      "System-design scoring uses keywords and can be gamed; it always needs human review.",
+      "Weights and thresholds are reasoned, not calibrated -- no labelled machine-test data exists.",
+      "Candidates must consent to code and snapshot capture; consent infrastructure does not exist yet (Day 43 finding).",
+      "Captured code can contain personal data; retention and access controls are not built."
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "candidate_a_full_technical": {
+    "candidate_id": "CAND-A",
+    "role_type": "technical",
+    "hiring_fit_percentage": 83.5,
+    "decision": "selected",
+    "weights_used": {
+      "ats": 0.4,
+      "screening": 0.15,
+      "hr_interview": 0.45
+    },
+    "missing_rounds": [],
+    "contributions": [
+      {
+        "round_name": "ats",
+        "raw_score": 82.0,
+        "base_weight": 0.4,
+        "effective_weight": 0.4,
+        "contribution": 32.8,
+        "included": true
+      },
+      {
+        "round_name": "screening",
+        "raw_score": 74.0,
+        "base_weight": 0.15,
+        "effective_weight": 0.15,
+        "contribution": 11.1,
+        "included": true
+      },
+      {
+        "round_name": "hr_interview",
+        "raw_score": 88.0,
+        "base_weight": 0.45,
+        "effective_weight": 0.45,
+        "contribution": 39.6,
+        "included": true
+      }
+    ]
+  },
+  "candidate_a_full_non_technical": {
+    "candidate_id": "CAND-A",
+    "role_type": "non_technical",
+    "hiring_fit_percentage": 84.4,
+    "decision": "selected",
+    "weights_used": {
+      "ats": 0.25,
+      "screening": 0.15,
+      "hr_interview": 0.6
+    },
+    "missing_rounds": [],
+    "contributions": [
+      {
+        "round_name": "ats",
+        "raw_score": 82.0,
+        "base_weight": 0.25,
+        "effective_weight": 0.25,
+        "contribution": 20.5,
+        "included": true
+      },
+      {
+        "round_name": "screening",
+        "raw_score": 74.0,
+        "base_weight": 0.15,
+        "effective_weight": 0.15,
+        "contribution": 11.1,
+        "included": true
+      },
+      {
+        "round_name": "hr_interview",
+        "raw_score": 88.0,
+        "base_weight": 0.6,
+        "effective_weight": 0.6,
+        "contribution": 52.8,
+        "included": true
+      }
+    ]
+  },
+  "candidate_b_missing_screening": {
+    "candidate_id": "CAND-B",
+    "role_type": "technical",
+    "hiring_fit_percentage": 85.18,
+    "decision": "selected",
+    "weights_used": {
+      "ats": 0.4,
+      "screening": 0.15,
+      "hr_interview": 0.45
+    },
+    "missing_rounds": [
+      "screening"
+    ],
+    "contributions": [
+      {
+        "round_name": "ats",
+        "raw_score": 82.0,
+        "base_weight": 0.4,
+        "effective_weight": 0.470588,
+        "contribution": 38.59,
+        "included": true
+      },
+      {
+        "round_name": "screening",
+        "raw_score": null,
+        "base_weight": 0.15,
+        "effective_weight": 0.0,
+        "contribution": 0.0,
+        "included": false
+      },
+      {
+        "round_name": "hr_interview",
+        "raw_score": 88.0,
+        "base_weight": 0.45,
+        "effective_weight": 0.529412,
+        "contribution": 46.59,
+        "included": true
+      }
+    ]
+  },
+  "candidate_c_weak": {
+    "candidate_id": "CAND-C",
+    "role_type": "technical",
+    "hiring_fit_percentage": 36.5,
+    "decision": "rejected",
+    "weights_used": {
+      "ats": 0.4,
+      "screening": 0.15,
+      "hr_interview": 0.45
+    },
+    "missing_rounds": [],
+    "contributions": [
+      {
+        "round_name": "ats",
+        "raw_score": 35.0,
+        "base_weight": 0.4,
+        "effective_weight": 0.4,
+        "contribution": 14.0,
+        "included": true
+      },
+      {
+        "round_name": "screening",
+        "raw_score": 30.0,
+        "base_weight": 0.15,
+        "effective_weight": 0.15,
+        "contribution": 4.5,
+        "included": true
+      },
+      {
+        "round_name": "hr_interview",
+        "raw_score": 40.0,
+        "base_weight": 0.45,
+        "effective_weight": 0.45,
+        "contribution": 18.0,
+        "included": true
+      }
+    ]
+  }
+}

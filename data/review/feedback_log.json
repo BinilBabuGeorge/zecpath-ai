@@ -1,0 +1,14 @@
+{
+  "_note": "Reviewer feedback for the Day 64 internal review. EMPTY until a review session is held: nothing here is invented. Add one object per comment to 'entries' (fields below), then run `python run_day64_internal_review.py`; each entry becomes a triage item FB-001, FB-002, ... in the improvement list and is counted in the report.",
+  "fields": {
+    "reviewer": "name or initials",
+    "role": "mentor | reviewer | recruiter | developer",
+    "date": "YYYY-MM-DD",
+    "stage": "ATS | Screening | HR | Technical | Machine test | Decision | Reports | API | Docs | General",
+    "kind": "accuracy | ux | performance | engineering | governance",
+    "comment": "what they observed, in their words",
+    "severity": "1 (nice to have) to 5 (blocks use)",
+    "suggestion": "what they would change (optional)"
+  },
+  "entries": []
+}

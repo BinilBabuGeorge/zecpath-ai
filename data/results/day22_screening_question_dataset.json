@@ -1,0 +1,566 @@
+{
+  "jd_only": {
+    "jd_01_mern_developer": [
+      {
+        "id": "jd_01_mern_developer-q01",
+        "category": "introduction",
+        "text": "Could you briefly introduce yourself and walk me through your professional background?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "template",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q02",
+        "category": "education",
+        "text": "This role prefers candidates with B.Tech/B.E. in Computer Science or related field. Could you tell me about your educational background in that context?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "medium",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q03",
+        "category": "experience",
+        "text": "Could you walk me through your professional experience, starting with your most recent role?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "template",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q04",
+        "category": "skills",
+        "text": "Could you describe your experience with CI/CD?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q05",
+        "category": "skills",
+        "text": "Could you describe your experience with Docker?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q06",
+        "category": "skills",
+        "text": "Could you describe your experience with Express.js?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q07",
+        "category": "location",
+        "text": "What is your current location, and are you open to relocating or working on-site/hybrid for this role?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "medium",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q08",
+        "category": "salary",
+        "text": "This role's budgeted range is 800000-1400000 INR. Could you share your current compensation and expectations?",
+        "expected_answer_type": "number",
+        "mandatory": true,
+        "scoring_importance": "medium",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q09",
+        "category": "notice_period",
+        "text": "What is your current notice period, or how soon would you be able to join if selected?",
+        "expected_answer_type": "duration",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "template",
+        "language": "en"
+      }
+    ],
+    "jd_02_sales_executive": [
+      {
+        "id": "jd_02_sales_executive-q01",
+        "category": "introduction",
+        "text": "Could you briefly introduce yourself and walk me through your professional background?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "template",
+        "language": "en"
+      },
+      {
+        "id": "jd_02_sales_executive-q02",
+        "category": "education",
+        "text": "This role prefers candidates with Bachelor's degree in any discipline (BBA preferred). Could you tell me about your educational background in that context?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "medium",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_02_sales_executive-q03",
+        "category": "experience",
+        "text": "Could you walk me through your professional experience, starting with your most recent role?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "template",
+        "language": "en"
+      },
+      {
+        "id": "jd_02_sales_executive-q04",
+        "category": "skills",
+        "text": "Could you describe your experience with CRM?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_02_sales_executive-q05",
+        "category": "skills",
+        "text": "Could you describe your experience with Cold Calling?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_02_sales_executive-q06",
+        "category": "skills",
+        "text": "Could you describe your experience with Lead Generation?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_02_sales_executive-q07",
+        "category": "location",
+        "text": "What is your current location, and are you open to relocating or working on-site/hybrid for this role?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "medium",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_02_sales_executive-q08",
+        "category": "salary",
+        "text": "This role's budgeted range is 400000-700000 INR. Could you share your current compensation and expectations?",
+        "expected_answer_type": "number",
+        "mandatory": true,
+        "scoring_importance": "medium",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_02_sales_executive-q09",
+        "category": "notice_period",
+        "text": "What is your current notice period, or how soon would you be able to join if selected?",
+        "expected_answer_type": "duration",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "template",
+        "language": "en"
+      }
+    ]
+  },
+  "personalized": {
+    "resume_01_mern_developer__vs__jd_01_mern_developer": [
+      {
+        "id": "jd_01_mern_developer-q01",
+        "category": "introduction",
+        "text": "Could you briefly introduce yourself and walk me through your professional background?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "template",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q02",
+        "category": "education",
+        "text": "This role prefers candidates with B.Tech/B.E. in Computer Science or related field. Could you tell me about your educational background in that context?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "medium",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q03",
+        "category": "experience",
+        "text": "This role is looking for 2.0-4.0 years of experience. You have approximately 5.2 years -- could you walk me through how your background lines up with this role?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q04",
+        "category": "skills",
+        "text": "Could you describe your experience with CI/CD?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q05",
+        "category": "skills",
+        "text": "Could you describe your experience with Docker?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q06",
+        "category": "skills",
+        "text": "Could you describe your experience with Express.js?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q07",
+        "category": "location",
+        "text": "What is your current location, and are you open to relocating or working on-site/hybrid for this role?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "medium",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q08",
+        "category": "salary",
+        "text": "This role's budgeted range is 800000-1400000 INR. Could you share your current compensation and expectations?",
+        "expected_answer_type": "number",
+        "mandatory": true,
+        "scoring_importance": "medium",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q09",
+        "category": "notice_period",
+        "text": "What is your current notice period, or how soon would you be able to join if selected?",
+        "expected_answer_type": "duration",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "template",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q10",
+        "category": "skills",
+        "text": "This role requires CI/CD, which we didn't find highlighted on your resume -- do you have hands-on experience with it?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "ats_followup",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q11",
+        "category": "skills",
+        "text": "This role requires Kubernetes, which we didn't find highlighted on your resume -- do you have hands-on experience with it?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "ats_followup",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q12",
+        "category": "skills",
+        "text": "You've listed Docker on your resume -- could you walk me through a specific project where you used it?",
+        "expected_answer_type": "free_text",
+        "mandatory": false,
+        "scoring_importance": "medium",
+        "source": "ats_followup",
+        "language": "en"
+      }
+    ],
+    "resume_14_no_education__vs__jd_01_mern_developer": [
+      {
+        "id": "jd_01_mern_developer-q01",
+        "category": "introduction",
+        "text": "Could you briefly introduce yourself and walk me through your professional background?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "template",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q02",
+        "category": "education",
+        "text": "This role prefers candidates with B.Tech/B.E. in Computer Science or related field. Could you tell me about your educational background in that context?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "medium",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q03",
+        "category": "experience",
+        "text": "This role is looking for 2.0-4.0 years of experience. You have approximately 6.5 years -- could you walk me through how your background lines up with this role?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q04",
+        "category": "skills",
+        "text": "Could you describe your experience with CI/CD?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q05",
+        "category": "skills",
+        "text": "Could you describe your experience with Docker?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q06",
+        "category": "skills",
+        "text": "Could you describe your experience with Express.js?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q07",
+        "category": "location",
+        "text": "What is your current location, and are you open to relocating or working on-site/hybrid for this role?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "medium",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q08",
+        "category": "salary",
+        "text": "This role's budgeted range is 800000-1400000 INR. Could you share your current compensation and expectations?",
+        "expected_answer_type": "number",
+        "mandatory": true,
+        "scoring_importance": "medium",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q09",
+        "category": "notice_period",
+        "text": "What is your current notice period, or how soon would you be able to join if selected?",
+        "expected_answer_type": "duration",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "template",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q10",
+        "category": "education",
+        "text": "We weren't able to find a formal education section on your application -- could you walk me through your educational background?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "ats_followup",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q11",
+        "category": "skills",
+        "text": "This role requires CI/CD, which we didn't find highlighted on your resume -- do you have hands-on experience with it?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "ats_followup",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q12",
+        "category": "skills",
+        "text": "This role requires Git, which we didn't find highlighted on your resume -- do you have hands-on experience with it?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "ats_followup",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q13",
+        "category": "skills",
+        "text": "You've listed Docker on your resume -- could you walk me through a specific project where you used it?",
+        "expected_answer_type": "free_text",
+        "mandatory": false,
+        "scoring_importance": "medium",
+        "source": "ats_followup",
+        "language": "en"
+      }
+    ],
+    "resume_11_python_backend_dev__vs__jd_01_mern_developer": [
+      {
+        "id": "jd_01_mern_developer-q01",
+        "category": "introduction",
+        "text": "Could you briefly introduce yourself and walk me through your professional background?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "template",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q02",
+        "category": "education",
+        "text": "This role prefers candidates with B.Tech/B.E. in Computer Science or related field. Could you tell me about your educational background in that context?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "medium",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q03",
+        "category": "experience",
+        "text": "This role is looking for 2.0-4.0 years of experience. You have approximately 5.7 years -- could you walk me through how your background lines up with this role?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q04",
+        "category": "skills",
+        "text": "Could you describe your experience with CI/CD?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q05",
+        "category": "skills",
+        "text": "Could you describe your experience with Docker?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q06",
+        "category": "skills",
+        "text": "Could you describe your experience with Express.js?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q07",
+        "category": "location",
+        "text": "What is your current location, and are you open to relocating or working on-site/hybrid for this role?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "medium",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q08",
+        "category": "salary",
+        "text": "This role's budgeted range is 800000-1400000 INR. Could you share your current compensation and expectations?",
+        "expected_answer_type": "number",
+        "mandatory": true,
+        "scoring_importance": "medium",
+        "source": "jd_derived",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q09",
+        "category": "notice_period",
+        "text": "What is your current notice period, or how soon would you be able to join if selected?",
+        "expected_answer_type": "duration",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "template",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q10",
+        "category": "skills",
+        "text": "This role requires CI/CD, which we didn't find highlighted on your resume -- do you have hands-on experience with it?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "ats_followup",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q11",
+        "category": "skills",
+        "text": "This role requires Express.js, which we didn't find highlighted on your resume -- do you have hands-on experience with it?",
+        "expected_answer_type": "free_text",
+        "mandatory": true,
+        "scoring_importance": "high",
+        "source": "ats_followup",
+        "language": "en"
+      },
+      {
+        "id": "jd_01_mern_developer-q12",
+        "category": "skills",
+        "text": "You've listed Docker on your resume -- could you walk me through a specific project where you used it?",
+        "expected_answer_type": "free_text",
+        "mandatory": false,
+        "scoring_importance": "medium",
+        "source": "ats_followup",
+        "language": "en"
+      }
+    ]
+  }
+}

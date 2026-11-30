@@ -1,0 +1,12 @@
+Name: Ritu Chawla
+Designation: UX Researcher
+Location: Bengaluru, India
+Email: ritu.chawla@example.com
+Phone: +91-90000-00031
+
+Experience:
+- UX Researcher, Formcraft Design (Jan 2024 - Present)
+Conducts user interviews and usability testing for the mobile app redesign.
+
+Education:
+- M.Des in Interaction Design, IDC School of Design, 2023

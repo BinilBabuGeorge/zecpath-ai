@@ -1,0 +1,44 @@
+{
+  "education": [
+    {
+      "raw_degree": "B.Sc",
+      "degree": "B.Sc",
+      "level": "Bachelor's",
+      "field_of_study": "Statistics",
+      "institution": "Christ University",
+      "year": 2018
+    },
+    {
+      "raw_degree": "M.Tech",
+      "degree": "M.Tech",
+      "level": "Master's",
+      "field_of_study": "Data Science",
+      "institution": "IIIT Bangalore",
+      "year": 2022
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Machine Learning - Specialty",
+      "issuer": "Amazon Web Services",
+      "year": 2023,
+      "category": "Cloud/DevOps"
+    },
+    {
+      "name": "Tableau Desktop Specialist",
+      "issuer": null,
+      "year": 2021,
+      "category": "Data/Analytics"
+    }
+  ],
+  "relevance": {
+    "overall_score": 100.0,
+    "degree_level_score": 100.0,
+    "field_match_score": 100.0,
+    "certification_bonus": 15.0,
+    "best_matching_degree": "M.Tech",
+    "matching_certifications": [
+      "Tableau Desktop Specialist"
+    ]
+  }
+}

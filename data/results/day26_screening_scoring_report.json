@@ -1,0 +1,237 @@
+{
+  "total_score": 81.0,
+  "consistency_findings": [
+    "Experience-years mismatch across answers ['t000', 't004']: values [3.0, 8.0] disagree by more than 1.0 year(s)."
+  ],
+  "question_scores": [
+    {
+      "turn_id": "t000",
+      "question_category": "introduction",
+      "quality": "ok",
+      "components": {
+        "clarity": {
+          "score": 50.0,
+          "note": null
+        },
+        "relevance": {
+          "score": 16.7,
+          "note": "Answer touched the expected topic but was mostly about something else."
+        },
+        "completeness": {
+          "score": 100.0,
+          "note": null
+        },
+        "consistency": {
+          "score": 40.0,
+          "note": "Experience-years conflicts with another answer in this call: [3.0, 8.0]."
+        }
+      },
+      "weighted_total": 47.3,
+      "notes": []
+    },
+    {
+      "turn_id": "t001",
+      "question_category": "education",
+      "quality": "ok",
+      "components": {
+        "clarity": {
+          "score": 100.0,
+          "note": null
+        },
+        "relevance": {
+          "score": 100.0,
+          "note": null
+        },
+        "completeness": {
+          "score": 100.0,
+          "note": null
+        },
+        "consistency": {
+          "score": 100.0,
+          "note": "No comparable field in another answer to cross-check against."
+        }
+      },
+      "weighted_total": 100.0,
+      "notes": []
+    },
+    {
+      "turn_id": "t002",
+      "question_category": "skills",
+      "quality": "ok",
+      "components": {
+        "clarity": {
+          "score": 100.0,
+          "note": null
+        },
+        "relevance": {
+          "score": 100.0,
+          "note": null
+        },
+        "completeness": {
+          "score": 100.0,
+          "note": null
+        },
+        "consistency": {
+          "score": 100.0,
+          "note": "No comparable field in another answer to cross-check against."
+        }
+      },
+      "weighted_total": 100.0,
+      "notes": []
+    },
+    {
+      "turn_id": "t003",
+      "question_category": "location",
+      "quality": "ok",
+      "components": {
+        "clarity": {
+          "score": 100.0,
+          "note": null
+        },
+        "relevance": {
+          "score": 100.0,
+          "note": null
+        },
+        "completeness": {
+          "score": 100.0,
+          "note": null
+        },
+        "consistency": {
+          "score": 100.0,
+          "note": "No comparable field in another answer to cross-check against."
+        }
+      },
+      "weighted_total": 100.0,
+      "notes": []
+    },
+    {
+      "turn_id": "t004",
+      "question_category": "experience",
+      "quality": "ok",
+      "components": {
+        "clarity": {
+          "score": 100.0,
+          "note": null
+        },
+        "relevance": {
+          "score": 100.0,
+          "note": null
+        },
+        "completeness": {
+          "score": 100.0,
+          "note": null
+        },
+        "consistency": {
+          "score": 40.0,
+          "note": "Experience-years conflicts with another answer in this call: [3.0, 8.0]."
+        }
+      },
+      "weighted_total": 91.0,
+      "notes": []
+    },
+    {
+      "turn_id": "t005",
+      "question_category": "salary",
+      "quality": "ok",
+      "components": {
+        "clarity": {
+          "score": 100.0,
+          "note": null
+        },
+        "relevance": {
+          "score": 100.0,
+          "note": null
+        },
+        "completeness": {
+          "score": 100.0,
+          "note": null
+        },
+        "consistency": {
+          "score": 100.0,
+          "note": "No comparable field in another answer to cross-check against."
+        }
+      },
+      "weighted_total": 100.0,
+      "notes": []
+    },
+    {
+      "turn_id": "t006",
+      "question_category": "availability",
+      "quality": "ok",
+      "components": {
+        "clarity": {
+          "score": 100.0,
+          "note": null
+        },
+        "relevance": {
+          "score": 100.0,
+          "note": null
+        },
+        "completeness": {
+          "score": 100.0,
+          "note": null
+        },
+        "consistency": {
+          "score": 100.0,
+          "note": "No comparable field in another answer to cross-check against."
+        }
+      },
+      "weighted_total": 100.0,
+      "notes": []
+    },
+    {
+      "turn_id": "t007",
+      "question_category": "salary",
+      "quality": "ok",
+      "components": {
+        "clarity": {
+          "score": 100.0,
+          "note": null
+        },
+        "relevance": {
+          "score": 100.0,
+          "note": null
+        },
+        "completeness": {
+          "score": 40.0,
+          "note": "On-topic, but Day 25 could not extract a concrete value from it."
+        },
+        "consistency": {
+          "score": 100.0,
+          "note": "No comparable field in another answer to cross-check against."
+        }
+      },
+      "weighted_total": 76.0,
+      "notes": [
+        "Salary-relevant answer, but amount/unit could not be confidently parsed (e.g. no lakh/LPA/k unit stated) -- documented gap, not a guess."
+      ]
+    },
+    {
+      "turn_id": "t008",
+      "question_category": "experience",
+      "quality": "missing",
+      "components": {
+        "clarity": {
+          "score": 0.0,
+          "note": "No speech to assess clarity of."
+        },
+        "relevance": {
+          "score": 0.0,
+          "note": "No answer given."
+        },
+        "completeness": {
+          "score": 0.0,
+          "note": "No answer to extract anything from."
+        },
+        "consistency": {
+          "score": 100.0,
+          "note": "No comparable field in another answer to cross-check against."
+        }
+      },
+      "weighted_total": 15.0,
+      "notes": [
+        "No speech content to understand -- see Day 24's clean_transcript() SILENT status."
+      ]
+    }
+  ]
+}

@@ -11,7 +11,7 @@ Built during a Python / AI internship (August to November 2026). See `docs/INDEX
 | | |
 |---|---|
 | Modules | 82 Python modules in `parsers/`, `ats_engine/`, `screening_ai/`, `interview_ai/`, `scoring/` and `utils/` |
-| Tests | 2,127 pass, 6 skipped (`python -m pytest tests/`) |
+| Tests | 2,129 pass, 6 skipped (`python -m pytest tests/`) |
 | Demo | 30 synthetic candidates, 6 jobs, run through every round (`python run_day63_demo_dataset.py`) |
 | API contract | 24 schemas, 9 operations, 19 error codes (`api/`, `schemas/`, `docs/day59_ai_integration_document.md`) |
 | Final validation | 8 of 8 checks pass (`python run_day68_validation.py`) |
@@ -51,7 +51,7 @@ cp .env.example .env
 
 | To do this | Run | You should see |
 |---|---|---|
-| Run all tests | `python -m pytest tests/ -q` | `2127 passed, 6 skipped` (about a minute) |
+| Run all tests | `python -m pytest tests/ -q` | `2129 passed, 6 skipped` (about a minute) |
 | Run the demo (30 candidates, all rounds) | `python run_day63_demo_dataset.py` | the findings list, then `Wrote data/results/day63_demo_report.json ...` |
 | Read a candidate report | open `data/demo_dataset/simulated/reports/DC-05.md` | the recruiter summary, scores and risks |
 | Run the final validation | `python run_day68_validation.py` | eight lines that say `PASS` |
@@ -88,7 +88,7 @@ zecpath-ai/
 ├── utils/          Shared code: logger, config, base service, performance tools
 ├── api/, schemas/  The integration contract (OpenAPI file and JSON Schemas)
 ├── tests/          One test file per module, plus golden files in tests/golden/
-├── data/           Sample data; data/demo_dataset/ is synthetic and committed
+├── data/           Synthetic sample data the tests read (committed); real data goes in data/private/, never committed
 ├── docs/           One document per day, the handbook, and docs/INDEX.md
 ├── logs/           Run logs (rotating log files are not committed)
 ├── run_dayNN_*.py  The runner for each day's work

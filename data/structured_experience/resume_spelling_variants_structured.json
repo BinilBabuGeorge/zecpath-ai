@@ -1,0 +1,48 @@
+{
+  "entries": [
+    {
+      "title": "Data Scientist",
+      "company": "Insight Labs",
+      "start": "2022-03",
+      "end": "Present",
+      "duration_months": 54,
+      "description": "Built models using Scikit Learn and PyTorch for churn prediction."
+    },
+    {
+      "title": "ML Intern",
+      "company": "DataNest",
+      "start": "2021-07",
+      "end": "2022-02",
+      "duration_months": 8,
+      "description": "Used Mongo DB and Power BI for reporting pipelines."
+    }
+  ],
+  "total_experience": {
+    "years": 5.2,
+    "months": 62,
+    "gap_count": 0,
+    "overlap_count": 0
+  },
+  "relevance": {
+    "target_title": "Unknown Role",
+    "overall_score": 10.6,
+    "role_breakdown": [
+      {
+        "title": "Data Scientist",
+        "company": "Insight Labs",
+        "title_similarity": 0.15,
+        "skill_overlap": 0.0,
+        "recency_weight": 1.0,
+        "role_score": 10.0
+      },
+      {
+        "title": "ML Intern",
+        "company": "DataNest",
+        "title_similarity": 0.19,
+        "skill_overlap": 0.0,
+        "recency_weight": 0.32,
+        "role_score": 12.4
+      }
+    ]
+  }
+}

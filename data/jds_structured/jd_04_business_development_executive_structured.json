@@ -1,0 +1,50 @@
+{
+  "jobId": "JOB-0004",
+  "jobTitle": "Sales Executive",
+  "jobTitleOriginal": "Business Development Executive",
+  "department": "Revenue",
+  "location": "Delhi NCR (On-site)",
+  "employmentType": "full-time",
+  "experienceRequired": {
+    "minYears": 1.0,
+    "maxYears": 3.0
+  },
+  "requiredSkills": [
+    {
+      "name": "Cold Calling",
+      "category": "soft"
+    },
+    {
+      "name": "Salesforce",
+      "category": "tool"
+    },
+    {
+      "name": "Negotiation",
+      "category": "soft"
+    },
+    {
+      "name": "Lead Generation",
+      "category": "soft"
+    }
+  ],
+  "niceToHaveSkills": [
+    {
+      "name": "Experience in B2B distribution sales",
+      "category": "domain"
+    }
+  ],
+  "educationRequired": {
+    "degree": "Graduate degree in any stream (Bachelor of Business Administration preferred)",
+    "mandatory": false
+  },
+  "responsibilities": [
+    "Identify new business opportunities",
+    "Manage and grow existing accounts",
+    "Achieve monthly/quarterly sales targets"
+  ],
+  "salaryRange": {
+    "min": 400000,
+    "max": 700000,
+    "currency": "INR"
+  }
+}

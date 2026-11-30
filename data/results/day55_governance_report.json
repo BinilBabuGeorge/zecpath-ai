@@ -1,0 +1,242 @@
+{
+  "lifecycle": {
+    "entries": 3,
+    "outcome": "rejected",
+    "auto_reject_refused": true
+  },
+  "access": [
+    {
+      "scenario": "recruiter reads report preview",
+      "allowed": true,
+      "rule": "ALLOW",
+      "obligations": [
+        "log_access"
+      ]
+    },
+    {
+      "scenario": "recruiter reads FULL report (not paid)",
+      "allowed": false,
+      "rule": "R3_paid_unlock_required",
+      "obligations": []
+    },
+    {
+      "scenario": "recruiter reads FULL report (paid)",
+      "allowed": true,
+      "rule": "ALLOW",
+      "obligations": [
+        "log_access",
+        "verify_consent_and_retention"
+      ]
+    },
+    {
+      "scenario": "recruiter of another company reads score",
+      "allowed": false,
+      "rule": "R1_tenant_isolation",
+      "obligations": []
+    },
+    {
+      "scenario": "candidate reads own transcript",
+      "allowed": true,
+      "rule": "ALLOW",
+      "obligations": [
+        "log_access"
+      ]
+    },
+    {
+      "scenario": "candidate reads someone else's transcript",
+      "allowed": false,
+      "rule": "R2_own_data_only",
+      "obligations": []
+    },
+    {
+      "scenario": "candidate reads recording",
+      "allowed": false,
+      "rule": "RBAC_matrix",
+      "obligations": []
+    },
+    {
+      "scenario": "platform admin reads transcript",
+      "allowed": false,
+      "rule": "RBAC_matrix",
+      "obligations": []
+    },
+    {
+      "scenario": "auditor reads audit log",
+      "allowed": true,
+      "rule": "ALLOW",
+      "obligations": [
+        "log_access"
+      ]
+    },
+    {
+      "scenario": "platform admin deletes audit log",
+      "allowed": false,
+      "rule": "R5_audit_append_only",
+      "obligations": []
+    },
+    {
+      "scenario": "AI service appends to audit log",
+      "allowed": true,
+      "rule": "ALLOW",
+      "obligations": [
+        "log_access"
+      ]
+    },
+    {
+      "scenario": "AI service confirms a rejection",
+      "allowed": false,
+      "rule": "R6_rejection_is_human",
+      "obligations": []
+    },
+    {
+      "scenario": "recruiter confirms a rejection",
+      "allowed": true,
+      "rule": "ALLOW",
+      "obligations": [
+        "log_access"
+      ]
+    },
+    {
+      "scenario": "recruiter exports paid report",
+      "allowed": true,
+      "rule": "ALLOW",
+      "obligations": [
+        "log_access",
+        "watermark_export",
+        "verify_consent_and_retention"
+      ]
+    }
+  ],
+  "audit_attacks": [
+    {
+      "attack": "edit a past score",
+      "defence": "chain",
+      "caught": true
+    },
+    {
+      "attack": "delete a middle entry",
+      "defence": "chain",
+      "caught": true
+    },
+    {
+      "attack": "truncate the last 2 entries",
+      "defence": "external anchor (chain alone says valid=True)",
+      "caught": true
+    },
+    {
+      "attack": "consistent rewrite, no key",
+      "defence": "external anchor (chain alone says valid=True)",
+      "caught": true
+    },
+    {
+      "attack": "consistent rewrite vs HMAC log",
+      "defence": "secret HMAC key",
+      "caught": true
+    }
+  ],
+  "retention": {
+    "policy_problems": [],
+    "by_day": {
+      "45": {
+        "due": [
+          "rec-video:delete"
+        ],
+        "held": [
+          "disputed"
+        ],
+        "awaiting": [
+          "pending-case"
+        ],
+        "not_yet_due": 5
+      },
+      "120": {
+        "due": [
+          "rec-video:delete",
+          "transcript:delete"
+        ],
+        "held": [
+          "disputed"
+        ],
+        "awaiting": [
+          "pending-case"
+        ],
+        "not_yet_due": 4
+      },
+      "400": {
+        "due": [
+          "rec-video:delete",
+          "transcript:delete",
+          "resume:delete",
+          "report:delete",
+          "scores:anonymise"
+        ],
+        "held": [
+          "disputed"
+        ],
+        "awaiting": [
+          "pending-case"
+        ],
+        "not_yet_due": 1
+      }
+    }
+  },
+  "withdrawal": {
+    "deletions": [
+      "rec-video",
+      "transcript"
+    ],
+    "after": "CONSENT_required",
+    "fallback": "human_process"
+  },
+  "storage": {
+    "default": {
+      "checks": 12,
+      "passed": 12,
+      "failed": 0,
+      "open_items": 5
+    },
+    "variants": {
+      "keys co-located with data": [
+        "P2 keys separate from data"
+      ],
+      "raw transcripts exposed to analytics": [
+        "P3 analytics reads scrubbed transcripts only"
+      ],
+      "audit store mutable": [
+        "P5 audit store is append-only and personal-data-free"
+      ]
+    }
+  },
+  "status": [
+    {
+      "area": "Audit trail (score + decision logs)",
+      "day43": "not present",
+      "now": "Built (in-memory, hash-chained); persistent store not chosen"
+    },
+    {
+      "area": "Data retention",
+      "day43": "Not ready",
+      "now": "Policy + due-action logic built and tested; no deletion job, no storage to run it on"
+    },
+    {
+      "area": "Consent-based data usage",
+      "day43": "Not ready",
+      "now": "Registry + gate built and tested; no intake UI/API captures it yet"
+    },
+    {
+      "area": "Secure storage",
+      "day43": "not present",
+      "now": "Plan + validator only; nothing encrypts or stores data"
+    },
+    {
+      "area": "Access control",
+      "day43": "not present",
+      "now": "Role + context rules built and tested; authentication and gateway wiring not built"
+    },
+    {
+      "area": "Production compliance overall",
+      "day43": "Not ready",
+      "now": "Still NOT production-ready: logic exists, enforcement points do not"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+Job Title: Frontend Engineer (MERN)
+Department: Product Engineering
+Location: Bengaluru, Karnataka (Remote)
+Experience Required: 3-5 years
+Employment Type: Full-time
+
+About the Role:
+We're hiring a Frontend Engineer to work across our MERN stack, focused mainly on the client side.
+
+Required Skills:
+- ReactJS
+- Node JS
+- Mongo DB
+- ExpressJS
+- REST API design
+- Git / GitHub
+
+Good to Have:
+- Typescript
+- Docker
+
+Education:
+- BE/BTech in Computer Science or equivalent
+
+Responsibilities:
+- Build and maintain UI components in React
+- Work with backend engineers on API contracts
+- Write unit tests
+
+Salary Range: 900000 - 1500000 INR per annum

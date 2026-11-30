@@ -1,0 +1,22 @@
+Name: Arjun Nair
+Designation: Mechanical Design Engineer
+Location: Coimbatore, India
+Email: arjun.nair@example.com
+Phone: +91-90000-00006
+
+Summary:
+5 years designing precision components for the automotive industry.
+
+Skills: AutoCAD, SolidWorks, GD&T, CNC Programming, DFMEA, Product Lifecycle Management
+
+Experience:
+- Design Engineer, Torque Auto Components (May 2021 - Present)
+  Designed transmission parts reducing material cost by 12%.
+- Junior Engineer, Precision Forge Ltd (Jul 2019 - Apr 2021)
+  Supported tooling design for 8 production lines.
+
+Education:
+- B.E. in Mechanical Engineering, PSG College of Technology, 2019
+
+Certifications:
+- Certified SolidWorks Associate (2020)

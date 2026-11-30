@@ -43,3 +43,15 @@ def test_the_requirements_file_lists_what_the_code_imports():
     req = (ROOT / "requirements.txt").read_text(encoding="utf-8").lower()
     for pkg in ("scikit-learn", "pdfplumber", "python-docx", "jsonschema", "pyyaml", "pytest"):
         assert pkg in req, pkg
+
+
+def test_the_data_the_tests_read_is_not_gitignored():
+    """GitHub Actions starts from a clean clone. If data/ is ignored, tests that read data/samples fail to start (exit code 2)."""
+    ignore = (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
+    assert "data/*" not in [ln.strip() for ln in ignore]
+    assert "data/private/" in [ln.strip() for ln in ignore]
+    assert (ROOT / "data" / "samples" / "jds" / "jd_01_mern_developer.txt").exists()
+
+
+def test_the_ci_workflow_lets_both_python_versions_finish():
+    assert "fail-fast: false" in (ROOT / ".github" / "workflows" / "tests.yml").read_text(encoding="utf-8")

@@ -1,0 +1,80 @@
+{
+  "overall_score": 61.3,
+  "role_category": "business",
+  "explanation": "Role category: 'business'. Strongest contributor: skill_match (100.0/100, contributing 25.0 points).",
+  "missing_data_notes": [],
+  "components": [
+    {
+      "name": "skill_match",
+      "score": 100.0,
+      "base_weight": 0.25,
+      "effective_weight": 0.25,
+      "contribution": 25.0,
+      "available": true,
+      "details": {
+        "matched_skills": [
+          "CRM",
+          "Cold Calling",
+          "Lead Generation",
+          "Negotiation",
+          "Salesforce"
+        ],
+        "missing_skills": [],
+        "required_count": 5,
+        "matched_count": 5
+      }
+    },
+    {
+      "name": "experience",
+      "score": 56.7,
+      "base_weight": 0.35,
+      "effective_weight": 0.35,
+      "contribution": 19.8,
+      "available": true,
+      "details": {
+        "role_count": 2,
+        "role_breakdown": [
+          {
+            "title": "Sales Executive",
+            "company": "Nova Retail Solutions",
+            "role_score": 65.0
+          },
+          {
+            "title": "Sales Associate",
+            "company": "Trident Distributors",
+            "role_score": 39.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "education",
+      "score": 86.5,
+      "base_weight": 0.15,
+      "effective_weight": 0.15,
+      "contribution": 13.0,
+      "available": true,
+      "details": {
+        "best_matching_degree": "BBA",
+        "degree_level_score": 100.0,
+        "field_match_score": 70.0,
+        "certification_bonus": 0.0
+      }
+    },
+    {
+      "name": "semantic",
+      "score": 13.8,
+      "base_weight": 0.25,
+      "effective_weight": 0.25,
+      "contribution": 3.5,
+      "available": true,
+      "details": {
+        "component_scores": {
+          "skills": 0.1837,
+          "experience": 0.0361,
+          "overall": 0.2116
+        }
+      }
+    }
+  ]
+}

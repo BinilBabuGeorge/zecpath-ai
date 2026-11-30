@@ -1,0 +1,64 @@
+{
+  "bias_report_resume_15": {
+    "fields_detected": [
+      "Name",
+      "Email",
+      "Phone",
+      "Location",
+      "Gender",
+      "Date of Birth",
+      "Marital Status",
+      "Religion",
+      "Nationality",
+      "Father's/Husband's Name",
+      "Photo"
+    ],
+    "stuffed_skills": {},
+    "risk_level": "high",
+    "notes": [
+      "11 non-essential personal field(s) found and masked before scoring: Name, Email, Phone, Location, Gender, Date of Birth, Marital Status, Religion, Nationality, Father's/Husband's Name, Photo."
+    ]
+  },
+  "keyword_stuffing_false_positive_check": {
+    "resumes_checked": 15,
+    "flagged": {}
+  },
+  "raw_vs_fair_scoring": {
+    "raw_overall_score": 50.0,
+    "fair_overall_score": 50.1,
+    "score_delta": 0.1,
+    "fairness_weighted_overall_score": 48.5
+  },
+  "normalized_batch": [
+    {
+      "candidate_id": "resume_01_mern_developer",
+      "raw_score": 50.4,
+      "normalized_score": 100.0,
+      "percentile": 100.0
+    },
+    {
+      "candidate_id": "resume_12_partial_mern_match",
+      "raw_score": 46.5,
+      "normalized_score": 87.9,
+      "percentile": 60.0
+    },
+    {
+      "candidate_id": "resume_14_no_education",
+      "raw_score": 41.2,
+      "normalized_score": 71.3,
+      "percentile": 40.0
+    },
+    {
+      "candidate_id": "resume_15_bias_fields",
+      "raw_score": 50.0,
+      "normalized_score": 98.8,
+      "percentile": 80.0
+    },
+    {
+      "candidate_id": "resume_03_sales_executive",
+      "raw_score": 18.3,
+      "normalized_score": 0.0,
+      "percentile": 20.0
+    }
+  ]
+}

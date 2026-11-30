@@ -1,0 +1,78 @@
+[
+  {
+    "name": "MongoDB",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "mongo db"
+    ]
+  },
+  {
+    "name": "PostgreSQL",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "postgre sql"
+    ]
+  },
+  {
+    "name": "Power BI",
+    "group": "tech",
+    "category": "tool",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "power bi",
+      "power-bi"
+    ]
+  },
+  {
+    "name": "PyTorch",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "pytorch",
+      "pytorch",
+      "pytorch"
+    ]
+  },
+  {
+    "name": "Python",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "python"
+    ]
+  },
+  {
+    "name": "TensorFlow",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "tensor flow",
+      "tensor flow",
+      "tensorflow"
+    ]
+  },
+  {
+    "name": "scikit-learn",
+    "group": "tech",
+    "category": "technical",
+    "confidence": 1.0,
+    "method": "exact",
+    "mentions": [
+      "scikit learn",
+      "sklearn"
+    ]
+  }
+]

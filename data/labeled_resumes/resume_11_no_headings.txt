@@ -1,0 +1,19 @@
+Name: Rohan Kapoor
+Designation: Backend Developer
+Location: Gurgaon, India
+Email: rohan.kapoor@example.com
+Phone: +91-90000-00011
+
+Backend developer with 2 years of experience building scalable APIs.
+
+Python, Django, PostgreSQL, Redis, Docker, AWS, Celery
+
+Backend Developer, Streamline Systems (Aug 2023 - Present)
+Built async task processing pipeline handling 200k jobs/day using Celery and Redis.
+
+Software Engineer Intern, DataForge Labs (Jan 2023 - Jul 2023)
+Wrote database migration scripts for a legacy PostgreSQL system.
+
+B.Tech in Information Technology, Manipal Institute of Technology, 2022
+
+AWS Certified Developer Associate (2024)

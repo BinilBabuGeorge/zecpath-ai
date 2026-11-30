@@ -1,0 +1,48 @@
+{
+  "entries": [
+    {
+      "title": "Full Stack Developer",
+      "company": "Coastline Software",
+      "start": "2023-01",
+      "end": "Present",
+      "duration_months": 44,
+      "description": "Rebuilt the checkout flow reducing cart abandonment by 8%."
+    },
+    {
+      "title": "Intern",
+      "company": "Coastline Software",
+      "start": "2022-07",
+      "end": "2022-12",
+      "duration_months": 6,
+      "description": "Fixed cross-browser rendering bugs across the marketing site. BCA, Cochin University of Science and Technology, 2022 Certified Kubernetes Application Developer (2023)"
+    }
+  ],
+  "total_experience": {
+    "years": 4.2,
+    "months": 50,
+    "gap_count": 0,
+    "overlap_count": 0
+  },
+  "relevance": {
+    "target_title": "Unknown Role",
+    "overall_score": 12.9,
+    "role_breakdown": [
+      {
+        "title": "Full Stack Developer",
+        "company": "Coastline Software",
+        "title_similarity": 0.19,
+        "skill_overlap": 0.0,
+        "recency_weight": 1.0,
+        "role_score": 12.2
+      },
+      {
+        "title": "Intern",
+        "company": "Coastline Software",
+        "title_similarity": 0.22,
+        "skill_overlap": 0.0,
+        "recency_weight": 0.45,
+        "role_score": 14.4
+      }
+    ]
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "total_answers": 12,
+  "quality_distribution": {
+    "ok": 9,
+    "vague": 1,
+    "off_topic": 1,
+    "missing": 1
+  },
+  "results": [
+    {
+      "turn_id": "t000",
+      "question_category": "introduction",
+      "raw_text": "Hi, I'm a full stack developer with about three years of experience, mostly working on React and Node.js.",
+      "quality": "ok",
+      "notes": [],
+      "intent": {
+        "predicted": "skills",
+        "confidence": 0.5,
+        "category_scores": {
+          "introduction": 1.0,
+          "education": 0.0,
+          "experience": 2.0,
+          "location": 0.0,
+          "salary": 0.0,
+          "availability": 0.0,
+          "skills": 3.0
+        },
+        "note": null
+      },
+      "entities": {
+        "skills": [
+          "Node.js",
+          "React.js"
+        ],
+        "experience_years": 3.0,
+        "availability": null,
+        "salary_expectation": null
+      }
+    },
+    {
+      "turn_id": "t001",
+      "question_category": "experience",
+      "raw_text": "I've been working professionally for around three years now.",
+      "quality": "ok",
+      "notes": [],
+      "intent": {
+        "predicted": "experience",
+        "confidence": 1.0,
+        "category_scores": {
+          "introduction": 0.0,
+          "education": 0.0,
+          "experience": 1.0,
+          "location": 0.0,
+          "salary": 0.0,
+          "availability": 0.0,
+          "skills": 0.0
+        },
+        "note": null
+      },
+      "entities": {
+        "skills": [],
+        "experience_years": 3.0,
+        "availability": null,
+        "salary_expectation": null
+      }
+    },
+    {
+      "turn_id": "t002",
+      "question_category": "skills",
+      "raw_text": "Yeah, I've used Docker quite a bit for containerizing our services.",
+      "quality": "ok",
+      "notes": [],
+      "intent": {
+        "predicted": "skills",
+        "confidence": 1.0,
+        "category_scores": {
+          "introduction": 0.0,
+          "education": 0.0,
+          "experience": 0.0,
+          "location": 0.0,
+          "salary": 0.0,
+          "availability": 0.0,
+          "skills": 1.5
+        },
+        "note": null
+      },
+      "entities": {
+        "skills": [
+          "Docker"
+        ],
+        "experience_years": null,
+        "availability": null,
+        "salary_expectation": null
+      }
+    },
+    {
+      "turn_id": "t003",
+      "question_category": "education",
+      "raw_text": "I completed my B.Tech in Computer Science from a college in Pune.",
+      "quality": "ok",
+      "notes": [],
+      "intent": {
+        "predicted": "education",
+        "confidence": 1.0,
+        "category_scores": {
+          "introduction": 0.0,
+          "education": 2.0,
+          "experience": 0.0,
+          "location": 0.0,
+          "salary": 0.0,
+          "availability": 0.0,
+          "skills": 0.0
+        },
+        "note": null
+      },
+      "entities": {
+        "skills": [],
+        "experience_years": null,
+        "availability": null,
+        "salary_expectation": null
+      }
+    },
+    {
+      "turn_id": "t004",
+      "question_category": "location",
+      "raw_text": "I'm currently based in Bengaluru and open to relocating.",
+      "quality": "ok",
+      "notes": [],
+      "intent": {
+        "predicted": "location",
+        "confidence": 1.0,
+        "category_scores": {
+          "introduction": 0.0,
+          "education": 0.0,
+          "experience": 0.0,
+          "location": 2.0,
+          "salary": 0.0,
+          "availability": 0.0,
+          "skills": 0.0
+        },
+        "note": null
+      },
+      "entities": {
+        "skills": [],
+        "experience_years": null,
+        "availability": null,
+        "salary_expectation": null
+      }
+    },
+    {
+      "turn_id": "t005",
+      "question_category": "salary",
+      "raw_text": "My current CTC is around eight lakhs and I'm expecting ten to twelve.",
+      "quality": "ok",
+      "notes": [],
+      "intent": {
+        "predicted": "salary",
+        "confidence": 1.0,
+        "category_scores": {
+          "introduction": 0.0,
+          "education": 0.0,
+          "experience": 0.0,
+          "location": 0.0,
+          "salary": 2.0,
+          "availability": 0.0,
+          "skills": 0.0
+        },
+        "note": null
+      },
+      "entities": {
+        "skills": [],
+        "experience_years": null,
+        "availability": null,
+        "salary_expectation": {
+          "amount": 8,
+          "unit": "lakhs_per_annum",
+          "raw": "eight lakhs"
+        }
+      }
+    },
+    {
+      "turn_id": "t006",
+      "question_category": "salary",
+      "raw_text": "I'm expecting a good package, it's negotiable.",
+      "quality": "ok",
+      "notes": [
+        "Salary-relevant answer, but amount/unit could not be confidently parsed (e.g. no lakh/LPA/k unit stated) -- documented gap, not a guess."
+      ],
+      "intent": {
+        "predicted": "salary",
+        "confidence": 1.0,
+        "category_scores": {
+          "introduction": 0.0,
+          "education": 0.0,
+          "experience": 0.0,
+          "location": 0.0,
+          "salary": 1.0,
+          "availability": 0.0,
+          "skills": 0.0
+        },
+        "note": null
+      },
+      "entities": {
+        "skills": [],
+        "experience_years": null,
+        "availability": null,
+        "salary_expectation": null
+      }
+    },
+    {
+      "turn_id": "t007",
+      "question_category": "availability",
+      "raw_text": "My notice period is thirty days but I can negotiate.",
+      "quality": "ok",
+      "notes": [
+        "Availability-relevant answer, but no clear duration found."
+      ],
+      "intent": {
+        "predicted": "availability",
+        "confidence": 1.0,
+        "category_scores": {
+          "introduction": 0.0,
+          "education": 0.0,
+          "experience": 0.0,
+          "location": 0.0,
+          "salary": 0.0,
+          "availability": 1.0,
+          "skills": 0.0
+        },
+        "note": null
+      },
+      "entities": {
+        "skills": [],
+        "experience_years": null,
+        "availability": null,
+        "salary_expectation": null
+      }
+    },
+    {
+      "turn_id": "t008",
+      "question_category": "availability",
+      "raw_text": "I can join immediately, I'm not serving any notice.",
+      "quality": "ok",
+      "notes": [],
+      "intent": {
+        "predicted": "availability",
+        "confidence": 1.0,
+        "category_scores": {
+          "introduction": 0.0,
+          "education": 0.0,
+          "experience": 0.0,
+          "location": 0.0,
+          "salary": 0.0,
+          "availability": 2.0,
+          "skills": 0.0
+        },
+        "note": null
+      },
+      "entities": {
+        "skills": [],
+        "experience_years": null,
+        "availability": {
+          "amount": 0,
+          "unit": "days",
+          "immediate": true
+        },
+        "salary_expectation": null
+      }
+    },
+    {
+      "turn_id": "t009",
+      "question_category": "salary",
+      "raw_text": "I'm not really sure, maybe around that range I guess.",
+      "quality": "vague",
+      "notes": [
+        "Answer is a hedge/non-answer or too short to extract anything concrete from."
+      ],
+      "intent": {
+        "predicted": "unknown",
+        "confidence": 0.0,
+        "category_scores": {
+          "introduction": 0.0,
+          "education": 0.0,
+          "experience": 0.0,
+          "location": 0.0,
+          "salary": 0.0,
+          "availability": 0.0,
+          "skills": 0.0
+        },
+        "note": "No category's vocabulary matched -- an honest 'don't know', not a guess. A real NLU model would likely classify paraphrased or oblique answers this rule-based version misses."
+      },
+      "entities": {
+        "skills": [],
+        "experience_years": null,
+        "availability": null,
+        "salary_expectation": null
+      }
+    },
+    {
+      "turn_id": "t010",
+      "question_category": "location",
+      "raw_text": "My current CTC is around twelve lakhs.",
+      "quality": "off_topic",
+      "notes": [
+        "Expected a 'location' answer, but the response matches 'salary' vocabulary instead."
+      ],
+      "intent": {
+        "predicted": "salary",
+        "confidence": 1.0,
+        "category_scores": {
+          "introduction": 0.0,
+          "education": 0.0,
+          "experience": 0.0,
+          "location": 0.0,
+          "salary": 2.0,
+          "availability": 0.0,
+          "skills": 0.0
+        },
+        "note": null
+      },
+      "entities": {
+        "skills": [],
+        "experience_years": null,
+        "availability": null,
+        "salary_expectation": null
+      }
+    },
+    {
+      "turn_id": "t011",
+      "question_category": "experience",
+      "raw_text": "",
+      "quality": "missing",
+      "notes": [
+        "No speech content to understand -- see Day 24's clean_transcript() SILENT status."
+      ],
+      "intent": {
+        "predicted": "unknown",
+        "confidence": 0.0,
+        "category_scores": {},
+        "note": "Empty text"
+      },
+      "entities": {
+        "skills": [],
+        "experience_years": null,
+        "availability": null,
+        "salary_expectation": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "threshold_used": 0.135,
+  "true_positives": 4,
+  "false_positives": 1,
+  "true_negatives": 43,
+  "false_negatives": 0,
+  "accuracy": 97.9,
+  "precision": 80.0,
+  "recall": 100.0,
+  "f1_score": 88.9
+}

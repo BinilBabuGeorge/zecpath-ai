@@ -1,0 +1,130 @@
+{
+  "communication_strength_score": 68.0,
+  "component_breakdown": {
+    "base": 100.0,
+    "avg_hesitation_rate_per_100_words": 3.6,
+    "hesitation_penalty": -7.2,
+    "avg_uncertainty_rate_per_100_words": 3.6,
+    "uncertainty_penalty": -7.2,
+    "contradiction_count": 1,
+    "contradiction_penalty": -15.0,
+    "avg_sentiment_score": -13.0,
+    "sentiment_adjustment": -2.6
+  },
+  "contradiction_count": 1,
+  "contradiction_findings": [
+    "Experience-years mismatch across answers ['t000', 't001']: values [3.0, 8.0] disagree by more than 1.0 year(s)."
+  ],
+  "answer_signals": [
+    {
+      "turn_id": "t000",
+      "hesitation": {
+        "filler_count": 0,
+        "filler_phrases_found": [],
+        "ambiguous_words_flagged": {},
+        "hesitation_rate_per_100_words": 0.0
+      },
+      "length_pace": {
+        "word_count": 20,
+        "duration_seconds": 14.0,
+        "words_per_minute": 85.7,
+        "note": null
+      },
+      "sentiment": {
+        "positive_hits": [
+          "enjoy"
+        ],
+        "negative_hits": [],
+        "label": "positive",
+        "score": 25.0
+      },
+      "uncertainty": {
+        "markers_found": [],
+        "uncertainty_rate_per_100_words": 0.0
+      }
+    },
+    {
+      "turn_id": "t001",
+      "hesitation": {
+        "filler_count": 2,
+        "filler_phrases_found": [
+          "you know"
+        ],
+        "ambiguous_words_flagged": {},
+        "hesitation_rate_per_100_words": 14.3
+      },
+      "length_pace": {
+        "word_count": 14,
+        "duration_seconds": 9.0,
+        "words_per_minute": 93.3,
+        "note": null
+      },
+      "sentiment": {
+        "positive_hits": [],
+        "negative_hits": [],
+        "label": "neutral",
+        "score": 0.0
+      },
+      "uncertainty": {
+        "markers_found": [
+          "i think",
+          "probably"
+        ],
+        "uncertainty_rate_per_100_words": 14.3
+      }
+    },
+    {
+      "turn_id": "t002",
+      "hesitation": {
+        "filler_count": 0,
+        "filler_phrases_found": [],
+        "ambiguous_words_flagged": {},
+        "hesitation_rate_per_100_words": 0.0
+      },
+      "length_pace": {
+        "word_count": 10,
+        "duration_seconds": 6.0,
+        "words_per_minute": 100.0,
+        "note": null
+      },
+      "sentiment": {
+        "positive_hits": [],
+        "negative_hits": [],
+        "label": "neutral",
+        "score": 0.0
+      },
+      "uncertainty": {
+        "markers_found": [],
+        "uncertainty_rate_per_100_words": 0.0
+      }
+    },
+    {
+      "turn_id": "t003",
+      "hesitation": {
+        "filler_count": 0,
+        "filler_phrases_found": [],
+        "ambiguous_words_flagged": {},
+        "hesitation_rate_per_100_words": 0.0
+      },
+      "length_pace": {
+        "word_count": 13,
+        "duration_seconds": 8.0,
+        "words_per_minute": 97.5,
+        "note": null
+      },
+      "sentiment": {
+        "positive_hits": [],
+        "negative_hits": [
+          "nervous",
+          "frustrating"
+        ],
+        "label": "negative",
+        "score": -76.9
+      },
+      "uncertainty": {
+        "markers_found": [],
+        "uncertainty_rate_per_100_words": 0.0
+      }
+    }
+  ]
+}

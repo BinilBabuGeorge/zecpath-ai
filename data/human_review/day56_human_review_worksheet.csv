@@ -1,0 +1,9 @@
+candidate_id,label,ai_ats_score,ai_ats_zone,ai_screening,ai_hr,ai_technical,ai_hiring_fit,ai_outcome,human_final_outcome,human_rater,human_notes
+S1,Aligned strong (mid-level MERN),50.2,shortlist,88.7,89.8,54.2,68.7,hold_review,,,
+S2,Senior strong (tech lead),49.5,shortlist,80.3,83.6,64.1,69.9,hold_review,,,
+S3,"Paper tiger (strong resume, shallow interviews)",49.5,shortlist,81.7,74.7,14.1,46.1,hold_review,,,
+S4,"Coached outsider (stack mismatch, strong learner)",34.9,review,91.6,86.5,54.2,66.0,hold_review,,,
+S5,Inflater (claims more experience than the resume shows),50.2,shortlist,83.2,82.9,22.4,52.3,hold_review,,,
+S6,Honest fresher,29.5,review,85.5,79.8,32.1,53.3,hold_review,,,
+S7,Sales strong (non-technical path),61.5,shortlist,86.6,83.6,,78.5,selected,,,
+S8,Mismatch (HR executive applying for sales),27.7,reject,83.6,82.5,,69.0,hold_review,,,

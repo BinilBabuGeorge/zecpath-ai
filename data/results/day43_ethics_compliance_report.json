@@ -1,0 +1,39 @@
+{
+  "genuine_disclosures": [
+    {
+      "text": "I'm a single mother returning to work after a break, so I'm very focused on time management.",
+      "categories": [
+        "Marital/family status"
+      ],
+      "masked": "[REDACTED] returning to work after a break, so I'm very focused on time management."
+    },
+    {
+      "text": "As a 45-year-old switching careers, I bring a lot of real-world experience.",
+      "categories": [
+        "Age"
+      ],
+      "masked": "[REDACTED] switching careers, I bring a lot of real-world experience."
+    },
+    {
+      "text": "Being Muslim, I'd need Friday prayer time, but otherwise my schedule is flexible.",
+      "categories": [
+        "Religion"
+      ],
+      "masked": "[REDACTED], I'd need Friday prayer time, but otherwise my schedule is flexible."
+    }
+  ],
+  "look_alike_non_disclosures": [
+    {
+      "text": "I once built a donation platform for a Catholic charity.",
+      "categories": []
+    },
+    {
+      "text": "My previous manager was married with two kids, which taught me about empathy.",
+      "categories": []
+    },
+    {
+      "text": "I worked on an accessibility project for visually impaired users.",
+      "categories": []
+    }
+  ]
+}

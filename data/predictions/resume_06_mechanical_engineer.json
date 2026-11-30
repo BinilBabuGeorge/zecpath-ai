@@ -1,0 +1,72 @@
+[
+  {
+    "line": "Name: Arjun Nair",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Designation: Mechanical Design Engineer",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Location: Coimbatore, India",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Email: arjun.nair@example.com",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Phone: +91-90000-00006",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Summary:",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "5 years designing precision components for the automotive industry.",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Skills: AutoCAD, SolidWorks, GD&T, CNC Programming, DFMEA, Product Lifecycle Management",
+    "predicted": "Skills",
+    "method": "fallback"
+  },
+  {
+    "line": "- Design Engineer, Torque Auto Components (May 2021 - Present)",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "Designed transmission parts reducing material cost by 12%.",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "- Junior Engineer, Precision Forge Ltd (Jul 2019 - Apr 2021)",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "Supported tooling design for 8 production lines.",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "- B.E. in Mechanical Engineering, PSG College of Technology, 2019",
+    "predicted": "Education",
+    "method": "heading"
+  },
+  {
+    "line": "- Certified SolidWorks Associate (2020)",
+    "predicted": "Certifications",
+    "method": "heading"
+  }
+]

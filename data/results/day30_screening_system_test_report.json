@@ -1,0 +1,324 @@
+{
+  "total_cases": 20,
+  "old_accuracy_pct": 55.0,
+  "new_accuracy_pct": 95.0,
+  "old_false_rejections": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c18",
+    "c20"
+  ],
+  "new_false_rejections": [
+    "c07"
+  ],
+  "case_results": [
+    {
+      "id": "c01",
+      "category": "experience",
+      "text": "5 years",
+      "human_expected": "ok",
+      "old_predicted": "vague",
+      "old_correct": false,
+      "new_predicted": "ok",
+      "new_correct": true
+    },
+    {
+      "id": "c02",
+      "category": "experience",
+      "text": "Two years",
+      "human_expected": "ok",
+      "old_predicted": "vague",
+      "old_correct": false,
+      "new_predicted": "ok",
+      "new_correct": true
+    },
+    {
+      "id": "c03",
+      "category": "notice_period",
+      "text": "Immediately",
+      "human_expected": "ok",
+      "old_predicted": "vague",
+      "old_correct": false,
+      "new_predicted": "ok",
+      "new_correct": true
+    },
+    {
+      "id": "c04",
+      "category": "salary",
+      "text": "Ten lakhs",
+      "human_expected": "ok",
+      "old_predicted": "vague",
+      "old_correct": false,
+      "new_predicted": "ok",
+      "new_correct": true
+    },
+    {
+      "id": "c05",
+      "category": "education",
+      "text": "B.Tech CSE",
+      "human_expected": "ok",
+      "old_predicted": "vague",
+      "old_correct": false,
+      "new_predicted": "ok",
+      "new_correct": true
+    },
+    {
+      "id": "c06",
+      "category": "notice_period",
+      "text": "Thirty days",
+      "human_expected": "ok",
+      "old_predicted": "vague",
+      "old_correct": false,
+      "new_predicted": "ok",
+      "new_correct": true
+    },
+    {
+      "id": "c07",
+      "category": "location",
+      "text": "Bengaluru",
+      "human_expected": "ok",
+      "old_predicted": "vague",
+      "old_correct": false,
+      "new_predicted": "vague",
+      "new_correct": false
+    },
+    {
+      "id": "c08",
+      "category": "skills",
+      "text": "React and Node",
+      "human_expected": "ok",
+      "old_predicted": "ok",
+      "old_correct": true,
+      "new_predicted": "ok",
+      "new_correct": true
+    },
+    {
+      "id": "c09",
+      "category": "notice_period",
+      "text": "No notice period",
+      "human_expected": "ok",
+      "old_predicted": "ok",
+      "old_correct": true,
+      "new_predicted": "ok",
+      "new_correct": true
+    },
+    {
+      "id": "c10",
+      "category": "salary",
+      "text": "maybe",
+      "human_expected": "vague",
+      "old_predicted": "vague",
+      "old_correct": true,
+      "new_predicted": "vague",
+      "new_correct": true
+    },
+    {
+      "id": "c11",
+      "category": "experience",
+      "text": "not sure",
+      "human_expected": "vague",
+      "old_predicted": "vague",
+      "old_correct": true,
+      "new_predicted": "vague",
+      "new_correct": true
+    },
+    {
+      "id": "c12",
+      "category": "salary",
+      "text": "dunno",
+      "human_expected": "vague",
+      "old_predicted": "vague",
+      "old_correct": true,
+      "new_predicted": "vague",
+      "new_correct": true
+    },
+    {
+      "id": "c13",
+      "category": "salary",
+      "text": "I'm not really sure, maybe around that range I guess.",
+      "human_expected": "vague",
+      "old_predicted": "vague",
+      "old_correct": true,
+      "new_predicted": "vague",
+      "new_correct": true
+    },
+    {
+      "id": "c14",
+      "category": "location",
+      "text": "My current CTC is around twelve lakhs.",
+      "human_expected": "off_topic",
+      "old_predicted": "off_topic",
+      "old_correct": true,
+      "new_predicted": "off_topic",
+      "new_correct": true
+    },
+    {
+      "id": "c15",
+      "category": "experience",
+      "text": "",
+      "human_expected": "missing",
+      "old_predicted": "missing",
+      "old_correct": true,
+      "new_predicted": "missing",
+      "new_correct": true
+    },
+    {
+      "id": "c16",
+      "category": "introduction",
+      "text": "Hi, I'm a full stack developer with about three years of experience, mostly working on React and Node.js.",
+      "human_expected": "ok",
+      "old_predicted": "ok",
+      "old_correct": true,
+      "new_predicted": "ok",
+      "new_correct": true
+    },
+    {
+      "id": "c17",
+      "category": "education",
+      "text": "I completed my B.Tech in Computer Science from a college in Pune.",
+      "human_expected": "ok",
+      "old_predicted": "ok",
+      "old_correct": true,
+      "new_predicted": "ok",
+      "new_correct": true
+    },
+    {
+      "id": "c18",
+      "category": "skills",
+      "text": "Docker",
+      "human_expected": "ok",
+      "old_predicted": "vague",
+      "old_correct": false,
+      "new_predicted": "ok",
+      "new_correct": true
+    },
+    {
+      "id": "c19",
+      "category": "notice_period",
+      "text": "Remote",
+      "human_expected": "vague",
+      "old_predicted": "vague",
+      "old_correct": true,
+      "new_predicted": "vague",
+      "new_correct": true
+    },
+    {
+      "id": "c20",
+      "category": "salary",
+      "text": "8",
+      "human_expected": "ok",
+      "old_predicted": "vague",
+      "old_correct": false,
+      "new_predicted": "ok",
+      "new_correct": true
+    }
+  ],
+  "downstream_scoring_impact": [
+    {
+      "id": "c01",
+      "text": "5 years",
+      "old_score": 28.8,
+      "new_score": 55.0
+    },
+    {
+      "id": "c02",
+      "text": "Two years",
+      "old_score": 28.8,
+      "new_score": 55.0
+    },
+    {
+      "id": "c03",
+      "text": "Immediately",
+      "old_score": 28.8,
+      "new_score": 100.0
+    },
+    {
+      "id": "c04",
+      "text": "Ten lakhs",
+      "old_score": 28.8,
+      "new_score": 100.0
+    },
+    {
+      "id": "c05",
+      "text": "B.Tech CSE",
+      "old_score": 27.8,
+      "new_score": 100.0
+    },
+    {
+      "id": "c06",
+      "text": "Thirty days",
+      "old_score": 28.8,
+      "new_score": 55.0
+    },
+    {
+      "id": "c07",
+      "text": "Bengaluru",
+      "old_score": 27.8,
+      "new_score": 27.8
+    },
+    {
+      "id": "c18",
+      "text": "Docker",
+      "old_score": 27.8,
+      "new_score": 100.0
+    },
+    {
+      "id": "c20",
+      "text": "8",
+      "old_score": 28.8,
+      "new_score": 55.0
+    }
+  ],
+  "conversation_flow_impact": [
+    {
+      "id": "c01",
+      "text": "5 years",
+      "action": "ask_follow_up"
+    },
+    {
+      "id": "c02",
+      "text": "Two years",
+      "action": "ask_follow_up"
+    },
+    {
+      "id": "c03",
+      "text": "Immediately",
+      "action": "ask_follow_up"
+    },
+    {
+      "id": "c04",
+      "text": "Ten lakhs",
+      "action": "ask_follow_up"
+    },
+    {
+      "id": "c05",
+      "text": "B.Tech CSE",
+      "action": "ask_follow_up"
+    },
+    {
+      "id": "c06",
+      "text": "Thirty days",
+      "action": "ask_follow_up"
+    },
+    {
+      "id": "c07",
+      "text": "Bengaluru",
+      "action": "ask_fallback"
+    },
+    {
+      "id": "c18",
+      "text": "Docker",
+      "action": "ask_follow_up"
+    },
+    {
+      "id": "c20",
+      "text": "8",
+      "action": "ask_follow_up"
+    }
+  ]
+}

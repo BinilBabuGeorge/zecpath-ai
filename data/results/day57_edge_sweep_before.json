@@ -1,0 +1,692 @@
+{
+ "note": "Edge-case sweep on the Day 56 code (BEFORE any Day 57 change), run from a pristine copy of the tree with the final Day 57 sweep. Evidence for the debugging report.",
+ "code_state": "before_day57",
+ "summary": {
+  "cases": 80,
+  "passed": 49,
+  "failed": 31,
+  "by_status": {
+   "ok": 38,
+   "rejected_cleanly": 11,
+   "bad_output": 21,
+   "crash": 7,
+   "silently_accepted": 3
+  },
+  "by_area": {
+   "ats": {
+    "cases": 12,
+    "failed": 0
+   },
+   "experience": {
+    "cases": 8,
+    "failed": 4
+   },
+   "upload": {
+    "cases": 5,
+    "failed": 3
+   },
+   "screening": {
+    "cases": 14,
+    "failed": 4
+   },
+   "hr": {
+    "cases": 8,
+    "failed": 2
+   },
+   "technical": {
+    "cases": 9,
+    "failed": 2
+   },
+   "aggregation": {
+    "cases": 8,
+    "failed": 0
+   },
+   "service": {
+    "cases": 16,
+    "failed": 16
+   }
+  }
+ },
+ "cases": [
+  {
+   "id": "ats_empty_resume",
+   "area": "ats",
+   "description": "empty resume text",
+   "status": "ok",
+   "detail": "",
+   "ms": 4.4
+  },
+  {
+   "id": "ats_whitespace_resume",
+   "area": "ats",
+   "description": "whitespace-only resume",
+   "status": "ok",
+   "detail": "",
+   "ms": 0.9
+  },
+  {
+   "id": "ats_none_resume",
+   "area": "ats",
+   "description": "resume is None",
+   "status": "rejected_cleanly",
+   "detail": "TypeError: resume text must be a string, got NoneType",
+   "ms": 0.1
+  },
+  {
+   "id": "ats_none_jd",
+   "area": "ats",
+   "description": "job description is None",
+   "status": "rejected_cleanly",
+   "detail": "TypeError: job description text must be a string, got NoneType",
+   "ms": 0.1
+  },
+  {
+   "id": "ats_empty_jd",
+   "area": "ats",
+   "description": "empty job description",
+   "status": "ok",
+   "detail": "",
+   "ms": 2.5
+  },
+  {
+   "id": "ats_one_char",
+   "area": "ats",
+   "description": "one-character resume",
+   "status": "ok",
+   "detail": "",
+   "ms": 1.2
+  },
+  {
+   "id": "ats_huge_resume",
+   "area": "ats",
+   "description": "300k-character resume",
+   "status": "ok",
+   "detail": "",
+   "ms": 66.4
+  },
+  {
+   "id": "ats_unicode",
+   "area": "ats",
+   "description": "Malayalam/Hindi/emoji resume",
+   "status": "ok",
+   "detail": "",
+   "ms": 2.3
+  },
+  {
+   "id": "ats_symbols_only",
+   "area": "ats",
+   "description": "symbols only",
+   "status": "ok",
+   "detail": "",
+   "ms": 1.7
+  },
+  {
+   "id": "ats_numbers_only",
+   "area": "ats",
+   "description": "numbers only",
+   "status": "ok",
+   "detail": "",
+   "ms": 1.6
+  },
+  {
+   "id": "ats_html_injection",
+   "area": "ats",
+   "description": "HTML/script in resume",
+   "status": "ok",
+   "detail": "",
+   "ms": 1.8
+  },
+  {
+   "id": "ats_non_string",
+   "area": "ats",
+   "description": "resume is a number",
+   "status": "rejected_cleanly",
+   "detail": "TypeError: resume text must be a string, got int",
+   "ms": 0.1
+  },
+  {
+   "id": "exp_end_before_start",
+   "area": "experience",
+   "description": "end date earlier than start",
+   "status": "bad_output",
+   "detail": "negative or impossible total -1.1",
+   "ms": 0.3
+  },
+  {
+   "id": "exp_future_start",
+   "area": "experience",
+   "description": "job starting in 2031",
+   "status": "bad_output",
+   "detail": "future job counted as -4.1 years",
+   "ms": 0.1
+  },
+  {
+   "id": "exp_duplicate_roles",
+   "area": "experience",
+   "description": "two identical 2-year roles",
+   "status": "ok",
+   "detail": "",
+   "ms": 0.1
+  },
+  {
+   "id": "exp_year_only",
+   "area": "experience",
+   "description": "year-only dates",
+   "status": "bad_output",
+   "detail": "2019-2022 gave 0.0 years",
+   "ms": 0.0
+  },
+  {
+   "id": "exp_garbage_dates",
+   "area": "experience",
+   "description": "non-date text in the date slot",
+   "status": "ok",
+   "detail": "",
+   "ms": 0.0
+  },
+  {
+   "id": "exp_implausible",
+   "area": "experience",
+   "description": "career starting in 1900",
+   "status": "bad_output",
+   "detail": "accepted a 126.9-year career",
+   "ms": 0.1
+  },
+  {
+   "id": "exp_many_entries",
+   "area": "experience",
+   "description": "500 job entries",
+   "status": "ok",
+   "detail": "",
+   "ms": 1.5
+  },
+  {
+   "id": "exp_empty",
+   "area": "experience",
+   "description": "empty text",
+   "status": "ok",
+   "detail": "",
+   "ms": 0.1
+  },
+  {
+   "id": "up_txt",
+   "area": "upload",
+   "description": ".txt file",
+   "status": "rejected_cleanly",
+   "detail": "ValueError: Unsupported file type '.txt'. Supported: {'.pdf', '.docx'}",
+   "ms": 0.5
+  },
+  {
+   "id": "up_doc",
+   "area": "upload",
+   "description": "legacy .doc file",
+   "status": "rejected_cleanly",
+   "detail": "ValueError: Unsupported file type '.doc'. Supported: {'.pdf', '.docx'}",
+   "ms": 0.2
+  },
+  {
+   "id": "up_corrupt_pdf",
+   "area": "upload",
+   "description": "corrupt PDF",
+   "status": "crash",
+   "detail": "PdfminerException: No /Root object! - Is this really a PDF?",
+   "ms": 0.3
+  },
+  {
+   "id": "up_zero_docx",
+   "area": "upload",
+   "description": "zero-byte DOCX",
+   "status": "crash",
+   "detail": "BadZipFile: File is not a zip file",
+   "ms": 0.4
+  },
+  {
+   "id": "up_missing",
+   "area": "upload",
+   "description": "file that does not exist",
+   "status": "crash",
+   "detail": "FileNotFoundError: [Errno 2] No such file or directory: '/nonexistent/none.docx'",
+   "ms": 0.1
+  },
+  {
+   "id": "scr_no_turns",
+   "area": "screening",
+   "description": "no turns at all",
+   "status": "ok",
+   "detail": "",
+   "ms": 1.6
+  },
+  {
+   "id": "scr_all_silent",
+   "area": "screening",
+   "description": "10 silent turns",
+   "status": "bad_output",
+   "detail": "call neither completed nor ended early",
+   "ms": 0.6
+  },
+  {
+   "id": "scr_empty_text",
+   "area": "screening",
+   "description": "10 empty-text turns",
+   "status": "bad_output",
+   "detail": "call neither completed nor ended early",
+   "ms": 0.5
+  },
+  {
+   "id": "scr_gibberish_loop",
+   "area": "screening",
+   "description": "30 turns of 'banana'",
+   "status": "ok",
+   "detail": "",
+   "ms": 4.8
+  },
+  {
+   "id": "scr_repeat_same",
+   "area": "screening",
+   "description": "same sentence 20 times",
+   "status": "ok",
+   "detail": "",
+   "ms": 2.3
+  },
+  {
+   "id": "scr_numbers_only",
+   "area": "screening",
+   "description": "numbers only",
+   "status": "bad_output",
+   "detail": "scored 60.7 for nothing useful",
+   "ms": 2.6
+  },
+  {
+   "id": "scr_huge_text",
+   "area": "screening",
+   "description": "20k-character answers",
+   "status": "ok",
+   "detail": "",
+   "ms": 307.2
+  },
+  {
+   "id": "scr_unicode",
+   "area": "screening",
+   "description": "Malayalam answers",
+   "status": "ok",
+   "detail": "",
+   "ms": 2.9
+  },
+  {
+   "id": "scr_extra_turns",
+   "area": "screening",
+   "description": "50 turns (more than questions)",
+   "status": "ok",
+   "detail": "",
+   "ms": 2.5
+  },
+  {
+   "id": "scr_conf_nan",
+   "area": "screening",
+   "description": "ASR confidence NaN",
+   "status": "ok",
+   "detail": "",
+   "ms": 2.2
+  },
+  {
+   "id": "scr_conf_negative",
+   "area": "screening",
+   "description": "ASR confidence -1",
+   "status": "ok",
+   "detail": "",
+   "ms": 0.5
+  },
+  {
+   "id": "scr_conf_over_one",
+   "area": "screening",
+   "description": "ASR confidence 7.5",
+   "status": "ok",
+   "detail": "",
+   "ms": 2.3
+  },
+  {
+   "id": "scr_unknown_category",
+   "area": "screening",
+   "description": "category list with an unknown category",
+   "status": "silently_accepted",
+   "detail": "invalid input was accepted without complaint",
+   "ms": 0.4
+  },
+  {
+   "id": "scr_empty_categories",
+   "area": "screening",
+   "description": "empty category list",
+   "status": "ok",
+   "detail": "",
+   "ms": 0.1
+  },
+  {
+   "id": "hr_zero_answers",
+   "area": "hr",
+   "description": "no answers submitted",
+   "status": "ok",
+   "detail": "",
+   "ms": 0.1
+  },
+  {
+   "id": "hr_empty_answers",
+   "area": "hr",
+   "description": "6 empty answers",
+   "status": "ok",
+   "detail": "",
+   "ms": 0.1
+  },
+  {
+   "id": "hr_whitespace",
+   "area": "hr",
+   "description": "6 whitespace answers",
+   "status": "ok",
+   "detail": "",
+   "ms": 2.7
+  },
+  {
+   "id": "hr_one_word",
+   "area": "hr",
+   "description": "6 one-word answers",
+   "status": "bad_output",
+   "detail": "HR score 73.3 for empty/useless answers",
+   "ms": 1.9
+  },
+  {
+   "id": "hr_huge",
+   "area": "hr",
+   "description": "6 answers of 10k characters",
+   "status": "ok",
+   "detail": "",
+   "ms": 173.7
+  },
+  {
+   "id": "hr_unicode",
+   "area": "hr",
+   "description": "Hindi answers",
+   "status": "ok",
+   "detail": "",
+   "ms": 3.8
+  },
+  {
+   "id": "hr_none_answer",
+   "area": "hr",
+   "description": "None as an answer",
+   "status": "silently_accepted",
+   "detail": "invalid input was accepted without complaint",
+   "ms": 0.1
+  },
+  {
+   "id": "hr_too_many",
+   "area": "hr",
+   "description": "12 answers (more than questions)",
+   "status": "ok",
+   "detail": "",
+   "ms": 3.0
+  },
+  {
+   "id": "tech_zero_answers",
+   "area": "technical",
+   "description": "no answers submitted",
+   "status": "ok",
+   "detail": "",
+   "ms": 0.1
+  },
+  {
+   "id": "tech_empty_answers",
+   "area": "technical",
+   "description": "5 empty answers",
+   "status": "ok",
+   "detail": "",
+   "ms": 0.1
+  },
+  {
+   "id": "tech_keyword_list",
+   "area": "technical",
+   "description": "5 answers that are only a keyword list",
+   "status": "ok",
+   "detail": "",
+   "ms": 0.2
+  },
+  {
+   "id": "tech_negative_years",
+   "area": "technical",
+   "description": "experience of -1 years",
+   "status": "rejected_cleanly",
+   "detail": "ValueError: years of experience cannot be negative, got -1",
+   "ms": 0.1
+  },
+  {
+   "id": "tech_nan_years",
+   "area": "technical",
+   "description": "experience NaN",
+   "status": "silently_accepted",
+   "detail": "invalid input was accepted without complaint",
+   "ms": 0.1
+  },
+  {
+   "id": "tech_huge_years",
+   "area": "technical",
+   "description": "experience 80 years",
+   "status": "ok",
+   "detail": "",
+   "ms": 0.1
+  },
+  {
+   "id": "tech_bad_domain",
+   "area": "technical",
+   "description": "domain 'cobol'",
+   "status": "crash",
+   "detail": "KeyError: 'cobol'",
+   "ms": 0.0
+  },
+  {
+   "id": "tech_unicode",
+   "area": "technical",
+   "description": "Hindi answers",
+   "status": "ok",
+   "detail": "",
+   "ms": 0.1
+  },
+  {
+   "id": "tech_huge",
+   "area": "technical",
+   "description": "5 answers of 20k characters",
+   "status": "ok",
+   "detail": "",
+   "ms": 4.1
+  },
+  {
+   "id": "agg_no_rounds",
+   "area": "aggregation",
+   "description": "no rounds at all",
+   "status": "ok",
+   "detail": "",
+   "ms": 0.1
+  },
+  {
+   "id": "agg_over_100",
+   "area": "aggregation",
+   "description": "a round score of 150",
+   "status": "rejected_cleanly",
+   "detail": "ValueError: Score 150 is outside the 0-100 scale.",
+   "ms": 0.1
+  },
+  {
+   "id": "agg_negative",
+   "area": "aggregation",
+   "description": "a round score of -20",
+   "status": "rejected_cleanly",
+   "detail": "ValueError: Score -20 is outside the 0-100 scale.",
+   "ms": 0.0
+  },
+  {
+   "id": "agg_nan",
+   "area": "aggregation",
+   "description": "a round score of NaN",
+   "status": "rejected_cleanly",
+   "detail": "ValueError: Score must be a real number.",
+   "ms": 0.0
+  },
+  {
+   "id": "agg_none_score",
+   "area": "aggregation",
+   "description": "a round score of None",
+   "status": "ok",
+   "detail": "",
+   "ms": 0.1
+  },
+  {
+   "id": "agg_duplicate_round",
+   "area": "aggregation",
+   "description": "the same round twice",
+   "status": "rejected_cleanly",
+   "detail": "ValueError: Round 'ats' was supplied more than once.",
+   "ms": 0.0
+  },
+  {
+   "id": "agg_unknown_round",
+   "area": "aggregation",
+   "description": "an unknown round name",
+   "status": "rejected_cleanly",
+   "detail": "ValueError: Unknown round 'karate'. Expected one of ('ats', 'screening', 'hr_interview', 'technical_in",
+   "ms": 0.0
+  },
+  {
+   "id": "agg_all_zero",
+   "area": "aggregation",
+   "description": "every round 0",
+   "status": "ok",
+   "detail": "",
+   "ms": 0.1
+  },
+  {
+   "id": "svc_ats_payload_none",
+   "area": "service",
+   "description": "ATS service: payload is None",
+   "status": "crash",
+   "detail": "AttributeError: 'NoneType' object has no attribute 'get'",
+   "ms": 0.1
+  },
+  {
+   "id": "svc_ats_payload_string",
+   "area": "service",
+   "description": "ATS service: payload is a string",
+   "status": "crash",
+   "detail": "AttributeError: 'str' object has no attribute 'get'",
+   "ms": 0.0
+  },
+  {
+   "id": "svc_ats_resume_is_number",
+   "area": "service",
+   "description": "ATS service: resume_text is a number",
+   "status": "bad_output",
+   "detail": "invalid input was accepted as a success",
+   "ms": 0.4
+  },
+  {
+   "id": "svc_ats_nothing_to_score_against",
+   "area": "service",
+   "description": "ATS service: no job description and no requirements",
+   "status": "bad_output",
+   "detail": "invalid input was accepted as a success",
+   "ms": 0.1
+  },
+  {
+   "id": "svc_ats_oversized_resume",
+   "area": "service",
+   "description": "ATS service: 300k-character resume",
+   "status": "bad_output",
+   "detail": "invalid input was accepted as a success",
+   "ms": 0.1
+  },
+  {
+   "id": "svc_decision_empty",
+   "area": "service",
+   "description": "Decision service: empty payload",
+   "status": "bad_output",
+   "detail": "invalid input was accepted as a success",
+   "ms": 0.2
+  },
+  {
+   "id": "svc_decision_nan",
+   "area": "service",
+   "description": "Decision service: NaN score",
+   "status": "bad_output",
+   "detail": "result.hiring_fit_score is nan",
+   "ms": 0.1
+  },
+  {
+   "id": "svc_decision_over_100",
+   "area": "service",
+   "description": "Decision service: score 150",
+   "status": "bad_output",
+   "detail": "invalid input was accepted as a success",
+   "ms": 0.1
+  },
+  {
+   "id": "svc_decision_string_score",
+   "area": "service",
+   "description": "Decision service: score is text",
+   "status": "crash",
+   "detail": "TypeError: can't multiply sequence by non-int of type 'float'",
+   "ms": 0.1
+  },
+  {
+   "id": "svc_decision_missing_is_not_zero",
+   "area": "service",
+   "description": "Decision service: one strong round, others not yet run",
+   "status": "bad_output",
+   "detail": "one round of 90 was turned into a rejection (missing rounds were counted as zero)",
+   "ms": 0.1
+  },
+  {
+   "id": "svc_decision_partial_never_rejects",
+   "area": "service",
+   "description": "Decision service: two weak rounds of a technical role",
+   "status": "bad_output",
+   "detail": "a candidate was rejected on incomplete evidence",
+   "ms": 0.1
+  },
+  {
+   "id": "svc_screening_no_turns",
+   "area": "service",
+   "description": "Screening service: no call turns",
+   "status": "bad_output",
+   "detail": "reports an answered call that never happened",
+   "ms": 0.1
+  },
+  {
+   "id": "svc_screening_bad_turns",
+   "area": "service",
+   "description": "Screening service: turns are not objects",
+   "status": "bad_output",
+   "detail": "invalid input was accepted as a success",
+   "ms": 0.2
+  },
+  {
+   "id": "svc_interview_no_answers",
+   "area": "service",
+   "description": "Interview service: no answers",
+   "status": "bad_output",
+   "detail": "returns a placeholder transcript / zero scores as if they were results",
+   "ms": 0.2
+  },
+  {
+   "id": "svc_interview_unknown_type",
+   "area": "service",
+   "description": "Interview service: interview_type 'karaoke'",
+   "status": "bad_output",
+   "detail": "invalid input was accepted as a success",
+   "ms": 0.1
+  },
+  {
+   "id": "svc_interview_technical_nan_years",
+   "area": "service",
+   "description": "Interview service: technical interview with NaN years",
+   "status": "bad_output",
+   "detail": "invalid input was accepted as a success",
+   "ms": 0.1
+  }
+ ]
+}

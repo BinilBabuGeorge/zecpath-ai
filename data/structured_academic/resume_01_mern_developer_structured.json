@@ -1,0 +1,30 @@
+{
+  "education": [
+    {
+      "raw_degree": "B.Tech",
+      "degree": "B.Tech",
+      "level": "Bachelor's",
+      "field_of_study": "Computer Science",
+      "institution": "VIT Vellore",
+      "year": 2021
+    }
+  ],
+  "certifications": [
+    {
+      "name": "MongoDB Certified Developer Associate",
+      "issuer": null,
+      "year": 2023,
+      "category": "Software Development"
+    }
+  ],
+  "relevance": {
+    "overall_score": 100.0,
+    "degree_level_score": 100.0,
+    "field_match_score": 100.0,
+    "certification_bonus": 15.0,
+    "best_matching_degree": "B.Tech",
+    "matching_certifications": [
+      "MongoDB Certified Developer Associate"
+    ]
+  }
+}

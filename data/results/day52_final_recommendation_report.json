@@ -1,0 +1,982 @@
+{
+  "cand-A": {
+    "title": "Strong everywhere, clean session",
+    "schema_version": "1.0",
+    "candidate_id": "cand-A",
+    "role_type": "technical",
+    "experience_level": "experienced",
+    "outcome": "selected",
+    "hold_kind": null,
+    "score_band": "selected",
+    "hiring_fit_percentage": 85.1,
+    "confidence": {
+      "margin": 1.0,
+      "coverage": 1.0,
+      "agreement": 0.8,
+      "stability": 1.0,
+      "risk_multiplier": 1.0,
+      "score": 96.0,
+      "band": "high",
+      "note": "Robustness of the evidence behind the score band -- not a probability of a good hire, and not calibrated (no hiring-outcome data exists)."
+    },
+    "risk_factors": [],
+    "rule_trace": [
+      {
+        "rule_id": "R1_EVIDENCE_COMPLETE",
+        "description": "Every applicable round has evidence",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R2_CRITICAL_ROUND_FLOORS",
+        "description": "No critical round below its floor (applies when the score would select)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R3_INTEGRITY_GATE",
+        "description": "No unresolved integrity concern (Day 49)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R4_REVIEW_FLAGS",
+        "description": "No unresolved review flag from the aggregate score (Day 51)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R5_SELECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 55 to select",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R6_REJECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 50 to recommend rejection",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R7_REJECTION_NEEDS_HUMAN",
+        "description": "A rejection is never applied without a named person",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      }
+    ],
+    "reasons": [
+      "Hiring Fit 85.1% clears the selection threshold (70) with no rule blocking it."
+    ],
+    "what_would_change": [],
+    "automation_eligible": false,
+    "requires_human_confirmation": true,
+    "automated_action": "none",
+    "evidence_coverage": 1.0,
+    "not_implemented": {
+      "confidence_calibration": "No hiring-outcome data exists, so confidence cannot be calibrated into a probability.",
+      "decision_bias_audit": "No disparate-impact audit of these decisions by group has been done; required before any automation.",
+      "notification_delivery": "Notices are generated as text only; sending them (PRD Phases 21, 46, 72) is not built.",
+      "audit_persistence_and_appeals": "Audit records are returned as data; storing them and an appeal workflow are not built.",
+      "legal_review": "Not reviewed against employment or automated-decision regulation; required before real use."
+    },
+    "caveats": [
+      "Thresholds, floors and multipliers are reasoned, not calibrated.",
+      "The outcome is a recommendation: nothing is rejected without a named person confirming it.",
+      "Confidence measures how robust the evidence is, not how likely the candidate is to succeed.",
+      "Risk factors can only move a decision toward human review, never toward rejection.",
+      "The decision inherits every upstream limit (for example, the machine-test round rests on a sandbox that does not exist yet)."
+    ]
+  },
+  "cand-B": {
+    "title": "Fresher: weak resume, strong skills",
+    "schema_version": "1.0",
+    "candidate_id": "cand-B",
+    "role_type": "technical",
+    "experience_level": "fresher",
+    "outcome": "selected",
+    "hold_kind": null,
+    "score_band": "selected",
+    "hiring_fit_percentage": 83.42,
+    "confidence": {
+      "margin": 0.8947,
+      "coverage": 1.0,
+      "agreement": 0.9714,
+      "stability": 1.0,
+      "risk_multiplier": 1.0,
+      "score": 95.7,
+      "band": "high",
+      "note": "Robustness of the evidence behind the score band -- not a probability of a good hire, and not calibrated (no hiring-outcome data exists)."
+    },
+    "risk_factors": [],
+    "rule_trace": [
+      {
+        "rule_id": "R1_EVIDENCE_COMPLETE",
+        "description": "Every applicable round has evidence",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R2_CRITICAL_ROUND_FLOORS",
+        "description": "No critical round below its floor (applies when the score would select)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R3_INTEGRITY_GATE",
+        "description": "No unresolved integrity concern (Day 49)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R4_REVIEW_FLAGS",
+        "description": "No unresolved review flag from the aggregate score (Day 51)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R5_SELECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 55 to select",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R6_REJECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 50 to recommend rejection",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R7_REJECTION_NEEDS_HUMAN",
+        "description": "A rejection is never applied without a named person",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      }
+    ],
+    "reasons": [
+      "Hiring Fit 83.42% clears the selection threshold (70) with no rule blocking it."
+    ],
+    "what_would_change": [],
+    "automation_eligible": false,
+    "requires_human_confirmation": true,
+    "automated_action": "none",
+    "evidence_coverage": 1.0,
+    "not_implemented": {
+      "confidence_calibration": "No hiring-outcome data exists, so confidence cannot be calibrated into a probability.",
+      "decision_bias_audit": "No disparate-impact audit of these decisions by group has been done; required before any automation.",
+      "notification_delivery": "Notices are generated as text only; sending them (PRD Phases 21, 46, 72) is not built.",
+      "audit_persistence_and_appeals": "Audit records are returned as data; storing them and an appeal workflow are not built.",
+      "legal_review": "Not reviewed against employment or automated-decision regulation; required before real use."
+    },
+    "caveats": [
+      "Thresholds, floors and multipliers are reasoned, not calibrated.",
+      "The outcome is a recommendation: nothing is rejected without a named person confirming it.",
+      "Confidence measures how robust the evidence is, not how likely the candidate is to succeed.",
+      "Risk factors can only move a decision toward human review, never toward rejection.",
+      "The decision inherits every upstream limit (for example, the machine-test round rests on a sandbox that does not exist yet)."
+    ]
+  },
+  "cand-C": {
+    "title": "No machine test yet",
+    "schema_version": "1.0",
+    "candidate_id": "cand-C",
+    "role_type": "technical",
+    "experience_level": "experienced",
+    "outcome": "hold_review",
+    "hold_kind": "pending_evidence",
+    "score_band": "hold_review",
+    "hiring_fit_percentage": 80.0,
+    "confidence": {
+      "margin": 0.6667,
+      "coverage": 0.7,
+      "agreement": 1.0,
+      "stability": 1.0,
+      "risk_multiplier": 1.0,
+      "score": 60.0,
+      "band": "medium",
+      "note": "Robustness of the evidence behind the score band -- not a probability of a good hire, and not calibrated (no hiring-outcome data exists)."
+    },
+    "risk_factors": [],
+    "rule_trace": [
+      {
+        "rule_id": "R1_EVIDENCE_COMPLETE",
+        "description": "Every applicable round has evidence",
+        "fired": true,
+        "effect": "forces HOLD",
+        "detail": "waiting on machine_test"
+      }
+    ],
+    "reasons": [
+      "The decision is pending: still waiting on machine_test. A provisional score is not comparable with a complete one."
+    ],
+    "what_would_change": [
+      "Complete the remaining round(s): machine_test."
+    ],
+    "automation_eligible": false,
+    "requires_human_confirmation": true,
+    "automated_action": "none",
+    "evidence_coverage": 0.7,
+    "not_implemented": {
+      "confidence_calibration": "No hiring-outcome data exists, so confidence cannot be calibrated into a probability.",
+      "decision_bias_audit": "No disparate-impact audit of these decisions by group has been done; required before any automation.",
+      "notification_delivery": "Notices are generated as text only; sending them (PRD Phases 21, 46, 72) is not built.",
+      "audit_persistence_and_appeals": "Audit records are returned as data; storing them and an appeal workflow are not built.",
+      "legal_review": "Not reviewed against employment or automated-decision regulation; required before real use."
+    },
+    "caveats": [
+      "Thresholds, floors and multipliers are reasoned, not calibrated.",
+      "The outcome is a recommendation: nothing is rejected without a named person confirming it.",
+      "Confidence measures how robust the evidence is, not how likely the candidate is to succeed.",
+      "Risk factors can only move a decision toward human review, never toward rejection.",
+      "The decision inherits every upstream limit (for example, the machine-test round rests on a sandbox that does not exist yet)."
+    ]
+  },
+  "cand-D": {
+    "title": "High average, failed the core technical round (35)",
+    "schema_version": "1.0",
+    "candidate_id": "cand-D",
+    "role_type": "technical",
+    "experience_level": "experienced",
+    "outcome": "hold_review",
+    "hold_kind": "selection_blocked",
+    "score_band": "selected",
+    "hiring_fit_percentage": 77.0,
+    "confidence": {
+      "margin": 0.4667,
+      "coverage": 1.0,
+      "agreement": 0.1429,
+      "stability": 0.8,
+      "risk_multiplier": 1.0,
+      "score": 60.2,
+      "band": "medium",
+      "note": "Robustness of the evidence behind the score band -- not a probability of a good hire, and not calibrated (no hiring-outcome data exists)."
+    },
+    "risk_factors": [],
+    "rule_trace": [
+      {
+        "rule_id": "R1_EVIDENCE_COMPLETE",
+        "description": "Every applicable round has evidence",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R2_CRITICAL_ROUND_FLOORS",
+        "description": "No critical round below its floor (applies when the score would select)",
+        "fired": true,
+        "effect": "blocks SELECTED",
+        "detail": "technical_interview 35 < 40"
+      },
+      {
+        "rule_id": "R3_INTEGRITY_GATE",
+        "description": "No unresolved integrity concern (Day 49)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R4_REVIEW_FLAGS",
+        "description": "No unresolved review flag from the aggregate score (Day 51)",
+        "fired": true,
+        "effect": "blocks SELECTED",
+        "detail": "1 flag(s)"
+      },
+      {
+        "rule_id": "R5_SELECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 55 to select",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R6_REJECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 50 to recommend rejection",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R7_REJECTION_NEEDS_HUMAN",
+        "description": "A rejection is never applied without a named person",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      }
+    ],
+    "reasons": [
+      "The score (77.0%) would select this candidate, but selection is held for review because a critical skill round is below its floor (technical_interview 35); the aggregate score raised review flags: Rounds disagree strongly (ats 95 vs technical_interview 35); an average hides that."
+    ],
+    "what_would_change": [
+      "Resolve the weak critical round: technical_interview.",
+      "A reviewer resolves the flagged review reason(s)."
+    ],
+    "automation_eligible": false,
+    "requires_human_confirmation": true,
+    "automated_action": "none",
+    "evidence_coverage": 1.0,
+    "not_implemented": {
+      "confidence_calibration": "No hiring-outcome data exists, so confidence cannot be calibrated into a probability.",
+      "decision_bias_audit": "No disparate-impact audit of these decisions by group has been done; required before any automation.",
+      "notification_delivery": "Notices are generated as text only; sending them (PRD Phases 21, 46, 72) is not built.",
+      "audit_persistence_and_appeals": "Audit records are returned as data; storing them and an appeal workflow are not built.",
+      "legal_review": "Not reviewed against employment or automated-decision regulation; required before real use."
+    },
+    "caveats": [
+      "Thresholds, floors and multipliers are reasoned, not calibrated.",
+      "The outcome is a recommendation: nothing is rejected without a named person confirming it.",
+      "Confidence measures how robust the evidence is, not how likely the candidate is to succeed.",
+      "Risk factors can only move a decision toward human review, never toward rejection.",
+      "The decision inherits every upstream limit (for example, the machine-test round rests on a sandbox that does not exist yet)."
+    ]
+  },
+  "cand-E": {
+    "title": "Borderline, all rounds about 71",
+    "schema_version": "1.0",
+    "candidate_id": "cand-E",
+    "role_type": "technical",
+    "experience_level": "experienced",
+    "outcome": "hold_review",
+    "hold_kind": "selection_blocked",
+    "score_band": "selected",
+    "hiring_fit_percentage": 71.3,
+    "confidence": {
+      "margin": 0.0867,
+      "coverage": 1.0,
+      "agreement": 0.9714,
+      "stability": 1.0,
+      "risk_multiplier": 1.0,
+      "score": 67.5,
+      "band": "medium",
+      "note": "Robustness of the evidence behind the score band -- not a probability of a good hire, and not calibrated (no hiring-outcome data exists)."
+    },
+    "risk_factors": [],
+    "rule_trace": [
+      {
+        "rule_id": "R1_EVIDENCE_COMPLETE",
+        "description": "Every applicable round has evidence",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R2_CRITICAL_ROUND_FLOORS",
+        "description": "No critical round below its floor (applies when the score would select)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R3_INTEGRITY_GATE",
+        "description": "No unresolved integrity concern (Day 49)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R4_REVIEW_FLAGS",
+        "description": "No unresolved review flag from the aggregate score (Day 51)",
+        "fired": true,
+        "effect": "blocks SELECTED",
+        "detail": "1 flag(s)"
+      },
+      {
+        "rule_id": "R5_SELECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 55 to select",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R6_REJECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 50 to recommend rejection",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R7_REJECTION_NEEDS_HUMAN",
+        "description": "A rejection is never applied without a named person",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      }
+    ],
+    "reasons": [
+      "The score (71.3%) would select this candidate, but selection is held for review because the aggregate score raised review flags: Score is borderline: a small change in any round would change the recommendation."
+    ],
+    "what_would_change": [
+      "A reviewer resolves the flagged review reason(s)."
+    ],
+    "automation_eligible": false,
+    "requires_human_confirmation": true,
+    "automated_action": "none",
+    "evidence_coverage": 1.0,
+    "not_implemented": {
+      "confidence_calibration": "No hiring-outcome data exists, so confidence cannot be calibrated into a probability.",
+      "decision_bias_audit": "No disparate-impact audit of these decisions by group has been done; required before any automation.",
+      "notification_delivery": "Notices are generated as text only; sending them (PRD Phases 21, 46, 72) is not built.",
+      "audit_persistence_and_appeals": "Audit records are returned as data; storing them and an appeal workflow are not built.",
+      "legal_review": "Not reviewed against employment or automated-decision regulation; required before real use."
+    },
+    "caveats": [
+      "Thresholds, floors and multipliers are reasoned, not calibrated.",
+      "The outcome is a recommendation: nothing is rejected without a named person confirming it.",
+      "Confidence measures how robust the evidence is, not how likely the candidate is to succeed.",
+      "Risk factors can only move a decision toward human review, never toward rejection.",
+      "The decision inherits every upstream limit (for example, the machine-test round rests on a sandbox that does not exist yet)."
+    ]
+  },
+  "cand-F": {
+    "title": "Weak across the board",
+    "schema_version": "1.0",
+    "candidate_id": "cand-F",
+    "role_type": "technical",
+    "experience_level": "experienced",
+    "outcome": "rejected",
+    "hold_kind": null,
+    "score_band": "rejected",
+    "hiring_fit_percentage": 30.0,
+    "confidence": {
+      "margin": 1.0,
+      "coverage": 1.0,
+      "agreement": 1.0,
+      "stability": 1.0,
+      "risk_multiplier": 1.0,
+      "score": 100.0,
+      "band": "high",
+      "note": "Robustness of the evidence behind the score band -- not a probability of a good hire, and not calibrated (no hiring-outcome data exists)."
+    },
+    "risk_factors": [],
+    "rule_trace": [
+      {
+        "rule_id": "R1_EVIDENCE_COMPLETE",
+        "description": "Every applicable round has evidence",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R2_CRITICAL_ROUND_FLOORS",
+        "description": "No critical round below its floor (applies when the score would select)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R3_INTEGRITY_GATE",
+        "description": "No unresolved integrity concern (Day 49)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R4_REVIEW_FLAGS",
+        "description": "No unresolved review flag from the aggregate score (Day 51)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R5_SELECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 55 to select",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R6_REJECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 50 to recommend rejection",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R7_REJECTION_NEEDS_HUMAN",
+        "description": "A rejection is never applied without a named person",
+        "fired": true,
+        "effect": "human confirmation mandatory",
+        "detail": "nothing is rejected automatically"
+      }
+    ],
+    "reasons": [
+      "Hiring Fit 30.0% is below the hold threshold (50)."
+    ],
+    "what_would_change": [
+      "Reaching 50 (+20.0 points) would move this to review."
+    ],
+    "automation_eligible": false,
+    "requires_human_confirmation": true,
+    "automated_action": "none",
+    "evidence_coverage": 1.0,
+    "not_implemented": {
+      "confidence_calibration": "No hiring-outcome data exists, so confidence cannot be calibrated into a probability.",
+      "decision_bias_audit": "No disparate-impact audit of these decisions by group has been done; required before any automation.",
+      "notification_delivery": "Notices are generated as text only; sending them (PRD Phases 21, 46, 72) is not built.",
+      "audit_persistence_and_appeals": "Audit records are returned as data; storing them and an appeal workflow are not built.",
+      "legal_review": "Not reviewed against employment or automated-decision regulation; required before real use."
+    },
+    "caveats": [
+      "Thresholds, floors and multipliers are reasoned, not calibrated.",
+      "The outcome is a recommendation: nothing is rejected without a named person confirming it.",
+      "Confidence measures how robust the evidence is, not how likely the candidate is to succeed.",
+      "Risk factors can only move a decision toward human review, never toward rejection.",
+      "The decision inherits every upstream limit (for example, the machine-test round rests on a sandbox that does not exist yet)."
+    ]
+  },
+  "cand-G": {
+    "title": "Strong scores, integrity tag MEDIUM (real Day 49 report)",
+    "schema_version": "1.0",
+    "candidate_id": "cand-G",
+    "role_type": "technical",
+    "experience_level": "experienced",
+    "outcome": "hold_review",
+    "hold_kind": "selection_blocked",
+    "score_band": "selected",
+    "hiring_fit_percentage": 86.6,
+    "confidence": {
+      "margin": 1.0,
+      "coverage": 1.0,
+      "agreement": 0.9429,
+      "stability": 1.0,
+      "risk_multiplier": 0.8,
+      "score": 79.1,
+      "band": "high",
+      "note": "Robustness of the evidence behind the score band -- not a probability of a good hire, and not calibrated (no hiring-outcome data exists)."
+    },
+    "risk_factors": [
+      {
+        "category": "integrity",
+        "level": "medium",
+        "effect": "blocks_selection",
+        "detail": "flags: FREQUENT_FOCUS_LOSS, BURST_SWITCHING"
+      }
+    ],
+    "rule_trace": [
+      {
+        "rule_id": "R1_EVIDENCE_COMPLETE",
+        "description": "Every applicable round has evidence",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R2_CRITICAL_ROUND_FLOORS",
+        "description": "No critical round below its floor (applies when the score would select)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R3_INTEGRITY_GATE",
+        "description": "No unresolved integrity concern (Day 49)",
+        "fired": true,
+        "effect": "blocks SELECTED",
+        "detail": "integrity tag MEDIUM"
+      },
+      {
+        "rule_id": "R4_REVIEW_FLAGS",
+        "description": "No unresolved review flag from the aggregate score (Day 51)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R5_SELECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 55 to select",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R6_REJECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 50 to recommend rejection",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R7_REJECTION_NEEDS_HUMAN",
+        "description": "A rejection is never applied without a named person",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      }
+    ],
+    "reasons": [
+      "The score (86.6%) would select this candidate, but selection is held for review because the interview integrity tag is MEDIUM."
+    ],
+    "what_would_change": [
+      "A reviewer clears the integrity concern after looking at the session."
+    ],
+    "automation_eligible": false,
+    "requires_human_confirmation": true,
+    "automated_action": "none",
+    "evidence_coverage": 1.0,
+    "not_implemented": {
+      "confidence_calibration": "No hiring-outcome data exists, so confidence cannot be calibrated into a probability.",
+      "decision_bias_audit": "No disparate-impact audit of these decisions by group has been done; required before any automation.",
+      "notification_delivery": "Notices are generated as text only; sending them (PRD Phases 21, 46, 72) is not built.",
+      "audit_persistence_and_appeals": "Audit records are returned as data; storing them and an appeal workflow are not built.",
+      "legal_review": "Not reviewed against employment or automated-decision regulation; required before real use."
+    },
+    "caveats": [
+      "Thresholds, floors and multipliers are reasoned, not calibrated.",
+      "The outcome is a recommendation: nothing is rejected without a named person confirming it.",
+      "Confidence measures how robust the evidence is, not how likely the candidate is to succeed.",
+      "Risk factors can only move a decision toward human review, never toward rejection.",
+      "The decision inherits every upstream limit (for example, the machine-test round rests on a sandbox that does not exist yet)."
+    ]
+  },
+  "cand-H": {
+    "title": "Strong scores, response-time spikes and uneven pacing",
+    "schema_version": "1.0",
+    "candidate_id": "cand-H",
+    "role_type": "technical",
+    "experience_level": "experienced",
+    "outcome": "selected",
+    "hold_kind": null,
+    "score_band": "selected",
+    "hiring_fit_percentage": 86.6,
+    "confidence": {
+      "margin": 1.0,
+      "coverage": 1.0,
+      "agreement": 0.9429,
+      "stability": 1.0,
+      "risk_multiplier": 0.9,
+      "score": 89.0,
+      "band": "high",
+      "note": "Robustness of the evidence behind the score band -- not a probability of a good hire, and not calibrated (no hiring-outcome data exists)."
+    },
+    "risk_factors": [
+      {
+        "category": "behavior",
+        "level": "medium",
+        "effect": "lowers_confidence",
+        "detail": "2 response-time spikes; uneven pacing (focus 30/100); verbal hesitation 25/100 words shown but NOT used (fairness: it penalises nervous and non-native speakers)"
+      }
+    ],
+    "rule_trace": [
+      {
+        "rule_id": "R1_EVIDENCE_COMPLETE",
+        "description": "Every applicable round has evidence",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R2_CRITICAL_ROUND_FLOORS",
+        "description": "No critical round below its floor (applies when the score would select)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R3_INTEGRITY_GATE",
+        "description": "No unresolved integrity concern (Day 49)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R4_REVIEW_FLAGS",
+        "description": "No unresolved review flag from the aggregate score (Day 51)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R5_SELECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 55 to select",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R6_REJECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 50 to recommend rejection",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R7_REJECTION_NEEDS_HUMAN",
+        "description": "A rejection is never applied without a named person",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      }
+    ],
+    "reasons": [
+      "Hiring Fit 86.6% clears the selection threshold (70) with no rule blocking it.",
+      "Behavioral timing signals (2 response-time spikes) lowered confidence; they never change the category by themselves."
+    ],
+    "what_would_change": [],
+    "automation_eligible": false,
+    "requires_human_confirmation": true,
+    "automated_action": "none",
+    "evidence_coverage": 1.0,
+    "not_implemented": {
+      "confidence_calibration": "No hiring-outcome data exists, so confidence cannot be calibrated into a probability.",
+      "decision_bias_audit": "No disparate-impact audit of these decisions by group has been done; required before any automation.",
+      "notification_delivery": "Notices are generated as text only; sending them (PRD Phases 21, 46, 72) is not built.",
+      "audit_persistence_and_appeals": "Audit records are returned as data; storing them and an appeal workflow are not built.",
+      "legal_review": "Not reviewed against employment or automated-decision regulation; required before real use."
+    },
+    "caveats": [
+      "Thresholds, floors and multipliers are reasoned, not calibrated.",
+      "The outcome is a recommendation: nothing is rejected without a named person confirming it.",
+      "Confidence measures how robust the evidence is, not how likely the candidate is to succeed.",
+      "Risk factors can only move a decision toward human review, never toward rejection.",
+      "The decision inherits every upstream limit (for example, the machine-test round rests on a sandbox that does not exist yet)."
+    ]
+  },
+  "cand-I": {
+    "title": "Weak, scattered rounds, integrity MEDIUM",
+    "schema_version": "1.0",
+    "candidate_id": "cand-I",
+    "role_type": "technical",
+    "experience_level": "experienced",
+    "outcome": "hold_review",
+    "hold_kind": "insufficient_evidence_to_reject",
+    "score_band": "rejected",
+    "hiring_fit_percentage": 46.0,
+    "confidence": {
+      "margin": 0.2667,
+      "coverage": 1.0,
+      "agreement": 0.1429,
+      "stability": 0.8,
+      "risk_multiplier": 0.8,
+      "score": 42.6,
+      "band": "low",
+      "note": "Robustness of the evidence behind the score band -- not a probability of a good hire, and not calibrated (no hiring-outcome data exists)."
+    },
+    "risk_factors": [
+      {
+        "category": "integrity",
+        "level": "medium",
+        "effect": "blocks_selection",
+        "detail": "flags: FREQUENT_FOCUS_LOSS, BURST_SWITCHING"
+      }
+    ],
+    "rule_trace": [
+      {
+        "rule_id": "R1_EVIDENCE_COMPLETE",
+        "description": "Every applicable round has evidence",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R2_CRITICAL_ROUND_FLOORS",
+        "description": "No critical round below its floor (applies when the score would select)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R3_INTEGRITY_GATE",
+        "description": "No unresolved integrity concern (Day 49)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R4_REVIEW_FLAGS",
+        "description": "No unresolved review flag from the aggregate score (Day 51)",
+        "fired": false,
+        "effect": "none",
+        "detail": "1 flag(s)"
+      },
+      {
+        "rule_id": "R5_SELECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 55 to select",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R6_REJECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 50 to recommend rejection",
+        "fired": true,
+        "effect": "REJECTED -> HOLD",
+        "detail": "confidence 42.6"
+      },
+      {
+        "rule_id": "R7_REJECTION_NEEDS_HUMAN",
+        "description": "A rejection is never applied without a named person",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      }
+    ],
+    "reasons": [
+      "The score (46.0%) is below 50, but confidence is only 42.6, so there is not enough evidence to recommend rejection; a person should review.",
+      "The integrity tag is MEDIUM: the reviewer should look at the session before acting on this outcome."
+    ],
+    "what_would_change": [
+      "Reaching 50 (+4.0 points) would move this to review."
+    ],
+    "automation_eligible": false,
+    "requires_human_confirmation": true,
+    "automated_action": "none",
+    "evidence_coverage": 1.0,
+    "not_implemented": {
+      "confidence_calibration": "No hiring-outcome data exists, so confidence cannot be calibrated into a probability.",
+      "decision_bias_audit": "No disparate-impact audit of these decisions by group has been done; required before any automation.",
+      "notification_delivery": "Notices are generated as text only; sending them (PRD Phases 21, 46, 72) is not built.",
+      "audit_persistence_and_appeals": "Audit records are returned as data; storing them and an appeal workflow are not built.",
+      "legal_review": "Not reviewed against employment or automated-decision regulation; required before real use."
+    },
+    "caveats": [
+      "Thresholds, floors and multipliers are reasoned, not calibrated.",
+      "The outcome is a recommendation: nothing is rejected without a named person confirming it.",
+      "Confidence measures how robust the evidence is, not how likely the candidate is to succeed.",
+      "Risk factors can only move a decision toward human review, never toward rejection.",
+      "The decision inherits every upstream limit (for example, the machine-test round rests on a sandbox that does not exist yet)."
+    ]
+  },
+  "cand-J": {
+    "title": "Middle scorer",
+    "schema_version": "1.0",
+    "candidate_id": "cand-J",
+    "role_type": "technical",
+    "experience_level": "experienced",
+    "outcome": "hold_review",
+    "hold_kind": "mid_score",
+    "score_band": "hold_review",
+    "hiring_fit_percentage": 60.0,
+    "confidence": {
+      "margin": 0.6667,
+      "coverage": 1.0,
+      "agreement": 1.0,
+      "stability": 1.0,
+      "risk_multiplier": 1.0,
+      "score": 88.3,
+      "band": "high",
+      "note": "Robustness of the evidence behind the score band -- not a probability of a good hire, and not calibrated (no hiring-outcome data exists)."
+    },
+    "risk_factors": [],
+    "rule_trace": [
+      {
+        "rule_id": "R1_EVIDENCE_COMPLETE",
+        "description": "Every applicable round has evidence",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R2_CRITICAL_ROUND_FLOORS",
+        "description": "No critical round below its floor (applies when the score would select)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R3_INTEGRITY_GATE",
+        "description": "No unresolved integrity concern (Day 49)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R4_REVIEW_FLAGS",
+        "description": "No unresolved review flag from the aggregate score (Day 51)",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R5_SELECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 55 to select",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R6_REJECT_CONFIDENCE_FLOOR",
+        "description": "Confidence >= 50 to recommend rejection",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      },
+      {
+        "rule_id": "R7_REJECTION_NEEDS_HUMAN",
+        "description": "A rejection is never applied without a named person",
+        "fired": false,
+        "effect": "none",
+        "detail": ""
+      }
+    ],
+    "reasons": [
+      "Hiring Fit 60.0% is in the review band (50-70)."
+    ],
+    "what_would_change": [
+      "Reaching 70 (+10.0 points) with no flags would select; falling below 50 would move toward rejection."
+    ],
+    "automation_eligible": false,
+    "requires_human_confirmation": true,
+    "automated_action": "none",
+    "evidence_coverage": 1.0,
+    "not_implemented": {
+      "confidence_calibration": "No hiring-outcome data exists, so confidence cannot be calibrated into a probability.",
+      "decision_bias_audit": "No disparate-impact audit of these decisions by group has been done; required before any automation.",
+      "notification_delivery": "Notices are generated as text only; sending them (PRD Phases 21, 46, 72) is not built.",
+      "audit_persistence_and_appeals": "Audit records are returned as data; storing them and an appeal workflow are not built.",
+      "legal_review": "Not reviewed against employment or automated-decision regulation; required before real use."
+    },
+    "caveats": [
+      "Thresholds, floors and multipliers are reasoned, not calibrated.",
+      "The outcome is a recommendation: nothing is rejected without a named person confirming it.",
+      "Confidence measures how robust the evidence is, not how likely the candidate is to succeed.",
+      "Risk factors can only move a decision toward human review, never toward rejection.",
+      "The decision inherits every upstream limit (for example, the machine-test round rests on a sandbox that does not exist yet)."
+    ]
+  },
+  "automation": {
+    "auto_advance_cand_A": {
+      "candidate_id": "cand-A",
+      "engine_outcome": "selected",
+      "final_outcome": "selected",
+      "decided_by": "policy:auto_advance",
+      "overridden": false,
+      "note": "Auto-advanced under an explicit policy."
+    },
+    "refusals": {
+      "cand-F rejection": "refused: This decision is not eligible for automatic finalization; a person must confirm it.",
+      "cand-G integrity hold": "refused: This decision is not eligible for automatic finalization; a person must confirm it."
+    },
+    "policy_refusal": "refused: Only a SELECTED outcome may ever be auto-applied; rejections and holds always need a person."
+  },
+  "human_flow_cand_F": {
+    "before_confirmation_notice": "Thank you for completing our interview process. Your application is currently under review and we will be in touch as soon as we have an update.",
+    "confirmed": {
+      "candidate_id": "cand-F",
+      "engine_outcome": "rejected",
+      "final_outcome": "rejected",
+      "decided_by": "human:recruiter-7",
+      "overridden": false,
+      "note": ""
+    },
+    "override": {
+      "candidate_id": "cand-F",
+      "engine_outcome": "rejected",
+      "final_outcome": "hold_review",
+      "decided_by": "human:recruiter-7",
+      "overridden": true,
+      "note": "Strong internal referral; schedule a re-interview before deciding."
+    }
+  }
+}

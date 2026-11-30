@@ -22,9 +22,7 @@ logs/*.log
 .vscode/
 .idea/
 
-# Data (don't commit real candidate data or media)
-data/*
-!data/.gitkeep
-
-# Day 63: the demo dataset is SYNTHETIC (invented names, example.com e-mails) and is meant to be committed
-!data/demo_dataset/
+# Data: this repository holds only SYNTHETIC data (invented names, example.com addresses) and files the tests read, so it is committed.
+# Day 69: it used to be ignored, so a fresh clone (and GitHub Actions) had no data/samples and the tests failed to start.
+# Put any REAL candidate data or media in data/private/, which is never committed.
+data/private/

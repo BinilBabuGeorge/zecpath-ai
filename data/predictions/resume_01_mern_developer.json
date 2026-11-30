@@ -1,0 +1,72 @@
+[
+  {
+    "line": "Name: Ananya Rao",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Designation: MERN Stack Developer",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Location: Bengaluru, India",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Email: ananya.rao@example.com",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Phone: +91-90000-00001",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Summary:",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "3 years of experience building full-stack web applications using MongoDB, Express, React and Node.js.",
+    "predicted": "Other",
+    "method": "fallback"
+  },
+  {
+    "line": "Skills: React.js, Node.js, Express.js, MongoDB, REST APIs, Git, Docker, JavaScript (ES6+), TypeScript",
+    "predicted": "Skills",
+    "method": "fallback"
+  },
+  {
+    "line": "- Software Engineer, Brightwave Technologies (Jun 2022 - Present)",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "Built and maintained REST APIs serving 50k+ daily active users; led migration from JS to TypeScript.",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "- Junior Developer, CodeNest Pvt Ltd (Jul 2021 - May 2022)",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "Developed React components for an internal admin dashboard.",
+    "predicted": "Work Experience",
+    "method": "heading"
+  },
+  {
+    "line": "- B.Tech in Computer Science, VIT Vellore, 2021",
+    "predicted": "Education",
+    "method": "heading"
+  },
+  {
+    "line": "- MongoDB Certified Developer Associate (2023)",
+    "predicted": "Certifications",
+    "method": "heading"
+  }
+]

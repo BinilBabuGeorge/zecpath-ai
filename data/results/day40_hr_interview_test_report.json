@@ -1,0 +1,153 @@
+{
+  "Confident": {
+    "description": "Clean, concrete, well-structured answers with no disfluency.",
+    "manual_expectation": "A human interviewer would likely rate this candidate highly across the board -- clear content, calm delivery, no red flags. Expected: Strong/Good band, minimal or no risk flags.",
+    "ai_summary": {
+      "combined_overall_score": 77.8,
+      "performance_band": "Good",
+      "hr_score": 85.8,
+      "aptitude_score": 59.3,
+      "strengths": [
+        {
+          "component": "relevance",
+          "score": 80.0,
+          "note": "Demonstrated strong answer relevance (80.0/100)."
+        },
+        {
+          "component": "communication",
+          "score": 80.0,
+          "note": "Demonstrated strong communication (80.0/100)."
+        },
+        {
+          "component": "confidence",
+          "score": 100.0,
+          "note": "Demonstrated strong confidence (100.0/100)."
+        }
+      ],
+      "weaknesses": [],
+      "cultural_fit": {
+        "score": 94.6,
+        "band": "positive indicator",
+        "note": "Teamwork/culture-fit response scored 94.6/100 -- a positive signal, though based on a single question and not a full culture-fit assessment."
+      },
+      "risk_flags": []
+    },
+    "hr_component_averages": {
+      "relevance": 80.0,
+      "communication": 80.0,
+      "confidence": 100.0
+    },
+    "stress_score": 0.0
+  },
+  "Hesitant": {
+    "description": "Reasonable, relevant content delivered with heavy filler words and hedging.",
+    "manual_expectation": "A human interviewer would likely note the content is substantively fine (real experience, a concrete teamwork example) despite nervous delivery, and would recommend a follow-up conversation rather than a low score. Expected: content-based scores (relevance) should hold up reasonably even though delivery-based scores (confidence, some of communication) are low -- the two should NOT collapse into one uniformly low score.",
+    "ai_summary": {
+      "combined_overall_score": 51.6,
+      "performance_band": "Moderate",
+      "hr_score": 63.5,
+      "aptitude_score": 24.0,
+      "strengths": [],
+      "weaknesses": [
+        {
+          "component": "aptitude",
+          "score": 24.0,
+          "note": "Showed weak aptitude / logical reasoning (24.0/100) -- worth probing further."
+        }
+      ],
+      "cultural_fit": {
+        "score": 81.0,
+        "band": "positive indicator",
+        "note": "Teamwork/culture-fit response scored 81.0/100 -- a positive signal, though based on a single question and not a full culture-fit assessment."
+      },
+      "risk_flags": [
+        {
+          "label": "Weak logical reasoning performance",
+          "detail": "Overall aptitude score: 24.0/100 (reasoning avg 24.0, situational avg 24.0)."
+        }
+      ]
+    },
+    "hr_component_averages": {
+      "relevance": 70.0,
+      "communication": 57.8,
+      "confidence": 60.0
+    },
+    "stress_score": 30.6
+  },
+  "Inexperienced": {
+    "description": "Short, generic, low-content answers from a plausible fresher -- calm, not contradictory.",
+    "manual_expectation": "A human interviewer would score this candidate low on content depth (expected for a fresher) but would NOT consider them 'risky' or inconsistent -- the answers are uniformly modest, not contradictory. Expected: low relevance/aptitude scores, but no (or minimal) consistency/inconsistency risk flags.",
+    "ai_summary": {
+      "combined_overall_score": 55.6,
+      "performance_band": "Moderate",
+      "hr_score": 76.0,
+      "aptitude_score": 8.0,
+      "strengths": [
+        {
+          "component": "confidence",
+          "score": 100.0,
+          "note": "Demonstrated strong confidence (100.0/100)."
+        }
+      ],
+      "weaknesses": [
+        {
+          "component": "aptitude",
+          "score": 8.0,
+          "note": "Showed weak aptitude / logical reasoning (8.0/100) -- worth probing further."
+        }
+      ],
+      "cultural_fit": {
+        "score": 75.9,
+        "band": "neutral",
+        "note": "Teamwork/culture-fit response scored 75.9/100 -- no strong signal either way."
+      },
+      "risk_flags": [
+        {
+          "label": "Weak logical reasoning performance",
+          "detail": "Overall aptitude score: 8.0/100 (reasoning avg 8.0, situational avg 8.0)."
+        }
+      ]
+    },
+    "hr_component_averages": {
+      "relevance": 60.0,
+      "communication": 74.3,
+      "confidence": 100.0
+    },
+    "stress_score": 0.0
+  },
+  "Overqualified": {
+    "description": "Dense, technically strong answers with candid self-disclosure of impatience.",
+    "manual_expectation": "A human interviewer would likely rate the technical content highly, but note the candid mix of frustration and patience as a genuine, single-answer nuance worth a culture-fit conversation -- not a fabricated contradiction between separate answers. Expected: strong relevance/aptitude, and any consistency signal should trace to the ONE answer with mixed sentiment, not be misread as swings between unrelated answers.",
+    "ai_summary": {
+      "combined_overall_score": 74.9,
+      "performance_band": "Good",
+      "hr_score": 84.3,
+      "aptitude_score": 53.1,
+      "strengths": [
+        {
+          "component": "relevance",
+          "score": 80.0,
+          "note": "Demonstrated strong answer relevance (80.0/100)."
+        },
+        {
+          "component": "confidence",
+          "score": 96.5,
+          "note": "Demonstrated strong confidence (96.5/100)."
+        }
+      ],
+      "weaknesses": [],
+      "cultural_fit": {
+        "score": 95.4,
+        "band": "positive indicator",
+        "note": "Teamwork/culture-fit response scored 95.4/100 -- a positive signal, though based on a single question and not a full culture-fit assessment."
+      },
+      "risk_flags": []
+    },
+    "hr_component_averages": {
+      "relevance": 80.0,
+      "communication": 78.2,
+      "confidence": 96.5
+    },
+    "stress_score": 5.3
+  }
+}

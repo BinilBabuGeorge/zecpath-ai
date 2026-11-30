@@ -1,0 +1,236 @@
+{
+  "cpu_count": 4,
+  "seconds_per_level": 3.0,
+  "threads": {
+    "1": {
+      "requests": 781,
+      "throughput_per_s": 260.3,
+      "p50_ms": 3.72,
+      "p95_ms": 4.59,
+      "p99_ms": 5.79,
+      "max_ms": 7.82
+    },
+    "2": {
+      "requests": 746,
+      "throughput_per_s": 248.7,
+      "p50_ms": 3.93,
+      "p95_ms": 27.64,
+      "p99_ms": 40.79,
+      "max_ms": 81.53
+    },
+    "4": {
+      "requests": 724,
+      "throughput_per_s": 241.3,
+      "p50_ms": 14.21,
+      "p95_ms": 39.05,
+      "p99_ms": 49.34,
+      "max_ms": 68.65
+    },
+    "8": {
+      "requests": 724,
+      "throughput_per_s": 241.3,
+      "p50_ms": 25.79,
+      "p95_ms": 83.51,
+      "p99_ms": 128.29,
+      "max_ms": 175.03
+    }
+  },
+  "processes": {
+    "1": {
+      "requests": 767,
+      "throughput_per_s": 255.7,
+      "p50_ms": 3.74,
+      "p95_ms": 5.27,
+      "p99_ms": 6.21,
+      "max_ms": 8.08,
+      "speedup_vs_1": 1.0
+    },
+    "2": {
+      "requests": 1233,
+      "throughput_per_s": 411.0,
+      "p50_ms": 4.23,
+      "p95_ms": 7.34,
+      "p99_ms": 8.04,
+      "max_ms": 9.4,
+      "speedup_vs_1": 1.61
+    },
+    "4": {
+      "requests": 1520,
+      "throughput_per_s": 506.7,
+      "p50_ms": 7.47,
+      "p95_ms": 9.22,
+      "p99_ms": 21.2,
+      "max_ms": 32.41,
+      "speedup_vs_1": 1.98
+    }
+  },
+  "simulation": {
+    "service_times_s": {
+      "ats": 0.002963,
+      "parse_pdf": 0.016104,
+      "screening": 0.001664,
+      "interview_hr": 0.001216,
+      "interview_technical": 3.9e-05,
+      "decision": 6.7e-05,
+      "ats_batch_100": 0.3009
+    },
+    "service_times_from_benchmark_runs": true,
+    "workers": 4,
+    "target_utilization": 0.6,
+    "horizon_s": 600.0,
+    "requests": 312394,
+    "rate_per_s": {
+      "ats_score": 180.36,
+      "interview_hr": 180.36,
+      "screening": 90.18,
+      "parse_pdf": 67.63,
+      "ats_batch_100": 1.35
+    },
+    "policies": {
+      "round_robin": {
+        "quick_requests": {
+          "n": 271068,
+          "p50_ms": 3.25,
+          "p95_ms": 273.16,
+          "p99_ms": 453.45,
+          "mean_ms": 45.37,
+          "max_ms": 892.21
+        },
+        "ats_score": {
+          "n": 108179,
+          "p50_ms": 3.99,
+          "p95_ms": 274.8,
+          "p99_ms": 459.54,
+          "mean_ms": 46.35,
+          "max_ms": 887.46
+        }
+      },
+      "random": {
+        "quick_requests": {
+          "n": 271068,
+          "p50_ms": 4.52,
+          "p95_ms": 280.68,
+          "p99_ms": 467.12,
+          "mean_ms": 48.55,
+          "max_ms": 869.32
+        },
+        "ats_score": {
+          "n": 108179,
+          "p50_ms": 5.33,
+          "p95_ms": 281.44,
+          "p99_ms": 468.22,
+          "mean_ms": 49.46,
+          "max_ms": 866.2
+        }
+      },
+      "least_connections": {
+        "quick_requests": {
+          "n": 271068,
+          "p50_ms": 2.22,
+          "p95_ms": 21.57,
+          "p99_ms": 144.91,
+          "mean_ms": 7.3,
+          "max_ms": 561.79
+        },
+        "ats_score": {
+          "n": 108179,
+          "p50_ms": 3.18,
+          "p95_ms": 22.48,
+          "p99_ms": 144.23,
+          "mean_ms": 8.24,
+          "max_ms": 493.9
+        }
+      },
+      "shared_queue": {
+        "quick_requests": {
+          "n": 271068,
+          "p50_ms": 2.24,
+          "p95_ms": 17.28,
+          "p99_ms": 64.24,
+          "mean_ms": 4.97,
+          "max_ms": 182.87
+        },
+        "ats_score": {
+          "n": 108179,
+          "p50_ms": 3.21,
+          "p95_ms": 18.24,
+          "p99_ms": 65.33,
+          "mean_ms": 5.94,
+          "max_ms": 182.87
+        }
+      }
+    },
+    "dedicated_pools_2_plus_2": {
+      "quick_requests": {
+        "n": 271068,
+        "p50_ms": 2.05,
+        "p95_ms": 4.81,
+        "p99_ms": 6.43,
+        "mean_ms": 2.34,
+        "max_ms": 13.64
+      },
+      "ats_score": {
+        "n": 108179,
+        "p50_ms": 3.08,
+        "p95_ms": 5.57,
+        "p99_ms": 7.18,
+        "mean_ms": 3.3,
+        "max_ms": 13.64
+      },
+      "slow_jobs": {
+        "n": 41326,
+        "p50_ms": 30.8,
+        "p95_ms": 303.99,
+        "p99_ms": 440.37,
+        "mean_ms": 76.39,
+        "max_ms": 886.33
+      }
+    }
+  },
+  "capacity": {
+    "cpu_ms_per_application": 22.05,
+    "assumptions": {
+      "busiest_hour_share": 0.15,
+      "target_utilization": 0.6,
+      "spare_workers": 1
+    },
+    "rows": [
+      {
+        "scenario": "10,000 applications a day",
+        "applications_per_day": 10000,
+        "peak_per_s": 0.4167,
+        "cpu_seconds_per_application": 0.022053000000000003,
+        "cores_at_target": 1,
+        "workers_with_spare": 2,
+        "utilization_at_workers": 0.0046
+      },
+      {
+        "scenario": "100,000 a day",
+        "applications_per_day": 100000,
+        "peak_per_s": 4.1667,
+        "cpu_seconds_per_application": 0.022053000000000003,
+        "cores_at_target": 1,
+        "workers_with_spare": 2,
+        "utilization_at_workers": 0.0459
+      },
+      {
+        "scenario": "1,000,000 a day",
+        "applications_per_day": 1000000,
+        "peak_per_s": 41.6667,
+        "cpu_seconds_per_application": 0.022053000000000003,
+        "cores_at_target": 2,
+        "workers_with_spare": 3,
+        "utilization_at_workers": 0.3063
+      },
+      {
+        "scenario": "10,000,000 a day",
+        "applications_per_day": 10000000,
+        "peak_per_s": 416.6667,
+        "cpu_seconds_per_application": 0.022053000000000003,
+        "cores_at_target": 16,
+        "workers_with_spare": 17,
+        "utilization_at_workers": 0.5405
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+ "code_state": "after_day57",
+ "probes": {
+  "years_for_2019_to_2022": 3.0,
+  "years_end_before_start": 0.0,
+  "years_job_starting_2031": 0.0,
+  "years_career_from_1900": 0.0,
+  "hr_score_six_yes_answers": 33.8,
+  "hr_score_six_good_answers": 76.3,
+  "screening_score_digit_strings": 44.8,
+  "silent_call_ended_early": true,
+  "silent_call_turns_before_it_stopped": 6,
+  "rich_introductions_flagged_off_topic_of_3": 0,
+  "technical_phrasing": {
+   "rubric_phrases": 56.8,
+   "correct_paraphrase": 43.5,
+   "keyword_salad": 40.8,
+   "wrong_but_confident": 42.5
+  },
+  "ats_score_heading_Skills": 50.8,
+  "ats_score_heading_Technical_Skills": 50.8,
+  "zone_when_job_description_has_no_requirements": "review",
+  "ats_rejected_candidate_fit_raw_and_aligned": [
+   69.0,
+   74.5
+  ],
+  "ats_rejected_candidate_outcome_raw_and_aligned": [
+   "hold_review",
+   "hold_review"
+  ]
+ }
+}

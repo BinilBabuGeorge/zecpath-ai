@@ -1,0 +1,17 @@
+Divya Menon
+Designation: Accountant
+Location: Hyderabad, India
+Email: divya.menon@example.com
+Phone: +91-90000-00009
+Summary:
+4 years managing accounts payable/receivable and statutory compliance.
+Skills: Tally ERP, GST Filing, Excel, Accounts Reconciliation, Financial Reporting
+Experience:
+ Senior Accountant, Meridian Finserv (Feb 2021 - Present)
+Managed monthly closing for 3 business units; reduced reconciliation time by 30%.
+ Accounts Executive, ClearBooks Pvt Ltd (Jul 2019 - Jan 2021)
+Handled GST filings for 40+ client accounts.
+Education:
+ B.Com, Osmania University, 2019
+Certifications:
+ Tally Certified Professional (2020)

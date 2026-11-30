@@ -1,0 +1,620 @@
+{
+  "upload": {
+    "docx_max_diff": 0.0,
+    "pdf_max_diff": null,
+    "bad_files": [
+      {
+        "file": "resume.txt",
+        "result": "error",
+        "error": "ValueError: Unsupported file type '.txt'. Supported: {'.pdf', '.docx'}"
+      },
+      {
+        "file": "resume.doc",
+        "result": "error",
+        "error": "ValueError: Unsupported file type '.doc'. Supported: {'.pdf', '.docx'}"
+      },
+      {
+        "file": "corrupt.pdf",
+        "result": "error",
+        "error": "PdfminerException: No /Root object! - Is this really a PDF?"
+      },
+      {
+        "file": "zero_bytes.docx",
+        "result": "error",
+        "error": "BadZipFile: File is not a zip file"
+      },
+      {
+        "file": "blank.docx",
+        "result": "empty_text",
+        "chars": 0,
+        "warnings": 2
+      }
+    ]
+  },
+  "tier_drift": [
+    {
+      "resume": "resume_01_mern_developer",
+      "years_a": 3.6,
+      "years_b": 5.3,
+      "tier_a": "intermediate",
+      "tier_b": "advanced",
+      "changed": true
+    },
+    {
+      "resume": "resume_11_python_backend_dev",
+      "years_a": 4.1,
+      "years_b": 5.8,
+      "tier_a": "intermediate",
+      "tier_b": "advanced",
+      "changed": true
+    },
+    {
+      "resume": "resume_13_fresher_no_experience",
+      "years_a": 0.0,
+      "years_b": 0.0,
+      "tier_a": "basics",
+      "tier_b": "basics",
+      "changed": false
+    },
+    {
+      "resume": "resume_16_senior_backend_lead",
+      "years_a": 6.6,
+      "years_b": 8.3,
+      "tier_a": "advanced",
+      "tier_b": "advanced",
+      "changed": false
+    }
+  ],
+  "ats_vs_human": {
+    "agree": 10,
+    "pairs": 12,
+    "lenient": 2,
+    "rows": [
+      {
+        "resume": "resume_01_mern_developer",
+        "jd": "jd_01_mern_developer",
+        "human_zone": "SHORTLIST",
+        "score": 50.2,
+        "ai_zone": "shortlist",
+        "agree": true
+      },
+      {
+        "resume": "resume_11_python_backend_dev",
+        "jd": "jd_01_mern_developer",
+        "human_zone": "REJECT",
+        "score": 34.9,
+        "ai_zone": "review",
+        "agree": false
+      },
+      {
+        "resume": "resume_12_partial_mern_match",
+        "jd": "jd_01_mern_developer",
+        "human_zone": "REVIEW",
+        "score": 46.6,
+        "ai_zone": "review",
+        "agree": true
+      },
+      {
+        "resume": "resume_13_fresher_no_experience",
+        "jd": "jd_01_mern_developer",
+        "human_zone": "REVIEW",
+        "score": 29.5,
+        "ai_zone": "review",
+        "agree": true
+      },
+      {
+        "resume": "resume_16_senior_backend_lead",
+        "jd": "jd_03_frontend_engineer_mern",
+        "human_zone": "SHORTLIST",
+        "score": 53.1,
+        "ai_zone": "shortlist",
+        "agree": true
+      },
+      {
+        "resume": "resume_01_mern_developer",
+        "jd": "jd_03_frontend_engineer_mern",
+        "human_zone": "REVIEW",
+        "score": 55.0,
+        "ai_zone": "shortlist",
+        "agree": false
+      },
+      {
+        "resume": "resume_16_senior_backend_lead",
+        "jd": "jd_01_mern_developer",
+        "human_zone": "SHORTLIST",
+        "score": 49.5,
+        "ai_zone": "shortlist",
+        "agree": true
+      },
+      {
+        "resume": "resume_03_sales_executive",
+        "jd": "jd_02_sales_executive",
+        "human_zone": "SHORTLIST",
+        "score": 61.5,
+        "ai_zone": "shortlist",
+        "agree": true
+      },
+      {
+        "resume": "resume_05_hr_executive",
+        "jd": "jd_02_sales_executive",
+        "human_zone": "REJECT",
+        "score": 27.7,
+        "ai_zone": "reject",
+        "agree": true
+      },
+      {
+        "resume": "resume_09_accountant",
+        "jd": "jd_02_sales_executive",
+        "human_zone": "REJECT",
+        "score": 20.6,
+        "ai_zone": "reject",
+        "agree": true
+      },
+      {
+        "resume": "resume_10_customer_support",
+        "jd": "jd_04_business_development_executive",
+        "human_zone": "REJECT",
+        "score": 25.3,
+        "ai_zone": "reject",
+        "agree": true
+      },
+      {
+        "resume": "resume_08_digital_marketer",
+        "jd": "jd_04_business_development_executive",
+        "human_zone": "REJECT",
+        "score": 25.5,
+        "ai_zone": "reject",
+        "agree": true
+      }
+    ],
+    "drift": {
+      "pairs": 12,
+      "zone_changes": 0,
+      "changes": [],
+      "max_score_shift": 1.7
+    }
+  },
+  "journeys": [
+    {
+      "id": "S1",
+      "zone": "shortlist",
+      "ats": 50.2,
+      "screening": 88.7,
+      "hr": 89.8,
+      "technical": 54.2,
+      "tier": "advanced",
+      "turns": 9,
+      "fit": 68.7,
+      "fit_aligned": 71.8,
+      "outcome": "hold_review",
+      "outcome_aligned": "hold_review",
+      "funnel": "reached_final_decision",
+      "provisional": true,
+      "years_parsed": 5.3,
+      "years_stated": 3.0,
+      "years_claimed": 3.0
+    },
+    {
+      "id": "S2",
+      "zone": "shortlist",
+      "ats": 49.5,
+      "screening": 80.3,
+      "hr": 83.6,
+      "technical": 64.1,
+      "tier": "advanced",
+      "turns": 9,
+      "fit": 69.9,
+      "fit_aligned": 73.0,
+      "outcome": "hold_review",
+      "outcome_aligned": "hold_review",
+      "funnel": "reached_final_decision",
+      "provisional": true,
+      "years_parsed": 8.3,
+      "years_stated": 6.5,
+      "years_claimed": 8.0
+    },
+    {
+      "id": "S3",
+      "zone": "shortlist",
+      "ats": 49.5,
+      "screening": 81.7,
+      "hr": 74.7,
+      "technical": 14.1,
+      "tier": "advanced",
+      "turns": 12,
+      "fit": 46.1,
+      "fit_aligned": 49.3,
+      "outcome": "hold_review",
+      "outcome_aligned": "hold_review",
+      "funnel": "stopped_at_technical_interview",
+      "provisional": true,
+      "years_parsed": 8.3,
+      "years_stated": 6.5,
+      "years_claimed": null
+    },
+    {
+      "id": "S4",
+      "zone": "review",
+      "ats": 34.9,
+      "screening": 91.6,
+      "hr": 86.5,
+      "technical": 54.2,
+      "tier": "advanced",
+      "turns": 8,
+      "fit": 66.0,
+      "fit_aligned": 69.5,
+      "outcome": "hold_review",
+      "outcome_aligned": "hold_review",
+      "funnel": "held_at_ats",
+      "provisional": true,
+      "years_parsed": 5.8,
+      "years_stated": 3.0,
+      "years_claimed": 3.0
+    },
+    {
+      "id": "S5",
+      "zone": "shortlist",
+      "ats": 50.2,
+      "screening": 83.2,
+      "hr": 82.9,
+      "technical": 22.4,
+      "tier": "advanced",
+      "turns": 12,
+      "fit": 52.3,
+      "fit_aligned": 55.4,
+      "outcome": "hold_review",
+      "outcome_aligned": "hold_review",
+      "funnel": "stopped_at_technical_interview",
+      "provisional": true,
+      "years_parsed": 5.3,
+      "years_stated": 3.0,
+      "years_claimed": 8.0
+    },
+    {
+      "id": "S6",
+      "zone": "review",
+      "ats": 29.5,
+      "screening": 85.5,
+      "hr": 79.8,
+      "technical": 32.1,
+      "tier": "basics",
+      "turns": 10,
+      "fit": 53.3,
+      "fit_aligned": 55.1,
+      "outcome": "hold_review",
+      "outcome_aligned": "hold_review",
+      "funnel": "held_at_ats",
+      "provisional": true,
+      "years_parsed": 0.0,
+      "years_stated": null,
+      "years_claimed": null
+    },
+    {
+      "id": "S7",
+      "zone": "shortlist",
+      "ats": 61.5,
+      "screening": 86.6,
+      "hr": 83.6,
+      "technical": null,
+      "tier": null,
+      "turns": 11,
+      "fit": 78.5,
+      "fit_aligned": 81.7,
+      "outcome": "selected",
+      "outcome_aligned": "selected",
+      "funnel": "reached_final_decision",
+      "provisional": false,
+      "years_parsed": 4.4,
+      "years_stated": 2.0,
+      "years_claimed": 2.0
+    },
+    {
+      "id": "S8",
+      "zone": "reject",
+      "ats": 27.7,
+      "screening": 83.6,
+      "hr": 82.5,
+      "technical": null,
+      "tier": null,
+      "turns": 11,
+      "fit": 69.0,
+      "fit_aligned": 74.5,
+      "outcome": "hold_review",
+      "outcome_aligned": "selected",
+      "funnel": "stopped_at_ats",
+      "provisional": false,
+      "years_parsed": 5.8,
+      "years_stated": 3.0,
+      "years_claimed": 3.0
+    }
+  ],
+  "inconsistencies": {
+    "by_code": {
+      "RESUME_STATED_VS_DATES": 7,
+      "TECH_TIER_SOURCE": 2,
+      "ROUND_SPREAD": 6,
+      "PROVISIONAL_EVIDENCE": 6,
+      "ATS_BELOW_INTERVIEWS": 2,
+      "EXP_CLAIM_VS_RESUME": 1,
+      "ATS_GATE_BYPASSED": 1,
+      "ATS_SCALE_CHANGES_OUTCOME": 1
+    },
+    "by_severity": {
+      "warning": 18,
+      "info": 6,
+      "serious": 2
+    },
+    "items": [
+      {
+        "candidate": "S1",
+        "code": "RESUME_STATED_VS_DATES",
+        "severity": "warning",
+        "detail": "resume says 3y but its dates add up to 5.3y (a 'Present' end date is counted up to today)"
+      },
+      {
+        "candidate": "S1",
+        "code": "TECH_TIER_SOURCE",
+        "severity": "warning",
+        "detail": "technical tier 'advanced' came from resume dates (5.3y); the claimed 3y would give 'intermediate'"
+      },
+      {
+        "candidate": "S1",
+        "code": "ROUND_SPREAD",
+        "severity": "warning",
+        "detail": "hr_interview 90 vs technical_interview 54 (spread 36, on the zone-aligned scale)"
+      },
+      {
+        "candidate": "S1",
+        "code": "PROVISIONAL_EVIDENCE",
+        "severity": "info",
+        "detail": "missing rounds: machine_test; automation_eligible=False"
+      },
+      {
+        "candidate": "S2",
+        "code": "RESUME_STATED_VS_DATES",
+        "severity": "warning",
+        "detail": "resume says 6.5y but its dates add up to 8.3y (a 'Present' end date is counted up to today)"
+      },
+      {
+        "candidate": "S2",
+        "code": "PROVISIONAL_EVIDENCE",
+        "severity": "info",
+        "detail": "missing rounds: machine_test; automation_eligible=False"
+      },
+      {
+        "candidate": "S3",
+        "code": "RESUME_STATED_VS_DATES",
+        "severity": "warning",
+        "detail": "resume says 6.5y but its dates add up to 8.3y (a 'Present' end date is counted up to today)"
+      },
+      {
+        "candidate": "S3",
+        "code": "ROUND_SPREAD",
+        "severity": "warning",
+        "detail": "screening 82 vs technical_interview 14 (spread 68, on the zone-aligned scale)"
+      },
+      {
+        "candidate": "S3",
+        "code": "PROVISIONAL_EVIDENCE",
+        "severity": "info",
+        "detail": "missing rounds: machine_test; automation_eligible=False"
+      },
+      {
+        "candidate": "S4",
+        "code": "RESUME_STATED_VS_DATES",
+        "severity": "warning",
+        "detail": "resume says 3y but its dates add up to 5.8y (a 'Present' end date is counted up to today)"
+      },
+      {
+        "candidate": "S4",
+        "code": "TECH_TIER_SOURCE",
+        "severity": "warning",
+        "detail": "technical tier 'advanced' came from resume dates (5.8y); the claimed 3y would give 'intermediate'"
+      },
+      {
+        "candidate": "S4",
+        "code": "ROUND_SPREAD",
+        "severity": "warning",
+        "detail": "screening 92 vs technical_interview 54 (spread 37, on the zone-aligned scale)"
+      },
+      {
+        "candidate": "S4",
+        "code": "ATS_BELOW_INTERVIEWS",
+        "severity": "warning",
+        "detail": "ATS zone REVIEW but the interview average is 77: possible ATS false negative"
+      },
+      {
+        "candidate": "S4",
+        "code": "PROVISIONAL_EVIDENCE",
+        "severity": "info",
+        "detail": "missing rounds: machine_test; automation_eligible=False"
+      },
+      {
+        "candidate": "S5",
+        "code": "EXP_CLAIM_VS_RESUME",
+        "severity": "serious",
+        "detail": "screening claim 8y vs resume 3.0y stated / 5.3y from dates"
+      },
+      {
+        "candidate": "S5",
+        "code": "RESUME_STATED_VS_DATES",
+        "severity": "warning",
+        "detail": "resume says 3y but its dates add up to 5.3y (a 'Present' end date is counted up to today)"
+      },
+      {
+        "candidate": "S5",
+        "code": "ROUND_SPREAD",
+        "severity": "warning",
+        "detail": "screening 83 vs technical_interview 22 (spread 61, on the zone-aligned scale)"
+      },
+      {
+        "candidate": "S5",
+        "code": "PROVISIONAL_EVIDENCE",
+        "severity": "info",
+        "detail": "missing rounds: machine_test; automation_eligible=False"
+      },
+      {
+        "candidate": "S6",
+        "code": "ROUND_SPREAD",
+        "severity": "warning",
+        "detail": "screening 86 vs technical_interview 32 (spread 53, on the zone-aligned scale)"
+      },
+      {
+        "candidate": "S6",
+        "code": "PROVISIONAL_EVIDENCE",
+        "severity": "info",
+        "detail": "missing rounds: machine_test; automation_eligible=False"
+      },
+      {
+        "candidate": "S7",
+        "code": "RESUME_STATED_VS_DATES",
+        "severity": "warning",
+        "detail": "resume says 2y but its dates add up to 4.4y (a 'Present' end date is counted up to today)"
+      },
+      {
+        "candidate": "S8",
+        "code": "RESUME_STATED_VS_DATES",
+        "severity": "warning",
+        "detail": "resume says 3y but its dates add up to 5.8y (a 'Present' end date is counted up to today)"
+      },
+      {
+        "candidate": "S8",
+        "code": "ROUND_SPREAD",
+        "severity": "warning",
+        "detail": "screening 84 vs ats 50 (spread 34, on the zone-aligned scale)"
+      },
+      {
+        "candidate": "S8",
+        "code": "ATS_BELOW_INTERVIEWS",
+        "severity": "warning",
+        "detail": "ATS zone REJECT but the interview average is 83: possible ATS false negative"
+      },
+      {
+        "candidate": "S8",
+        "code": "ATS_GATE_BYPASSED",
+        "severity": "serious",
+        "detail": "ATS zone REJECT (the funnel would not advance this candidate) yet the zone-aligned ATS scale gives SELECTED: interview strength outweighs a no-match resume"
+      },
+      {
+        "candidate": "S8",
+        "code": "ATS_SCALE_CHANGES_OUTCOME",
+        "severity": "warning",
+        "detail": "raw ATS scale -> hold_review; zone-aligned scale -> selected"
+      }
+    ]
+  },
+  "ai_vs_human": {
+    "ats_agree": 10,
+    "ats_pairs": 12,
+    "intent_ok": [
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "intent_miss": [
+      "S1",
+      "S2"
+    ],
+    "human": {
+      "ratings": 0,
+      "agreement": null,
+      "note": "no human ratings yet"
+    }
+  },
+  "probes": {
+    "screening_flagged": [
+      [
+        "S1",
+        "introduction"
+      ],
+      [
+        "S2",
+        "introduction"
+      ],
+      [
+        "S6",
+        "introduction"
+      ],
+      [
+        "S7",
+        "introduction"
+      ]
+    ],
+    "screening_total": 56,
+    "reasks": {
+      "S1": 2,
+      "S2": 2,
+      "S3": 5,
+      "S4": 1,
+      "S5": 5,
+      "S6": 3,
+      "S7": 4,
+      "S8": 4
+    },
+    "technical_phrasing": {
+      "rubric_phrases": 56.8,
+      "correct_paraphrase": 43.5,
+      "keyword_salad": 53.0,
+      "wrong_but_confident": 42.5
+    }
+  },
+  "performance": {
+    "stages": {
+      "upload": {
+        "n": 40,
+        "median_ms": 17.29,
+        "p95_ms": 32.37,
+        "max_ms": 55.83
+      },
+      "ats": {
+        "n": 40,
+        "median_ms": 2.04,
+        "p95_ms": 3.97,
+        "max_ms": 5.54
+      },
+      "screening": {
+        "n": 40,
+        "median_ms": 7.9,
+        "p95_ms": 14.03,
+        "max_ms": 15.33
+      },
+      "hr_interview": {
+        "n": 40,
+        "median_ms": 13.76,
+        "p95_ms": 24.78,
+        "max_ms": 31.99
+      },
+      "technical_interview": {
+        "n": 30,
+        "median_ms": 0.24,
+        "p95_ms": 0.51,
+        "max_ms": 0.64
+      },
+      "aggregation": {
+        "n": 40,
+        "median_ms": 0.11,
+        "p95_ms": 0.33,
+        "max_ms": 0.44
+      },
+      "decision": {
+        "n": 40,
+        "median_ms": 0.04,
+        "p95_ms": 0.13,
+        "max_ms": 0.36
+      },
+      "report": {
+        "n": 40,
+        "median_ms": 0.51,
+        "p95_ms": 1.46,
+        "max_ms": 2.23
+      }
+    },
+    "journey_median_ms": 42.8,
+    "journey_max_ms": 84.0,
+    "matcher_build_ms": 61,
+    "slowest_stage": "upload"
+  }
+}

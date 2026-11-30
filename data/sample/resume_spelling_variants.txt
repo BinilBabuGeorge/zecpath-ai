@@ -1,0 +1,23 @@
+Name: Priyanka Das
+Designation: Data Scientist
+Location: Kolkata, India
+Email: priyanka.das@example.com
+Phone: +91-90000-00022
+
+Summary:
+Data scientist experienced with Pytorch and Tensor Flow for deep learning.
+
+Skills:
+Python, Sklearn, Pytorch, Tensor Flow, Postgre SQL, Power-BI
+
+Experience:
+- Data Scientist, Insight Labs (Mar 2022 - Present)
+  Built models using Scikit Learn and PyTorch for churn prediction.
+- ML Intern, DataNest (Jul 2021 - Feb 2022)
+  Used Mongo DB and Power BI for reporting pipelines.
+
+Education:
+- M.Sc in Data Science, ISI Kolkata, 2021
+
+Certifications:
+- TensorFlow Developer Certificate (2023)

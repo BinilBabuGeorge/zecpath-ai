@@ -1,0 +1,559 @@
+{
+  "service_health": {
+    "title": "AI service health",
+    "audience": [
+      "engineer",
+      "admin"
+    ],
+    "refresh_s": 15,
+    "panels": [
+      {
+        "panel_id": "sh1",
+        "title": "Requests per second by operation",
+        "kind": "timeseries",
+        "metrics": [
+          "ai_requests_total"
+        ],
+        "query": "sum by (op) (rate(ai_requests_total[1m]))",
+        "unit": "req/s",
+        "audience": [
+          "engineer",
+          "admin"
+        ],
+        "description": "Traffic shape; the first thing to look at in an incident",
+        "alert_rules": [
+          "A11"
+        ],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "sh2",
+        "title": "Error ratio by class",
+        "kind": "timeseries",
+        "metrics": [
+          "ai_requests_total"
+        ],
+        "query": "sum by (error_class) (rate(ai_requests_total{status='error'}[5m])) / sum(rate(ai_requests_total[5m]))",
+        "unit": "ratio",
+        "audience": [
+          "engineer",
+          "admin"
+        ],
+        "description": "Server errors count against the SLO; client errors point at the caller",
+        "alert_rules": [
+          "A01",
+          "A02",
+          "A04"
+        ],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "sh3",
+        "title": "Latency p50, p95, p99 by operation",
+        "kind": "timeseries",
+        "metrics": [
+          "ai_request_duration_seconds"
+        ],
+        "query": "histogram_quantile(0.95, sum by (op, le) (rate(ai_request_duration_seconds_bucket[5m])))",
+        "unit": "ms",
+        "audience": [
+          "engineer",
+          "admin"
+        ],
+        "description": "Compute time against each operation's threshold",
+        "alert_rules": [
+          "A03"
+        ],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "sh4",
+        "title": "Error budget remaining (30 days)",
+        "kind": "stat",
+        "metrics": [
+          "ai_requests_total"
+        ],
+        "query": "1 - (server errors / requests) over 30 d, against the 99.9 % SLO",
+        "unit": "%",
+        "audience": [
+          "engineer",
+          "admin"
+        ],
+        "description": "How much of the monthly budget is left",
+        "alert_rules": [
+          "A01",
+          "A02"
+        ],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "sh5",
+        "title": "Top error codes",
+        "kind": "table",
+        "metrics": [
+          "ai_errors_total"
+        ],
+        "query": "topk(10, sum by (op, code) (increase(ai_errors_total[1h])))",
+        "unit": "count",
+        "audience": [
+          "engineer"
+        ],
+        "description": "What is failing, by code and operation",
+        "alert_rules": [],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "sh6",
+        "title": "Caches, warm-up and memory",
+        "kind": "table",
+        "metrics": [
+          "ai_cache_hit_ratio",
+          "ai_worker_resident_memory_bytes"
+        ],
+        "query": "latest value per cache and tier",
+        "unit": "ratio / MB",
+        "audience": [
+          "engineer"
+        ],
+        "description": "Day 60 saturation signals (planned metrics)",
+        "alert_rules": [],
+        "privacy": "aggregate"
+      }
+    ]
+  },
+  "candidate_processing": {
+    "title": "Candidate processing",
+    "audience": [
+      "recruiter",
+      "admin"
+    ],
+    "refresh_s": 60,
+    "panels": [
+      {
+        "panel_id": "cp1",
+        "title": "Candidate funnel today",
+        "kind": "funnel",
+        "metrics": [
+          "ai_resume_parses_total",
+          "ai_zone_total",
+          "ai_decision_total"
+        ],
+        "query": "parsed -> scored -> shortlisted -> decision recommended -> human review required",
+        "unit": "candidates",
+        "audience": [
+          "recruiter",
+          "admin"
+        ],
+        "description": "Where candidates are in the pipeline; counts only, never names",
+        "alert_rules": [],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "cp2",
+        "title": "Resumes parsed vs failed, by reason",
+        "kind": "bar",
+        "metrics": [
+          "ai_resume_parses_total"
+        ],
+        "query": "sum by (outcome) (increase(ai_resume_parses_total[1d]))",
+        "unit": "count",
+        "audience": [
+          "recruiter",
+          "admin"
+        ],
+        "description": "Failures by reason; a spike means an upload problem, not weaker candidates",
+        "alert_rules": [
+          "A05"
+        ],
+        "privacy": "aggregate_k5"
+      },
+      {
+        "panel_id": "cp3",
+        "title": "ATS zone mix",
+        "kind": "bar",
+        "metrics": [
+          "ai_zone_total"
+        ],
+        "query": "sum by (zone) (increase(ai_zone_total[1d]))",
+        "unit": "count",
+        "audience": [
+          "recruiter",
+          "admin"
+        ],
+        "description": "Shortlist, review and reject shares",
+        "alert_rules": [
+          "A07"
+        ],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "cp4",
+        "title": "Recommendations by outcome",
+        "kind": "bar",
+        "metrics": [
+          "ai_decision_total"
+        ],
+        "query": "sum by (decision, hold_kind) (increase(ai_decision_total[1d]))",
+        "unit": "count",
+        "audience": [
+          "recruiter",
+          "admin"
+        ],
+        "description": "Selected, hold for review (and why), rejected-pending-human-confirmation",
+        "alert_rules": [
+          "A08",
+          "A09"
+        ],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "cp5",
+        "title": "Human review required",
+        "kind": "stat",
+        "metrics": [
+          "ai_human_review_required_total",
+          "ai_decision_total"
+        ],
+        "query": "review required / decisions",
+        "unit": "%",
+        "audience": [
+          "recruiter",
+          "admin"
+        ],
+        "description": "How often a person must look",
+        "alert_rules": [
+          "A09"
+        ],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "cp6",
+        "title": "Processing time per stage (p50)",
+        "kind": "table",
+        "metrics": [
+          "ai_request_duration_seconds"
+        ],
+        "query": "p50 by op",
+        "unit": "ms",
+        "audience": [
+          "admin",
+          "engineer"
+        ],
+        "description": "Compute time per stage, not candidate waiting time (that needs the queue metrics)",
+        "alert_rules": [],
+        "privacy": "aggregate"
+      }
+    ]
+  },
+  "interview_success": {
+    "title": "Interview success rates",
+    "audience": [
+      "recruiter",
+      "admin"
+    ],
+    "refresh_s": 60,
+    "panels": [
+      {
+        "panel_id": "is1",
+        "title": "Screening calls by how they ended",
+        "kind": "bar",
+        "metrics": [
+          "ai_screening_calls_total"
+        ],
+        "query": "sum by (call_status) (increase(ai_screening_calls_total[1d]))",
+        "unit": "count",
+        "audience": [
+          "recruiter",
+          "admin"
+        ],
+        "description": "Completed vs incomplete vs ended early. Process success, not candidate quality",
+        "alert_rules": [
+          "A10"
+        ],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "is2",
+        "title": "Screening completion rate",
+        "kind": "stat",
+        "metrics": [
+          "ai_screening_calls_total"
+        ],
+        "query": "completed / (completed + incomplete + ended_early)",
+        "unit": "%",
+        "audience": [
+          "recruiter",
+          "admin"
+        ],
+        "description": "Share of started conversations that finished",
+        "alert_rules": [
+          "A10"
+        ],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "is3",
+        "title": "Interview scoring status by type",
+        "kind": "bar",
+        "metrics": [
+          "ai_interviews_total"
+        ],
+        "query": "sum by (interview_type, interview_status) (increase(ai_interviews_total[1d]))",
+        "unit": "count",
+        "audience": [
+          "recruiter",
+          "admin"
+        ],
+        "description": "Scored vs not started, HR and technical",
+        "alert_rules": [],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "is4",
+        "title": "Substantive answer rate",
+        "kind": "stat",
+        "metrics": [
+          "ai_score_value"
+        ],
+        "query": "1 - non_substantive_answers / answers_scored (from model_output logs)",
+        "unit": "%",
+        "audience": [
+          "recruiter",
+          "admin"
+        ],
+        "description": "How many answers carried enough content to score",
+        "alert_rules": [],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "is5",
+        "title": "Score distribution by round",
+        "kind": "histogram",
+        "metrics": [
+          "ai_score_value"
+        ],
+        "query": "histogram of hr_score, technical_score, screening_score (10 bins)",
+        "unit": "score",
+        "audience": [
+          "recruiter",
+          "admin",
+          "engineer"
+        ],
+        "description": "Shape of scores; a sudden change is a drift signal, not a verdict on candidates",
+        "alert_rules": [
+          "A06"
+        ],
+        "privacy": "aggregate_k5"
+      }
+    ]
+  },
+  "model_quality": {
+    "title": "Model quality and drift",
+    "audience": [
+      "engineer",
+      "admin"
+    ],
+    "refresh_s": 300,
+    "panels": [
+      {
+        "panel_id": "mq1",
+        "title": "ATS score distribution vs baseline",
+        "kind": "histogram",
+        "metrics": [
+          "ai_score_value"
+        ],
+        "query": "current 6 h histogram next to the baseline",
+        "unit": "score",
+        "audience": [
+          "engineer",
+          "admin"
+        ],
+        "description": "The picture behind the PSI number",
+        "alert_rules": [
+          "A06"
+        ],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "mq2",
+        "title": "PSI over time",
+        "kind": "timeseries",
+        "metrics": [
+          "ai_score_value"
+        ],
+        "query": "psi(baseline, 6 h window) every 30 min",
+        "unit": "PSI",
+        "audience": [
+          "engineer",
+          "admin"
+        ],
+        "description": "Under 0.1 stable, 0.1 to 0.25 moderate, over 0.25 major",
+        "alert_rules": [
+          "A06",
+          "A07"
+        ],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "mq3",
+        "title": "Agreement with human ratings",
+        "kind": "stat",
+        "metrics": [
+          "ai_agreement_with_human_ratio"
+        ],
+        "query": "latest evaluation run",
+        "unit": "%",
+        "audience": [
+          "engineer",
+          "admin"
+        ],
+        "description": "Offline accuracy on a labelled sample (planned: needs the Day 58 human ratings)",
+        "alert_rules": [],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "mq4",
+        "title": "Recruiter override rate",
+        "kind": "timeseries",
+        "metrics": [
+          "ai_human_override_total"
+        ],
+        "query": "overrides / recommendations",
+        "unit": "%",
+        "audience": [
+          "engineer",
+          "admin"
+        ],
+        "description": "The online accuracy proxy (planned: needs review outcomes recorded)",
+        "alert_rules": [
+          "A15"
+        ],
+        "privacy": "aggregate"
+      }
+    ]
+  },
+  "audit_compliance": {
+    "title": "Decision audit and compliance",
+    "audience": [
+      "auditor",
+      "admin"
+    ],
+    "refresh_s": 300,
+    "panels": [
+      {
+        "panel_id": "ac1",
+        "title": "Audit entries by event type",
+        "kind": "bar",
+        "metrics": [
+          "ai_decision_audit_missing_total"
+        ],
+        "query": "count by event_type from the audit log",
+        "unit": "count",
+        "audience": [
+          "auditor",
+          "admin"
+        ],
+        "description": "Volume of score, decision, final-decision, access and consent entries",
+        "alert_rules": [],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "ac2",
+        "title": "Decisions without an audit entry",
+        "kind": "stat",
+        "metrics": [
+          "ai_decision_audit_missing_total"
+        ],
+        "query": "decisions logged - decisions audited (must be 0)",
+        "unit": "count",
+        "audience": [
+          "auditor",
+          "admin"
+        ],
+        "description": "Completeness of the audit trail",
+        "alert_rules": [
+          "A12"
+        ],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "ac3",
+        "title": "Audit chain verification",
+        "kind": "stat",
+        "metrics": [
+          "ai_audit_chain_verified"
+        ],
+        "query": "result of AuditLog.verify() against the external anchor",
+        "unit": "pass/fail",
+        "audience": [
+          "auditor",
+          "admin"
+        ],
+        "description": "Tamper evidence",
+        "alert_rules": [
+          "A12"
+        ],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "ac4",
+        "title": "Rejections awaiting human confirmation",
+        "kind": "stat",
+        "metrics": [
+          "ai_decision_total"
+        ],
+        "query": "rejected recommendations without a final_decision entry",
+        "unit": "count",
+        "audience": [
+          "auditor",
+          "recruiter",
+          "admin"
+        ],
+        "description": "No rejection is final until a named person confirms it",
+        "alert_rules": [
+          "A08"
+        ],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "ac5",
+        "title": "Invariant violations",
+        "kind": "stat",
+        "metrics": [
+          "ai_invariant_violations_total"
+        ],
+        "query": "sum(increase(ai_invariant_violations_total[7d])) (must be 0)",
+        "unit": "count",
+        "audience": [
+          "auditor",
+          "admin",
+          "engineer"
+        ],
+        "description": "Broken must-never-happen rules",
+        "alert_rules": [
+          "A08"
+        ],
+        "privacy": "aggregate"
+      },
+      {
+        "panel_id": "ac6",
+        "title": "Log events refused by the privacy guard",
+        "kind": "stat",
+        "metrics": [
+          "ai_log_dropped_total"
+        ],
+        "query": "increase(ai_log_dropped_total{reason='policy_violation'}[7d])",
+        "unit": "count",
+        "audience": [
+          "engineer",
+          "auditor"
+        ],
+        "description": "Attempts to log personal content",
+        "alert_rules": [
+          "A13"
+        ],
+        "privacy": "aggregate"
+      }
+    ]
+  }
+}
