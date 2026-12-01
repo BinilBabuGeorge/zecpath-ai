@@ -2,7 +2,7 @@
 
 Every document in `docs/`, grouped by the days that produced it. Titles are read from the files. `tests/test_day69_submission.py` fails if a document is missing from this list.
 
-Start with `README.md`, then `docs/day62_developer_onboarding_guide.md`.
+Start with `README.md`, then `docs/day62_developer_onboarding_guide.md`. To take over the project, read `docs/day70_knowledge_transfer_guide.md`.
 
 ## Standards
 
@@ -140,6 +140,14 @@ Start with `README.md`, then `docs/day62_developer_onboarding_guide.md`.
 | `day69_ai_roadmap.md` | Day 69 – Zecpath AI Roadmap |
 | `day69_internship_portfolio.md` | AI Internship Portfolio – Binil |
 
+## Day 70: Final demo and hand-over
+
+| Document | Title |
+|---|---|
+| `day70_final_report.md` | Day 70 – Final Internship Report |
+| `day70_final_submission_index.md` | Day 70 – Final Submission Index |
+| `day70_knowledge_transfer_guide.md` | Day 70 – Knowledge Transfer Guide |
+
 ## Word and diagram files
 
-The `.docx` files in `docs/` are Word versions of the documents above (handbook, onboarding guide, architecture, and the Day 64 to Day 69 deliverables). Diagrams are in `docs/diagrams/`.
+The `.docx` files in `docs/` are Word versions of the documents above (handbook, onboarding guide, architecture, and the Day 64 to Day 70 deliverables). Diagrams are in `docs/diagrams/`.

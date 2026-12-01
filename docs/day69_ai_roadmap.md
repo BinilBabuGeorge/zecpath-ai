@@ -18,7 +18,7 @@ Say what the AI layer is today, what is still wrong, and what should be built ne
 
 ## 1. Where the system stands
 
-**Built and tested (Phase 0):** resume parsing and ATS scoring, screening-call scoring, HR and technical interview scoring, machine-test evaluation with integrity signals, cross-round aggregation into a hiring fit score, recommendation and recruiter reports, an integration contract (24 schemas, 9 operations, 19 error codes), observability design, a developer handbook, a 30-candidate demo dataset, an internal review, and final validation. 2,129 automated tests pass.
+**Built and tested (Phase 0):** resume parsing and ATS scoring, screening-call scoring, HR and technical interview scoring, machine-test evaluation with integrity signals, cross-round aggregation into a hiring fit score, recommendation and recruiter reports, an integration contract (24 schemas, 9 operations, 19 error codes), observability design, a developer handbook, a 30-candidate demo dataset, an internal review, and final validation. 2,139 automated tests pass.
 
 **Not built:** persistence, login, a job queue, real speech-to-text, video, telephony, trained models, a sandbox for running candidate code, and tenant isolation (designs exist, systems do not).
 

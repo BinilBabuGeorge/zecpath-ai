@@ -11,7 +11,7 @@ Built during a Python / AI internship (August to November 2026). See `docs/INDEX
 | | |
 |---|---|
 | Modules | 82 Python modules in `parsers/`, `ats_engine/`, `screening_ai/`, `interview_ai/`, `scoring/` and `utils/` |
-| Tests | 2,129 pass, 6 skipped (`python -m pytest tests/`) |
+| Tests | 2,139 pass, 6 skipped (`python -m pytest tests/`) |
 | Demo | 30 synthetic candidates, 6 jobs, run through every round (`python run_day63_demo_dataset.py`) |
 | API contract | 24 schemas, 9 operations, 19 error codes (`api/`, `schemas/`, `docs/day59_ai_integration_document.md`) |
 | Final validation | 8 of 8 checks pass (`python run_day68_validation.py`) |
@@ -51,10 +51,11 @@ cp .env.example .env
 
 | To do this | Run | You should see |
 |---|---|---|
-| Run all tests | `python -m pytest tests/ -q` | `2129 passed, 6 skipped` (about a minute) |
+| Run all tests | `python -m pytest tests/ -q` | `2139 passed, 6 skipped` (about a minute) |
 | Run the demo (30 candidates, all rounds) | `python run_day63_demo_dataset.py` | the findings list, then `Wrote data/results/day63_demo_report.json ...` |
 | Read a candidate report | open `data/demo_dataset/simulated/reports/DC-05.md` | the recruiter summary, scores and risks |
 | Run the final validation | `python run_day68_validation.py` | eight lines that say `PASS` |
+| Run the live demo for one candidate | `python run_day70_live_demo.py` (or `DC-13`, `DC-09`, `--list`) | the journey from resume to decision, step by step |
 | Score one resume against a job | `python -m ats_engine.service` | a sample ATS result |
 | Rebuild the handbook after a code change | `python run_day62_handbook.py` | `docs/day62_zecpath_ai_technical_handbook.md` rewritten |
 
@@ -71,6 +72,8 @@ Each `run_dayNN_*.py` script runs the work of that day and prints what it found.
 | know what is wrong and what is next | `docs/day64_improvement_list.md`, `docs/day64_action_plan.md` and `docs/day69_ai_roadmap.md` |
 | see what was fixed last | `docs/day65_feature_enhancement_report.md` and `docs/day68_bug_fix_report.md` |
 | read the internship summary | `docs/day69_internship_portfolio.md` |
+| take over the project | `docs/day70_knowledge_transfer_guide.md` |
+| read the final report | `docs/day70_final_report.md` |
 | follow the coding rules | `docs/CODE_STANDARDS.md` |
 
 The handbook is generated from the code. After changing a weight, threshold, API operation or module, run `python run_day62_handbook.py`.

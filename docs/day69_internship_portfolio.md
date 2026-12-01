@@ -18,8 +18,8 @@ I also reviewed my own work and wrote down what is still wrong. This portfolio s
 |---|---|
 | Python modules (services and engines) | 82 |
 | Lines of engine code | about 22,900 |
-| Automated tests | 2,129 pass, 6 skipped (about 15,600 lines of test code) |
-| Documents | 77 Markdown documents and 13 Word documents |
+| Automated tests | 2,139 pass, 6 skipped (about 15,600 lines of test code) |
+| Documents | 80 Markdown documents and 15 Word documents |
 | Integration contract | 24 schemas, 9 operations, 19 error codes |
 | Demo dataset | 30 synthetic candidates, 6 jobs, run through every round |
 | Final validation | 8 of 8 checks pass |
@@ -59,7 +59,7 @@ I also reviewed my own work and wrote down what is still wrong. This portfolio s
 | Skill | Evidence |
 |---|---|
 | Python | 82 modules, services built on a shared base class |
-| Testing and quality | 2,129 tests, golden files, regression runs, a CI workflow for Python 3.11 and 3.12 |
+| Testing and quality | 2,139 tests, golden files, regression runs, a CI workflow for Python 3.11 and 3.12 |
 | NLP and scoring (rule-based) | Resume parsing, skill matching, answer scoring with explanations |
 | API design | JSON Schema and OpenAPI contract with request and response examples |
 | Data analysis | A 30-candidate dataset, before and after measurements, an internal review |
@@ -83,8 +83,8 @@ I also reviewed my own work and wrote down what is still wrong. This portfolio s
 ## Resume bullets
 
 - Built the AI scoring layer of a hiring platform in Python: 82 modules covering resume, screening, interview and machine-test scoring, with a combined, explainable hiring fit score.
-- Wrote 2,129 automated tests and a CI workflow; reviewed my own system, measured 28 problems and fixed nine with before and after numbers.
-- Designed the integration contract (24 JSON schemas, 9 operations) and a technical handbook generated from the code, within a set of 77 documents.
+- Wrote 2,139 automated tests and a CI workflow; reviewed my own system, measured 28 problems and fixed nine with before and after numbers.
+- Designed the integration contract (24 JSON schemas, 9 operations) and a technical handbook generated from the code, within a set of 80 documents.
 - Added fairness checks and an ethics review; recommended against emotion inference in hiring.
 
 ## Files
